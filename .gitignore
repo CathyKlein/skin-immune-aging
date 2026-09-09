@@ -7,3 +7,5 @@ data/processed/
 .RData
 .Rproj.user/
 .DS_Store
+.positron/
+.vscode/
