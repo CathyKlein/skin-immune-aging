@@ -8,6 +8,7 @@ curl -L -O "$BASE/bulk-gex/v11/rna-seq/tpms-by-tissue/gene_tpm_adult_gtex_v11_sk
 curl -L -O "$BASE/annotations/v11/metadata-files/GTEx_Analysis_v11_Annotations_SubjectPhenotypesDS.txt"
 curl -L -O "$BASE/annotations/v11/metadata-files/GTEx_Analysis_v11_Annotations_SampleAttributesDS.txt"
 curl -L -O "$BASE/annotations/v11/metadata-files/GTEx_Analysis_v11_Annotations_SubjectPhenotypesDD.xlsx"
+curl -L -O "$BASE/annotations/v11/metadata-files/GTEx_Analysis_v11_Annotations_SampleAttributesDD.xlsx"
 
 echo "Done."
 ls -lh
