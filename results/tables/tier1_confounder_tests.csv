@@ -1,0 +1,8 @@
+exposure,covariate,test,statistic,df,p_value,effect_size,effect_value,magnitude,note,p_adj,candidate
+Sex,DTHHRDY,Chi-squared,20.785,4,0.000349,Cramer's V,0.179,small,"",0.000437,YES - adjust for this
+Age,DTHHRDY,One-way ANOVA,40.77,"4,646",1.75e-30,Eta-squared,0.202,large,"",4.39e-30,YES - adjust for this
+Sex,SMTSISCH,Welch t-test,-3.133,389.7,0.00186,Hedges' g,-0.266,small,"",0.00186,YES - adjust for this
+Sex,SMTSISCH (log),Welch t-test,-3.576,360.7,0.000396,Hedges' g,-0.314,small,sensitivity,,""
+Age,SMTSISCH,Pearson correlation,7.711,649,4.7e-14,Pearson r,0.29,small,"",7.83e-14,YES - adjust for this
+Age,SMTSISCH (log),Pearson correlation,7.666,649,6.52e-14,Pearson r,0.288,small,sensitivity,,""
+(Hardy),SMTSISCH,One-way ANOVA,177.007,"4,646",2.63e-102,Eta-squared,0.523,large,mediation check,1.31e-101,YES - adjust for this
