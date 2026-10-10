@@ -93,3 +93,80 @@ SMMAPRT is tightly clustered (median 0.992, IQR 0.0034), so its MAD is very smal
 samples with objectively good mapping rates near 0.97-0.98 exceed the 5-MAD threshold.
 The flag therefore identifies relative outliers within an unusually uniform cohort,
 not libraries that have failed in absolute terms. The threshold is left as pre-specified.
+
+---
+
+# Amendment 1 - 2026-10-10
+Made before any deconvolution has been run. No cell-fraction result exists at this date;
+the git history establishes that ordering.
+
+## What changes
+The deconvolution reference changes from the built-in LM22 signature matrix to a custom
+signature matrix built from a human skin single-cell RNA-seq reference.
+
+## Why
+1. Tutor instruction to use a reference better suited to skin.
+2. LM22 is derived from blood and contains no Langerhans cells or other skin-resident
+   antigen-presenting populations - the cells this project is about.
+3. LM22 contains only immune cell types, so its fractions are shares of the immune
+   compartment. A skin reference containing structural cells gives shares of the whole
+   tissue. The hypothesis under test concerns immune cell abundance per unit of skin
+   (as in Langerhans cell density per area of epidermis), so the whole-tissue
+   denominator is the correct one. The two denominators can move in opposite directions
+   for identical underlying biology.
+
+## Hypothesis, stated explicitly
+Swindell et al. (PLoS ONE 2012;7(3):e33204) reported that in sun-protected human skin,
+aging increases transcripts associated with T cells, B cells, macrophages, dendritic
+cells, monocytes and neutrophils in FEMALES, while in males these patterns are absent
+or reversed. Their cohort was 31 females aged 18-75 and 31 males aged 18-60, and their
+inference came from signature-transcript inflammation profiles rather than from
+deconvolved cell fractions.
+
+Two limitations of that design motivate this work:
+  (a) the sexes were not age-matched - the female range extends 15 years beyond the
+      male range, so a female-specific age effect is confounded with greater age span;
+  (b) n = 62 total.
+
+GTEx v11 suprapubic skin covers ages 20-79 in both sexes (206 F, 445 M, n = 651),
+removing (a) and substantially improving (b).
+
+Hypothesis: the age-related increase in immune cell abundance in sun-protected skin is
+female-specific. Operationally, the AGE_MID x SEX interaction coefficient is positive
+for immune cell fractions, with a positive age slope in women and a null or negative
+slope in men.
+
+## New outcome definition
+Cell-type fractions over the whole tissue, from CIBERSORTx run with a custom signature
+matrix. Relative and absolute mode both run. Centred log-ratio transform before
+modelling, as before. Samples with CIBERSORTx permutation P >= 0.05 excluded.
+
+Primary cell types, chosen to mirror the Swindell claim:
+  CD4 T cells, CD8 T cells, macrophages, dendritic cells (including Langerhans cells
+  if the reference resolves them as a separate population).
+Demoted to exploratory, because single-cell references recover them poorly or they are
+scarce in normal skin:
+  B cells, monocytes, neutrophils.
+Structural cell types (fibroblasts, keratinocytes, endothelium, melanocytes) are
+reported for completeness but are not primary.
+
+## Reference selection rules, fixed before any reference is chosen
+  - A SINGLE reference dataset, applied identically to all samples. References will not
+    be sex-matched or age-matched to the GTEx samples: using different signatures for
+    the groups being compared would build the sex difference into the instrument.
+  - Human skin from a sun-protected site (buttock, thigh, abdomen, suprapubic).
+  - Healthy donors of both sexes.
+  - Multiple datasets will not be pooled into one signature matrix, since merging
+    introduces batch effects into the reference itself. A second dataset may be used to
+    check that results replicate.
+
+## Models and sensitivity analyses
+Unchanged from the original protocol, with the new outcome substituted:
+  Primary  clr(fraction) ~ AGE_MID * SEX + factor(DTHHRDY) + SMTSISCH + SMRIN
+  S1  exclude QC_FAIL       S2  DTHHRDY == 0 only       S3  add library-composition covariates
+
+## Added limitation
+Deconvolution assumes cell-type expression profiles do not vary with donor age. If aged
+fibroblasts or aged macrophages express differently from the reference cells, the
+signature misfits systematically with age. This assumption is untestable with the data
+at hand and will be stated in the results.
