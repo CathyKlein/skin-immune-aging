@@ -84,3 +84,12 @@ observation, with the residual-degradation caveat stated.
 
 ## Amendments
 (none)
+
+### Observation on the QC rule (recorded 2026-10-10, rule unchanged)
+Of the 22 flagged samples, 18 were flagged on low SMMAPRT, 5 on high SMDPMPRT
+(3 overlapping with SMMAPRT), 2 on high SMRRNART and 1 on low SMEXNCRT.
+None was flagged on SM3PBMD or SMGNSDTC.
+SMMAPRT is tightly clustered (median 0.992, IQR 0.0034), so its MAD is very small and
+samples with objectively good mapping rates near 0.97-0.98 exceed the 5-MAD threshold.
+The flag therefore identifies relative outliers within an unusually uniform cohort,
+not libraries that have failed in absolute terms. The threshold is left as pre-specified.
