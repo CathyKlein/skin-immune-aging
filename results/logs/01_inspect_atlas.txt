@@ -1,0 +1,89 @@
+total cells: 818,951
+
+=== Core flag ===
+Core
+No     531497
+Yes    287454
+
+=== coverage of every cell-type column ===
+                                               column  usable   pct  levels
+                              celltype_lvl_1_extended  818951 100.0       6
+                                       celltype_lvl_2  818951 100.0      14
+                              celltype_lvl_2_extended  818951 100.0      17
+                             inherited_celltype_lvl_1  818951 100.0       6
+                    inherited_celltype_lvl_1_extended  818951 100.0       6
+inherited_celltype_lvl_1_transferred_label_unfiltered  818951 100.0       6
+                             inherited_celltype_lvl_2  818951 100.0      14
+                    inherited_celltype_lvl_2_extended  818951 100.0      17
+inherited_celltype_lvl_2_transferred_label_unfiltered  818951 100.0      14
+                             inherited_celltype_lvl_3  818951 100.0      38
+                    inherited_celltype_lvl_3_extended  818951 100.0      41
+inherited_celltype_lvl_3_transferred_label_unfiltered  818951 100.0      37
+                             inherited_celltype_lvl_4  818951 100.0      78
+                    inherited_celltype_lvl_4_extended  818951 100.0      84
+inherited_celltype_lvl_4_transferred_label_unfiltered  818951 100.0      78
+                             inherited_celltype_lvl_5  818951 100.0      98
+                    inherited_celltype_lvl_5_extended  818951 100.0     107
+inherited_celltype_lvl_5_transferred_label_unfiltered  818951 100.0      97
+           inherited_celltype_lvl_1_transferred_label  803450  98.1       7
+           inherited_celltype_lvl_2_transferred_label  789873  96.4      15
+                              celltype_lvl_3_extended  778986  95.1      34
+           inherited_celltype_lvl_4_transferred_label  604091  73.8      75
+           inherited_celltype_lvl_5_transferred_label  585985  71.6      84
+                                       celltype_lvl_5  558044  68.1      34
+             inherited_celltype_lvl_1_transfer_uncert  531497  64.9   45942
+             inherited_celltype_lvl_2_transfer_uncert  531497  64.9  100001
+             inherited_celltype_lvl_3_transfer_uncert  531497  64.9  303126
+             inherited_celltype_lvl_4_transfer_uncert  531497  64.9  416060
+             inherited_celltype_lvl_5_transfer_uncert  531497  64.9  427012
+                              celltype_lvl_4_extended  514421  62.8      66
+           inherited_celltype_lvl_3_transferred_label  426434  52.1      36
+                                       celltype_lvl_1  287454  35.1       6
+                                  orig_celltype_lvl_3  287454  35.1      46
+                                       celltype_lvl_3  279277  34.1      34
+                                       celltype_lvl_4  144033  17.6      62
+                              celltype_lvl_5_extended   78208   9.5      36
+
+=== labelled or not, split by Core status (level 2 columns only) ===
+
+inherited_celltype_lvl_2
+inherited_celltype_lvl_2    True
+Core                            
+No                        531497
+Yes                       287454
+
+celltype_lvl_2
+celltype_lvl_2    True
+Core                  
+No              531497
+Yes             287454
+
+inherited_celltype_lvl_2_transferred_label_unfiltered
+inherited_celltype_lvl_2_transferred_label_unfiltered    True
+Core                                                         
+No                                                     531497
+Yes                                                    287454
+
+inherited_celltype_lvl_2_transfer_uncert
+inherited_celltype_lvl_2_transfer_uncert   False   True 
+Core                                                    
+No                                             0  531497
+Yes                                       287454       0
+
+inherited_celltype_lvl_2_transferred_label
+inherited_celltype_lvl_2_transferred_label  False   True 
+Core                                                     
+No                                          29078  502419
+Yes                                             0  287454
+
+inherited_celltype_lvl_2_extended
+inherited_celltype_lvl_2_extended    True
+Core                                     
+No                                 531497
+Yes                                287454
+
+celltype_lvl_2_extended
+celltype_lvl_2_extended    True
+Core                           
+No                       531497
+Yes                      287454

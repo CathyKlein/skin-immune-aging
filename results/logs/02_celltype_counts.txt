@@ -1,0 +1,295 @@
+======================================================================
+LEVEL 1  (6 types)
+======================================================================
+Core                                   No     Yes   total  pct_of_atlas
+inherited_celltype_lvl_1_extended                                      
+Cutaneous Epithelial               124819  169633  294452         35.95
+Stroma                             188648   56480  245128         29.93
+Immune                             140008   21538  161546         19.73
+Endothelial                         46252   31549   77801          9.50
+Neural lineage                      15119    8185   23304          2.85
+Other                               16651      69   16720          2.04
+
+======================================================================
+LEVEL 2  (17 types)
+======================================================================
+Core                                   No     Yes   total  pct_of_atlas
+inherited_celltype_lvl_2_extended                                      
+Interfollicular Epidermis          112892  125751  238643         29.14
+Fibroblast                         144358   37170  181528         22.17
+Lymphoid                            79749   12855   92604         11.31
+Myeloid                             60259    8683   68942          8.42
+Vascular EC                         37881   28599   66480          8.12
+Muscle                              44289   19255   63544          7.76
+Pilosebaceous Unit                   4702   25046   29748          3.63
+Eccrine sweat Gland                  7225   18836   26061          3.18
+Melanocyte                          12052    6667   18719          2.29
+Schwann cell (Ex vivo)              13552      45   13597          1.66
+Lymphatic EC                         8371    2950   11321          1.38
+Neuron                               2195    1282    3477          0.42
+Chondrocyte                          2366       9    2375          0.29
+Erythrocyte                           733      15     748          0.09
+Neural progenitor                     593       3     596          0.07
+Schwann cell                          279     233     512          0.06
+Adipocyte                               1      55      56          0.01
+
+======================================================================
+LEVEL 3  (41 types)
+======================================================================
+Core                                  No    Yes   total  pct_of_atlas
+inherited_celltype_lvl_3_extended                                    
+Spinous KC                         67676  78672  146348         17.87
+Fibro A                            76088  18935   95023         11.60
+T cell                             70107  12102   82209         10.04
+Basal KC                           35904  40415   76319          9.32
+SMC                                44251  19169   63420          7.74
+Fibro B                            46350   9476   55826          6.82
+Venous EC                          30860  21004   51864          6.33
+DC                                 26609   4913   31522          3.85
+Fibro C                            16326   6413   22739          2.78
+Mph                                20253   1066   21319          2.60
+Melanocyte_2                       12052   6667   18719          2.29
+Duct                                4818  10525   15343          1.87
+Schwann cell (Ex vivo)_2           13552     45   13597          1.66
+Lymphatic EC                        8371   2950   11321          1.38
+Mast cell                           8416   2413   10829          1.32
+Coil                                2407   8311   10718          1.31
+Isthmus                             1488   7669    9157          1.12
+Prolif. KC                          4543   4571    9114          1.11
+Arterial EC                         4065   4305    8370          1.02
+NK                                  7098    630    7728          0.94
+Infundibulum                        1114   5249    6363          0.78
+Capillary EC                        2956   3290    6246          0.76
+Bulge                                730   5221    5951          0.73
+SG                                   770   4149    4919          0.60
+Monocyte                            4724    195    4919          0.60
+Fibro E                             3088   1567    4655          0.57
+Granular KC                         2202   2079    4281          0.52
+Neuron_2                            2192   1170    3362          0.41
+Bulb                                 600   2758    3358          0.41
+Fibro D                             2506    779    3285          0.40
+B cell                              2544    123    2667          0.33
+Cornified KC                        2560      5    2565          0.31
+Chondrocyte_2                       2366      9    2375          0.29
+Erythrocyte_2                        733     15     748          0.09
+Neural progenitor_2                  593      3     596          0.07
+Schwann cell_2                       279    233     512          0.06
+Neutrophil                           257     96     353          0.04
+Skeletal muscle                       38     86     124          0.02
+Sensory neuron                         3    112     115          0.01
+Adipocyte_2                            1     55      56          0.01
+Merkel cell                            7      9      16          0.00
+
+======================================================================
+LEVEL 4  (84 types)
+======================================================================
+Core                                  No    Yes   total  pct_of_atlas
+inherited_celltype_lvl_4_extended                                    
+Spinous KC_3                       67676  78672  146348         17.87
+Basal KC_3                         35904  40415   76319          9.32
+CD4+ T cell                        46536   8425   54961          6.71
+Venous 1 EC                        21967  14286   36253          4.43
+RERGL+ SMC                         23385   7172   30557          3.73
+A1                                 25575   3026   28601          3.49
+STEAP4+ SMC                        17534  10740   28274          3.45
+B1                                 24555   1648   26203          3.20
+cDC                                22984   2963   25947          3.17
+A4                                 23316   1996   25312          3.09
+A2                                 16789   7714   24503          2.99
+Melanocyte_2                       12052   6667   18719          2.29
+B3                                 12319   4560   16879          2.06
+A3                                 10408   6199   16607          2.03
+Schwann cell (Ex vivo)_2           13552     45   13597          1.66
+Basal luminal                       3959   9359   13318          1.63
+Venous 2 EC                         7732   5539   13271          1.62
+Inflammatory Mph                   12626    580   13206          1.61
+CD8+ T cell                        11445   1494   12939          1.58
+Mast cell_3                         8416   2413   10829          1.32
+Reg. T cell                         8891   1508   10399          1.27
+LYVE1+ LEC                          7666   2632   10298          1.26
+C3                                  7029   2666    9695          1.18
+Prolif. KC_3                        4543   4571    9114          1.11
+Arterial EC_3                       4065   4305    8370          1.02
+Basal JZ                            1179   6607    7786          0.95
+B2                                  3958   2559    6517          0.80
+Dermal sheath (C1)                  5133   1370    6503          0.79
+Capillary EC_3                      2956   3290    6246          0.76
+B4                                  5518    709    6227          0.76
+Infund. KC                           873   4965    5838          0.71
+Dark cell                           1318   4457    5775          0.71
+Anti-inflammatory Mph               5264    330    5594          0.68
+Outer bulge                          609   4392    5001          0.61
+RAMP1+ Fibro (E1)                   3088   1567    4655          0.57
+cMono                               4394    170    4564          0.56
+Outer bulge DP (C2)                 2841   1579    4420          0.54
+FGFBP2+ NK                          4045    270    4315          0.53
+Granular KC_3                       2202   2079    4281          0.52
+DES+ SMC                            2921   1209    4130          0.50
+LC                                  1852   1711    3563          0.44
+XCL2+ NK                            3053    360    3413          0.42
+GD-T cell                           2781    598    3379          0.41
+Neuron_2                            2192   1170    3362          0.41
+Cornified KC_3                      2560      5    2565          0.31
+TREM2+ Mph                          2363    156    2519          0.31
+Chondrocyte_2                       2366      9    2375          0.29
+RSG5+ EC                            1161   1179    2340          0.29
+Clear cell 2                         514   1749    2263          0.28
+Anagen DP (C5)                      1323    798    2121          0.26
+ORS                                  319   1786    2105          0.26
+Basal SG                             304   1704    2008          0.25
+D2                                  1380    461    1841          0.22
+S100P+ luminal                       667    946    1613          0.20
+Clear cell 1                         225   1379    1604          0.20
+Naive B cell                        1556     44    1600          0.20
+SG progenitors                       298   1280    1578          0.19
+D1                                  1126    318    1444          0.18
+Supr. SG                             168   1165    1333          0.16
+Mature DC                           1148    142    1290          0.16
+Myoepithelial                        350    726    1076          0.13
+Plasma cell                          988     79    1067          0.13
+Inner bulge                          121    829     950          0.12
+Erythrocyte_2                        733     15     748          0.09
+Basal SD                             153    576     729          0.09
+Prolif. DC                           625     97     722          0.09
+Matrix                               163    540     703          0.09
+SCG3+ LEC                            495    205     700          0.09
+Supr. JZ & SD                        156    486     642          0.08
+Neural progenitor_2                  593      3     596          0.07
+Prolif. T cell                       454     77     531          0.06
+Supr. Infund. KC                     241    284     525          0.06
+Schwann cell_2                       279    233     512          0.06
+Muscle progenitor                    411     48     459          0.06
+S100P- luminal                       192    220     412          0.05
+Hair shaft                            91    308     399          0.05
+ncMono                               330     25     355          0.04
+Neutrophil_3                         257     96     353          0.04
+NEO1+ LEC                            210    113     323          0.04
+IRS                                   27    124     151          0.02
+Skeletal muscle_3                     38     86     124          0.02
+CNTNAP2+ Neuron                        3    112     115          0.01
+Adipocyte_2                            1     55      56          0.01
+Merkel cell_3                          7      9      16          0.00
+
+======================================================================
+LEVEL 5  (107 types)
+======================================================================
+Core                                      No    Yes   total  pct_of_atlas
+inherited_celltype_lvl_5_extended                                        
+Spinous KC_3                           67676  78672  146348         17.87
+Basal KC_3                             35904  40415   76319          9.32
+CD4+ T cell_4                          44678   8381   53059          6.48
+Venous 1 EC_4                          21967  14286   36253          4.43
+RERGL+ SMC_4                           23385   7172   30557          3.73
+A1_4                                   25563   2470   28033          3.42
+B1_4                                   24555   1648   26203          3.20
+A4_4                                   23316   1996   25312          3.09
+A2_4                                   16789   7714   24503          2.99
+cDC2                                   19251   2604   21855          2.67
+Melanocyte_2                           12052   6667   18719          2.29
+B3_4                                   12319   4560   16879          2.06
+A3_4                                   10408   6199   16607          2.03
+Schwann cell (Ex vivo)_2               13552     45   13597          1.66
+Basal luminal_4                         3959   9359   13318          1.63
+Venous 2 EC_4                           7732   5539   13271          1.62
+Inflammatory Mph_4                     12626    580   13206          1.61
+CD8+ T cell_4                          11122   1490   12612          1.54
+TM4SF1+ SMC                             8405   3967   12372          1.51
+CYP26B1+ SMC                            6491   4822   11313          1.38
+Mast cell_3                             8416   2413   10829          1.32
+Reg. T cell_4                           8891   1508   10399          1.27
+LYVE1+ LEC_4                            7666   2632   10298          1.26
+C3_4                                    7029   2666    9695          1.18
+Prolif. KC_3                            4543   4571    9114          1.11
+Arterial EC_3                           4065   4305    8370          1.02
+Basal JZ_4                              1179   6607    7786          0.95
+B2_4                                    3958   2559    6517          0.80
+Dermal sheath (C1)_4                    5133   1370    6503          0.79
+Capillary EC_3                          2956   3290    6246          0.76
+B4_4                                    5518    709    6227          0.76
+Infund. KC_4                             873   4965    5838          0.71
+Dark cell_4                             1318   4457    5775          0.71
+Anti-inflammatory Mph_4                 5264    330    5594          0.68
+RAMP1+ Fibro (E1)_4                     3088   1567    4655          0.57
+FRMD3+ SMC                              2638   1951    4589          0.56
+Outer bulge DP (C2)_4                   2841   1579    4420          0.54
+FGFBP2+ NK_4                            4045    270    4315          0.53
+Granular KC_3                           2202   2079    4281          0.52
+DES+ SMC_4                              2921   1209    4130          0.50
+cDC1                                    3527    350    3877          0.47
+Outer bulge                              450   3343    3793          0.46
+LC_4                                    1852   1711    3563          0.44
+GD-T cell_4                             2781    598    3379          0.41
+Neuron_2                                2192   1170    3362          0.41
+EREG+ Mono                              2577     31    2608          0.32
+Cornified KC_3                          2560      5    2565          0.31
+Chondrocyte_2                           2366      9    2375          0.29
+RSG5+ EC_4                              1161   1179    2340          0.29
+Clear cell 2_4                           514   1749    2263          0.28
+Anagen DP (C5)_4                        1323    798    2121          0.26
+cMono_4                                 1817    139    1956          0.24
+naive CD4+ T cell                       1858     44    1902          0.23
+C3+ Mph                                 1756     98    1854          0.23
+D2_4                                    1380    461    1841          0.22
+SPINK2+ NK                              1579    255    1834          0.22
+SEB-B                                    271   1553    1824          0.22
+S100P+ luminal_4                         667    946    1613          0.20
+Clear cell 1_4                           225   1379    1604          0.20
+Naive B cell_4                          1556     44    1600          0.20
+GZMK+ NK                                1474    105    1579          0.19
+SG progenitors_4                         298   1280    1578          0.19
+D1_4                                    1126    318    1444          0.18
+Supr. ORS                                188   1156    1344          0.16
+Mature DC_4                             1148    142    1290          0.16
+SHG                                      159   1049    1208          0.15
+Myoepithelial_4                          350    726    1076          0.13
+Plasma cell_4                            988     79    1067          0.13
+Erythrocyte_2                            733     15     748          0.09
+Basal SD_4                               153    576     729          0.09
+Prolif. DC_4                             625     97     722          0.09
+SCG3+ LEC_4                              495    205     700          0.09
+LPL+ Mph                                 607     58     665          0.08
+Basal ORS                                 83    562     645          0.08
+Supr. JZ & SD_4                          156    486     642          0.08
+Neural progenitor_2                      593      3     596          0.07
+SEB-T                                     98    474     572          0.07
+PDZRN4+ FB                                12    556     568          0.07
+Prolif. T cell_4                         454     77     531          0.06
+Supr. Infund. KC_4                       241    284     525          0.06
+Schwann cell_2                           279    233     512          0.06
+Muscle progenitor_4                      411     48     459          0.06
+SEB-1                                     19    439     458          0.06
+CST6+ Inner bulge                         41    390     431          0.05
+WFDC3+ Inner bulge                        58    367     425          0.05
+S100P- luminal_4                         192    220     412          0.05
+Matrix (Early)                            94    302     396          0.05
+ncMono_4                                 330     25     355          0.04
+Neutrophil_3                             257     96     353          0.04
+naive CD8+ T cell                        323      4     327          0.04
+NEO1+ LEC_4                              210    113     323          0.04
+Matrix (Late) & Henle's layer (lower)     69    238     307          0.04
+LEF1+ Cortex                              68    182     250          0.03
+pDC                                      206      9     215          0.03
+SEB-2L                                    42    146     188          0.02
+Prolif. SEB-B                             33    151     184          0.02
+Skeletal muscle_3                         38     86     124          0.02
+Companion layer                           48     68     116          0.01
+SEB-2                                      9    106     115          0.01
+CNTNAP2+ Neuron_4                          3    112     115          0.01
+Cuticle IRS                               19     84     103          0.01
+KRT83+ Cortex                             16     84     100          0.01
+MUCL1+ Inner bulge                        22     72      94          0.01
+Adipocyte_2                                1     55      56          0.01
+Cuticle hair shaft                         7     42      49          0.01
+Henle's layer (upper)                      8     40      48          0.01
+Merkel cell_3                              7      9      16          0.00
+
+======================================================================
+WHERE LANGERHANS CELLS APPEAR
+======================================================================
+level 1: not resolved separately
+level 2: not resolved separately
+level 3: not resolved separately
+level 4: ['LC']
+    LC -> 3,563 cells
+level 5: ['LC_4']
+    LC_4 -> 3,563 cells

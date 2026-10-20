@@ -1,0 +1,44 @@
+reading metadata ...
+cells 818,951   genes 48,481   donors 159
+
+                    group compartment  level  available  sampled  donors
+              CD4+ T cell      immune      4      57105     1500     150
+              CD8+ T cell      immune      4       7158     1500     134
+             Other T cell      immune      4       1563     1500     125
+                      cDC      immune      4      20655     1500     151
+          Langerhans cell      immune      4       3187     1500     129
+               Macrophage      immune      3      15995     1500     122
+                Mast cell      immune      3      10619     1500     118
+                  NK cell      immune      3       4908     1500     139
+                 Monocyte      immune      3       2340     1500      88
+                B lineage      immune      3        939      939      71
+Interfollicular Epidermis  structural      2     231587     1500     152
+               Fibroblast  structural      2     178951     1500     124
+              Vascular EC  structural      2      65840     1500     128
+                   Muscle  structural      2      62349     1500     123
+       Pilosebaceous Unit  structural      2      28838     1500     119
+      Eccrine sweat Gland  structural      2      25551     1500     132
+               Melanocyte  structural      2      18605     1500     151
+             Lymphatic EC  structural      2      11106     1500     126
+                   Neural  structural      2       4004     1500     122
+
+total cells sampled: 27,939
+
+reading counts for 27,939 cells ...
+   5,000 / 27,939
+   10,000 / 27,939
+   15,000 / 27,939
+   20,000 / 27,939
+   25,000 / 27,939
+matrix 27939 x 48481   nonzeros 49,587,262
+sex-linked genes removed: 11 of 12
+genes with zero counts dropped: 8,170
+genes retained: 40,300
+
+writing genes x cells matrix ...
+
+matrix.mtx.gz               151.9 MB
+genes.tsv                     0.9 MB
+cell_metadata.csv             3.3 MB
+
+reference built with seed 42 and threshold 0.2

@@ -1,0 +1,90 @@
+immune cells: 161,546
+
+======================================================================
+IMMUNE at LEVEL 3  (8 types)
+======================================================================
+Core                                  No    Yes  total
+inherited_celltype_lvl_3_extended                     
+T cell                             70107  12102  82209
+DC                                 26609   4913  31522
+Mph                                20253   1066  21319
+Mast cell                           8416   2413  10829
+NK                                  7098    630   7728
+Monocyte                            4724    195   4919
+B cell                              2544    123   2667
+Neutrophil                           257     96    353
+
+======================================================================
+IMMUNE at LEVEL 4  (20 types)
+======================================================================
+Core                                  No   Yes  total
+inherited_celltype_lvl_4_extended                    
+CD4+ T cell                        46536  8425  54961
+cDC                                22984  2963  25947
+Inflammatory Mph                   12626   580  13206
+CD8+ T cell                        11445  1494  12939
+Mast cell_3                         8416  2413  10829
+Reg. T cell                         8891  1508  10399
+Anti-inflammatory Mph               5264   330   5594
+cMono                               4394   170   4564
+FGFBP2+ NK                          4045   270   4315
+LC                                  1852  1711   3563
+XCL2+ NK                            3053   360   3413
+GD-T cell                           2781   598   3379
+TREM2+ Mph                          2363   156   2519
+Naive B cell                        1556    44   1600
+Mature DC                           1148   142   1290
+Plasma cell                          988    79   1067
+Prolif. DC                           625    97    722
+Prolif. T cell                       454    77    531
+ncMono                               330    25    355
+Neutrophil_3                         257    96    353
+
+======================================================================
+level 3 nested inside level 2, immune only
+======================================================================
+inherited_celltype_lvl_3_extended  B cell     DC  Mast cell  Monocyte    Mph    NK  Neutrophil  T cell
+inherited_celltype_lvl_2_extended                                                                     
+Lymphoid                             2667      0          0         0      0  7728           0   82209
+Myeloid                                 0  31522      10829      4919  21319     0         353       0
+
+======================================================================
+LEVEL 1 'Other' = 16,720 cells, broken down by level 2 and 3
+======================================================================
+inherited_celltype_lvl_3_extended  Chondrocyte_2  Erythrocyte_2  Schwann cell (Ex vivo)_2
+inherited_celltype_lvl_2_extended                                                        
+Chondrocyte                                 2375              0                         0
+Erythrocyte                                    0            748                         0
+Schwann cell (Ex vivo)                         0              0                     13597
+
+======================================================================
+'Schwann cell (Ex vivo)' = 13,597 cells, by dataset
+======================================================================
+Dataset
+Chu_Midha_2022                13468
+Bangert_Brunner_2024             17
+Cheng_Cho_2018_2                 15
+Li_Church_2025                   14
+Ganier_Lynch_2024_1              13
+Wang_Atwood_2020                 10
+Ahlers_Siracusa_2022             10
+Zou_Liu_2021                      8
+Zheng_Zhao_2022                   6
+Cheng_Cho_2018_1                  5
+Sole-boldo_Lyko_2020              4
+Tabib_Lafyatis_2020               3
+He_Yassky_2020                    3
+Dunlap_Rao_2022                   3
+Liu_Landen_2025_1                 2
+He_Guo_2020                       2
+Sun_Liu_2022                      2
+Theocharidis_Bhasin_2022          2
+Kim_Nagao_2020_three_prime        2
+Gao_Hu_2021                       1
+Liu_Landen_2025_2                 1
+Takahashi_Lowry_2019              1
+Zhou_Zheng_2024                   1
+Tabib_Lafyatis_2021               1
+Ganier_Lynch_2024_2               1
+Wang_Xie_2025                     1
+Rojahn_Brunner_2020               1

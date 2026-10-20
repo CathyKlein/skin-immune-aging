@@ -1,0 +1,100 @@
+cells 818,951   core 287,454   projected 531,497
+
+======================================================================================
+A. DOES '_transferred_label' EQUAL 'uncertainty BELOW SOME CUT-OFF'?
+======================================================================================
+
+--- level 1 ---
+transferred_label present : 803,450  (98.1% of all cells)
+uncertainty present       : 531,497
+projected with label      : 515,996   uncertainty max 0.200000
+projected without label   : 15,501   uncertainty min 0.200000
+>>> CLEAN SPLIT: the implied threshold lies between 0.2000 and 0.2000
+cross-tab, projected cells (rows: has transferred_label, cols: uncertainty <= 0.20)
+inherited_celltype_lvl_1_transfer_uncert    False   True 
+inherited_celltype_lvl_1_transferred_label               
+False                                       15501       0
+True                                            0  515996
+do core cells carry a transferred_label?  287454 of 287454
+
+--- level 2 ---
+transferred_label present : 789,873  (96.4% of all cells)
+uncertainty present       : 531,497
+projected with label      : 502,419   uncertainty max 0.200000
+projected without label   : 29,078   uncertainty min 0.200000
+>>> CLEAN SPLIT: the implied threshold lies between 0.2000 and 0.2000
+cross-tab, projected cells (rows: has transferred_label, cols: uncertainty <= 0.20)
+inherited_celltype_lvl_2_transfer_uncert    False   True 
+inherited_celltype_lvl_2_transferred_label               
+False                                       29078       0
+True                                            0  502419
+do core cells carry a transferred_label?  287454 of 287454
+
+--- level 3 ---
+transferred_label present : 426,434  (52.1% of all cells)
+uncertainty present       : 531,497
+projected with label      : 426,434   uncertainty max 0.200000
+projected without label   : 105,063   uncertainty min 0.200000
+>>> CLEAN SPLIT: the implied threshold lies between 0.2000 and 0.2000
+cross-tab, projected cells (rows: has transferred_label, cols: uncertainty <= 0.20)
+inherited_celltype_lvl_3_transfer_uncert     False   True 
+inherited_celltype_lvl_3_transferred_label                
+False                                       105063       0
+True                                             0  426434
+do core cells carry a transferred_label?  0 of 287454
+
+--- level 4 ---
+transferred_label present : 604,091  (73.8% of all cells)
+uncertainty present       : 531,497
+projected with label      : 316,637   uncertainty max 0.200000
+projected without label   : 214,860   uncertainty min 0.200000
+>>> CLEAN SPLIT: the implied threshold lies between 0.2000 and 0.2000
+cross-tab, projected cells (rows: has transferred_label, cols: uncertainty <= 0.20)
+inherited_celltype_lvl_4_transfer_uncert     False   True 
+inherited_celltype_lvl_4_transferred_label                
+False                                       214860       0
+True                                             0  316637
+do core cells carry a transferred_label?  287454 of 287454
+
+--- level 5 ---
+transferred_label present : 585,985  (71.6% of all cells)
+uncertainty present       : 531,497
+projected with label      : 298,531   uncertainty max 0.200000
+projected without label   : 232,966   uncertainty min 0.200000
+>>> CLEAN SPLIT: the implied threshold lies between 0.2000 and 0.2000
+cross-tab, projected cells (rows: has transferred_label, cols: uncertainty <= 0.20)
+inherited_celltype_lvl_5_transfer_uncert     False   True 
+inherited_celltype_lvl_5_transferred_label                
+False                                       232966       0
+True                                             0  298531
+do core cells carry a transferred_label?  287454 of 287454
+
+======================================================================================
+B. DONOR IDENTITY
+======================================================================================
+subject_ID present : 818,951 of 818,951  (100.0%)
+distinct donors    : 159
+
+by core status:
+subject_ID present    True
+Core                      
+No                  531497
+Yes                 287454
+
+per analysis group, after the 0.20 filter at its own level:
+          group  filter_level  cells_all  cells_kept  donors_all  donors_kept  cells_no_donor
+    CD4+ T cell             4      65360       57105         151          150               0
+            cDC             4      27959       20655         152          151               0
+     Macrophage             3      21319       15995         128          122               0
+      Mast cell             3      10829       10619         119          118               0
+    CD8+ T cell             4      12939        7158         139          134               0
+        NK cell             3       7728        4908         142          139               0
+Langerhans cell             4       3563        3187         131          129               0
+       Monocyte             3       4919        2340          97           88               0
+   Other T cell             4       3910        1563         137          125               0
+      B lineage             3       2667         939          83           71               0
+     Neutrophil             3        353         129          39           24               0
+
+MuSiC needs several donors per cell type to estimate cross-subject
+variance. A group supported by only two or three donors will have an
+unstable weight, however many cells it contains.
