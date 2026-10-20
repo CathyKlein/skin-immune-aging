@@ -170,3 +170,95 @@ Deconvolution assumes cell-type expression profiles do not vary with donor age. 
 fibroblasts or aged macrophages express differently from the reference cells, the
 signature misfits systematically with age. This assumption is untestable with the data
 at hand and will be stated in the results.
+
+---
+
+# Amendment 3 - 2026-10-20
+Made before any deconvolution has been run.
+
+## Annotation column
+The reference uses inherited_celltype_lvl_N_extended, the only column family
+complete for all 818,951 cells at every hierarchy level. The celltype_lvl_N
+family covers only the 287,454 core cells or less, and using it would have
+discarded the PSU-free datasets - the trunk and abdomen samples closest to
+suprapubic anatomy.
+The extended object flags 287,454 core cells, not the 293,827 stated in the
+paper. The figure used is 287,454.
+
+## Uncertainty threshold: 0.20
+Projected cells (531,497) carry a label-transfer uncertainty; core cells
+(287,454) do not and are retained unconditionally.
+The threshold is 0.20, applied at the hierarchy level at which each analysis
+group is defined: level 2 for structural groups, level 3 for merged immune
+groups, level 4 for groups created by a level-4 split.
+Filtering at level 4 throughout was rejected: it discards cells for ambiguity
+the collapse map has already resolved by merging. A cell confidently
+identified as a macrophage but ambiguous between polarisation states is kept.
+0.20 is not an arbitrary choice. The atlas ships both filtered
+(..._transferred_label) and unfiltered (..._transferred_label_unfiltered)
+projected labels. Comparing them against the uncertainty score gives a perfect
+separation at all five levels, zero cells off-diagonal, with the boundary at
+0.200000. The threshold used here reproduces the atlas authors' own, recovered
+from the distributed object.
+The _transferred_label columns are not used directly: at level 3 they carry no
+value for any core cell, which would silently remove all 287,454 of them.
+
+## Collapse map - 19 groups
+Immune, defined at the stated level:
+  CD4+ T cell      lvl 4   CD4+ T cell + Reg. T cell
+  CD8+ T cell      lvl 4   CD8+ T cell
+  Other T cell     lvl 4   GD-T cell + Prolif. T cell
+  cDC              lvl 4   cDC + Mature DC + Prolif. DC
+  Langerhans cell  lvl 4   LC
+  Macrophage       lvl 3   Inflammatory + Anti-inflammatory + TREM2+ Mph
+  Mast cell        lvl 3
+  NK cell          lvl 3   FGFBP2+ NK + XCL2+ NK
+  Monocyte         lvl 3   cMono + ncMono
+  B lineage        lvl 3   Naive B cell + Plasma cell
+Structural, level 2 unchanged except:
+  Neural           lvl 2   Neuron + Neural progenitor + Schwann cell
+Excluded: level 1 "Other" in full (Schwann cell (Ex vivo) 13,597, cultured;
+Chondrocyte 2,375, not skin; Erythrocyte 748, contamination); Adipocyte
+(56 cells); Neutrophil (129 cells after filtering).
+
+Merge reasons: the three macrophage entries, two NK entries and two monocyte
+entries are states of one cell type, not distinct types. Regulatory T cells
+are CD4+ by definition. Naive B cells do not survive filtering alone (202
+cells) and are merged with plasma cells; the resulting B lineage group is
+plasma-cell dominated (737 of 939) and is reported as such.
+Langerhans cells are deliberately NOT merged into cDC. Reporting them
+separately, alongside the combined dendritic cell group for comparison with
+Swindell et al., is this project's methodological contribution.
+
+## Donor support
+subject_ID is populated for all 818,951 cells across 159 donors. After
+filtering, every retained group draws on at least 71 donors; Langerhans cells
+on 129. MuSiC's cross-subject variance weighting is therefore well supported
+for every group, including the cell type of primary interest.
+
+## Build parameters
+Expression values: layers['counts'], raw counts, as MuSiC requires.
+Subsampling: up to 1,500 cells per group, allocated as evenly as possible
+across donors. Stratification prevents a single high-contributing donor from
+dominating a group and undermining the cross-subject variance estimate.
+Random seed: 42.
+Sex-linked genes removed: XIST, TSIX, RPS4Y1, RPS4Y2, DDX3Y, UTY, USP9Y,
+KDM5D, EIF1AY, NLGN4Y, ZFY, TXLNGY. The list is explicit because the atlas
+var table carries no chromosome annotation; residual Y-linked genes outside
+the list may remain, and this is stated as a limitation.
+Genes with zero total counts across the sampled cells are dropped.
+Output: MatrixMarket counts (genes x cells, gzipped) plus tab-delimited gene
+and cell metadata tables.
+
+## Pre-specified contingency
+If monocytes and macrophages trade off against one another in the
+deconvolution, they will be merged into a single mononuclear phagocyte group.
+Monocytes are the weakest retained group (2,340 cells, 88 donors) and the two
+populations are known to be difficult to separate in tissue. This contingency
+is recorded now so that applying it later is a planned step rather than a
+post-hoc adjustment.
+
+## Assumption recorded
+Core cell labels were assigned by the 34 source studies and then harmonised by
+the atlas authors. Harmonisation may introduce error of its own. This is not
+verifiable with the data at hand.
