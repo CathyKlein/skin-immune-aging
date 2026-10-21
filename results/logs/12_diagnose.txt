@@ -1,0 +1,43 @@
+reference rows          : 40300
+no Ensembl ID in atlas  : 6572
+with Ensembl ID         : 33728
+distinct Ensembl IDs    : 33184
+rows per Ensembl ID     : 32640 ID(s) x1, 544 ID(s) x2
+GTEx genes              : 74628
+
+lost, no Ensembl ID     : 6572
+lost, ID not in GTEx    : 1441
+genes in shared set     : 31745
+reference rows they use : 32287
+rows to be summed       : 542 (across 542 multi-row genes)
+
+first 8 multi-row genes:
+     ENSG00000090861  GTEx 'AARS1'  rows 26 (AARS), 27 (AARS1)
+     ENSG00000266389  GTEx 'PIK3R5-DT'  rows 185 (AC002091.2), 28396 (PIK3R5-DT)
+     ENSG00000236197  GTEx 'PPP1R9A-AS1'  rows 221 (AC002429.2), 28948 (PPP1R9A-AS1)
+     ENSG00000237819  GTEx 'CDK6-AS1'  rows 224 (AC002454.1), 14884 (CDK6-AS1)
+     ENSG00000268564  GTEx 'ILVBL-AS1'  rows 294 (AC003956.1), 21460 (ILVBL-AS1)
+     ENSG00000254003  GTEx 'SRI-AS1'  rows 310 (AC003991.2), 36116 (SRI-AS1)
+     ENSG00000271133  GTEx 'ITGB8-AS1'  rows 339 (AC004130.2), 21693 (ITGB8-AS1)
+     ENSG00000267778  GTEx 'CBARP-DT'  rows 349 (AC004221.1), 14361 (CBARP-DT)
+
+written                 : data/processed/shared_genes.tsv (31745 genes)
+
+marker survival
+  CD4+ T cell      6/6
+  CD8+ T cell      4/4
+  Other T cell     3/3
+  cDC              4/4
+  Langerhans cell  3/3
+  Macrophage       5/5
+  Mast cell        4/4
+  NK cell          5/5
+  Monocyte         5/5
+  B lineage        4/4
+  Keratinocyte     4/4
+  Fibroblast       5/5
+  Endothelial      3/3
+  Smooth muscle    3/3
+  Melanocyte       4/4
+  Neural           4/4
+markers lost in total   : 0
