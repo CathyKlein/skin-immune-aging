@@ -262,3 +262,11 @@ post-hoc adjustment.
 Core cell labels were assigned by the 34 source studies and then harmonised by
 the atlas authors. Harmonisation may introduce error of its own. This is not
 verifiable with the data at hand.
+
+## Amendment 3 - addendum, 2026-10-21
+TXLNGY is not present in the atlas gene set, so 11 of the 12 listed sex-linked
+genes were removed at the build step. TXLNGY is present in GTEx but is
+excluded from the analysis regardless, since the analysis gene set is the
+intersection of the reference and GTEx.
+Gene filter as implemented: keepg = (not sex-linked) and (total counts > 0).
+48,481 atlas genes - 11 sex-linked - 8,170 zero-count = 40,300 reference genes.
