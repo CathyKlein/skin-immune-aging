@@ -270,3 +270,18 @@ excluded from the analysis regardless, since the analysis gene set is the
 intersection of the reference and GTEx.
 Gene filter as implemented: keepg = (not sex-linked) and (total counts > 0).
 48,481 atlas genes - 11 sex-linked - 8,170 zero-count = 40,300 reference genes.
+
+### Observation on the QC rule - addendum, 2026-10-21
+The rule was previously applied in a console session only, and the flags were
+never saved. It is now implemented in R/06_qc_flags.R and regenerates
+results/tables/qc_flags.csv from data/processed/suprapubic_metadata.csv.
+Recount, 5 MAD, unfavourable direction only:
+  SMDPMPRT   5 (high)      SM3PBMD    0
+  SMRRNART   2 (high)      SMMAPRT   17 (low)
+  SMEXNCRT   1 (low)       SMGNSDTC   0
+25 flags across 22 unique samples. Three samples carry two flags each, all of
+them SMDPMPRT together with SMMAPRT:
+GTEX-UPJH-0226-SM-3GADV, GTEX-V1D1-2026-SM-3GAF4, GTEX-VJYA-1526-SM-3GIJV.
+The 2026-10-10 note recorded 18 samples on low SMMAPRT; the figure is 17.
+The total of 22 flagged samples, and sensitivity analysis S1 at n = 629, are
+unchanged. The observation about SMMAPRT's small MAD stands.
