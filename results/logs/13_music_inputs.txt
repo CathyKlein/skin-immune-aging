@@ -1,0 +1,170 @@
+
+Adjuntando el paquete: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+Cargando paquete requerido: SummarizedExperiment
+Cargando paquete requerido: MatrixGenerics
+Cargando paquete requerido: matrixStats
+
+Adjuntando el paquete: ‘MatrixGenerics’
+
+The following objects are masked from ‘package:matrixStats’:
+
+    colAlls, colAnyNAs, colAnys, colAvgsPerRowSet, colCollapse,
+    colCounts, colCummaxs, colCummins, colCumprods, colCumsums,
+    colDiffs, colIQRDiffs, colIQRs, colLogSumExps, colMadDiffs,
+    colMads, colMaxs, colMeans2, colMedians, colMins, colOrderStats,
+    colProds, colQuantiles, colRanges, colRanks, colSdDiffs, colSds,
+    colSums2, colTabulates, colVarDiffs, colVars, colWeightedMads,
+    colWeightedMeans, colWeightedMedians, colWeightedSds,
+    colWeightedVars, rowAlls, rowAnyNAs, rowAnys, rowAvgsPerColSet,
+    rowCollapse, rowCounts, rowCummaxs, rowCummins, rowCumprods,
+    rowCumsums, rowDiffs, rowIQRDiffs, rowIQRs, rowLogSumExps,
+    rowMadDiffs, rowMads, rowMaxs, rowMeans2, rowMedians, rowMins,
+    rowOrderStats, rowProds, rowQuantiles, rowRanges, rowRanks,
+    rowSdDiffs, rowSds, rowSums2, rowTabulates, rowVarDiffs, rowVars,
+    rowWeightedMads, rowWeightedMeans, rowWeightedMedians,
+    rowWeightedSds, rowWeightedVars
+
+Cargando paquete requerido: GenomicRanges
+Cargando paquete requerido: stats4
+Cargando paquete requerido: BiocGenerics
+Cargando paquete requerido: generics
+
+Adjuntando el paquete: ‘generics’
+
+The following objects are masked from ‘package:base’:
+
+    as.difftime, as.factor, as.ordered, intersect, is.element, setdiff,
+    setequal, union
+
+
+Adjuntando el paquete: ‘BiocGenerics’
+
+The following objects are masked from ‘package:stats’:
+
+    IQR, mad, sd, var, xtabs
+
+The following objects are masked from ‘package:base’:
+
+    anyDuplicated, aperm, append, as.data.frame, basename, cbind,
+    colnames, dirname, do.call, duplicated, eval, evalq, Filter, Find,
+    get, grep, grepl, is.unsorted, lapply, Map, mapply, match, mget,
+    order, paste, pmax, pmax.int, pmin, pmin.int, Position, rank,
+    rbind, Reduce, rownames, sapply, saveRDS, table, tapply, unique,
+    unsplit, which.max, which.min
+
+Cargando paquete requerido: S4Vectors
+
+Adjuntando el paquete: ‘S4Vectors’
+
+The following objects are masked from ‘package:Matrix’:
+
+    expand, unname
+
+The following objects are masked from ‘package:data.table’:
+
+    first, second
+
+The following object is masked from ‘package:utils’:
+
+    findMatches
+
+The following objects are masked from ‘package:base’:
+
+    expand.grid, I, unname
+
+Cargando paquete requerido: IRanges
+
+Adjuntando el paquete: ‘IRanges’
+
+The following object is masked from ‘package:data.table’:
+
+    shift
+
+Cargando paquete requerido: Seqinfo
+Cargando paquete requerido: Biobase
+Welcome to Bioconductor
+
+    Vignettes contain introductory material; view with
+    'browseVignettes()'. To cite Bioconductor, see
+    'citation("Biobase")', and for packages 'citation("pkgname")'.
+
+
+Adjuntando el paquete: ‘Biobase’
+
+The following object is masked from ‘package:MatrixGenerics’:
+
+    rowMedians
+
+The following objects are masked from ‘package:matrixStats’:
+
+    anyMissing, rowMedians
+
+[  0.1 min] shared genes: 31745  reference rows used: 32287
+[  0.1 min] reading GTEx counts ...
+[  0.2 min] gct read: 74628 x 653
+           used  (Mb) gc trigger  (Mb) max used  (Mb)
+Ncells  6335012 338.4    9348628 499.3  8018567 428.3
+Vcells 32293509 246.4   92194340 703.4 75085475 572.9
+[  0.2 min] bulk matrix: 31745 x 651
+[  0.2 min] reading reference matrix (slow, no progress output) ...
+[  0.9 min] reference matrix: 40300 x 27939  nonzeros: 49,553,762
+[  0.9 min] reference after summing: 31745 x 27939
+
+--- checks ---
+rownames identical            :  TRUE 
+total counts before summing   :  173,594,709 
+total counts after summing    :  173,594,709 
+totals match                  :  TRUE 
+multi-row genes              :  542 
+first 50 verified row by row : TRUE
+negative or NA in bulk        :  FALSE 
+negative or NA in reference   :  FALSE 
+            used  (Mb) gc trigger   (Mb)  max used   (Mb)
+Ncells   6421066 343.0    9348628  499.3   8018567  428.3
+Vcells 106740637 814.4  318538994 2430.3 328997583 2510.1
+
+cells per group
+
+                B lineage               CD4+ T cell               CD8+ T cell 
+                      939                      1500                      1500 
+                      cDC       Eccrine sweat Gland                Fibroblast 
+                     1500                      1500                      1500 
+Interfollicular Epidermis           Langerhans cell              Lymphatic EC 
+                     1500                      1500                      1500 
+               Macrophage                 Mast cell                Melanocyte 
+                     1500                      1500                      1500 
+                 Monocyte                    Muscle                    Neural 
+                     1500                      1500                      1500 
+                  NK cell              Other T cell        Pilosebaceous Unit 
+                     1500                      1500                      1500 
+              Vascular EC 
+                     1500 
+
+donors per group
+                B lineage               CD4+ T cell               CD8+ T cell 
+                       71                       150                       134 
+                      cDC       Eccrine sweat Gland                Fibroblast 
+                      151                       132                       124 
+Interfollicular Epidermis           Langerhans cell              Lymphatic EC 
+                      152                       129                       126 
+               Macrophage                 Mast cell                Melanocyte 
+                      122                       118                       151 
+                 Monocyte                    Muscle                    Neural 
+                       88                       123                       122 
+                  NK cell              Other T cell        Pilosebaceous Unit 
+                      139                       125                       119 
+              Vascular EC 
+                      128 
+
+bulk samples matched to qc_flags :  651  of  651 
+flagged samples retained         :  22 
+
+bulk_counts.rds              42.0 MB
+reference_sce.rds           118.2 MB
+bulk_sample_info.rds          0.0 MB
+[  2.2 min] done
