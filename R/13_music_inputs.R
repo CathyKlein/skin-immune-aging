@@ -101,6 +101,10 @@ cat("negative or NA in reference   : ",
 
 rm(M, A); gc()
 
+stopifnot(identical(rownames(BULK), rownames(REF)))
+stopifnot(isTRUE(all.equal(tot_before, tot_after)))
+stopifnot(all(ok))
+
 ## ---- 5. cell annotation ---------------------------------------------------
 stopifnot(all(c("cell", "group", "donor") %in% names(meta)))
 cd <- DataFrame(cell  = meta$cell,
