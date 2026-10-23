@@ -285,3 +285,49 @@ GTEX-UPJH-0226-SM-3GADV, GTEX-V1D1-2026-SM-3GAF4, GTEX-VJYA-1526-SM-3GIJV.
 The 2026-10-10 note recorded 18 samples on low SMMAPRT; the figure is 17.
 The total of 22 flagged samples, and sensitivity analysis S1 at n = 629, are
 unchanged. The observation about SMMAPRT's small MAD stands.
+
+---
+
+# Amendment 4 - 2026-10-23
+Made before any deconvolution has been run. The MuSiC inputs were assembled on
+2026-10-22; no cell-fraction estimate exists at this date.
+
+## Deconvolution method
+The primary analysis uses music_prop: the flat, one-step estimator applied to all
+19 analysis groups simultaneously. The tree-guided recursive variant
+(music_prop.cluster) is not run.
+
+## Why not the tree-guided variant
+music_prop.cluster exists for cell types whose profiles are too similar to
+separate in one step. In this reference that describes the myeloid groups,
+monocytes and macrophages above all.
+Neither primary outcome depends on that separation. The total immune fraction is
+the sum of the ten immune groups, so a trade-off between monocytes and
+macrophages is a transfer within the sum and cancels. Langerhans cells are not
+in the ambiguous cluster: their label-transfer retention was 85-90 per cent at
+every threshold tested, and their markers (CD207, CD1A) are not shared with the
+mononuclear phagocytes.
+The variant additionally requires group.markers, a marker gene list per coarse
+cluster, which would be chosen after the data exist. The clusters.type argument
+would be taken from the collapse map and is not at issue; the marker lists are.
+The judgement recorded here is that hand-chosen marker lists are a larger cost
+to the pre-specification than the within-myeloid imprecision they would remove,
+given that neither primary outcome is sensitive to it.
+
+## Estimator
+Est.prop.weighted is the reported estimate, fixed here so that it is not chosen
+later by comparison with Est.prop.allgene. Est.prop.allgene is retained in the
+saved object and may be shown as a supplementary comparison, never as the
+primary.
+
+## Monocyte / macrophage contingency, now operational
+Amendment 3 stated that monocytes and macrophages would be merged if they traded
+off against one another. The criterion is fixed here:
+  If the Spearman correlation between the estimated monocyte and macrophage
+  fractions across the 651 samples is below -0.50, the two groups are summed
+  into a single mononuclear phagocyte group for all analyses, primary and
+  sensitivity alike.
+-0.50 is a convention, not a derivation. Its justification is only that it is
+fixed before the value is known. The observed correlation is reported whatever
+the decision.
+This diagnostic is examined before any age or sex association is inspected.
