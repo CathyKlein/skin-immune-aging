@@ -331,3 +331,98 @@ off against one another. The criterion is fixed here:
 fixed before the value is known. The observed correlation is reported whatever
 the decision.
 This diagnostic is examined before any age or sex association is inspected.
+
+---
+
+# Amendment 5 - 2026-10-24
+Made before any association between cell content and age or sex has been
+examined. Four deconvolution configurations have been run; none of their
+outputs has been regressed on age, sex or any covariate. The git history
+establishes that ordering.
+
+## What changes
+The primary measurement changes from MuSiC cell-type proportions to
+rank-based signature scores computed per sample from marker gene sets.
+Deconvolution is abandoned for the primary outcome.
+
+## Why - the evidence
+Pre-specified run, 19 groups: Neural 0.4418 of whole tissue; CD4+ T, CD8+ T,
+Other T, cDC and Monocyte estimated at exactly zero in all 651 samples;
+per-sample R-squared median 0.200, minimum -0.221.
+Marker counts in the bulk, measured directly: Schwann/neural markers total
+224 CPM (0.022 per cent of library), so the 44 per cent estimate has no
+support in the data. Immune markers are present (macrophage 71 CPM, mast
+cell 54 CPM, Langerhans 42 CPM, PTPRC 11 CPM), so an immune estimate near
+zero is a model error, not tissue absence.
+Adipocyte contamination was tested and excluded: 520 CPM, 0.05 per cent of
+library, no sample above 1 per cent.
+
+Cell size factors estimated by MuSiC from the reference: Neural 2,648,
+second lowest of nineteen, against 11,715 for interfollicular epidermis.
+Neurons and Schwann cells are large and RNA-rich; the factor is measuring
+dissociation survival, not cell size. MuSiC assumption A3 requires the ratio
+of average library size across cell types to be the same regardless of
+subject AND study; the reference merges 34 studies, so A3 does not hold.
+
+Immune fraction across configurations:
+  19 groups, pre-specified     0.0190   0 of 651 at zero   R2 -0.221/0.200
+  8 coarse groups              0.0009   256 of 651         R2 -0.078/0.203
+  8 groups, uniform cell size  0.0007   275 of 651         R2 -0.102/0.210
+  7 groups, Neural removed     0.0019   215 of 651         R2 +0.012/0.235
+  7 groups, both               0.0010   218 of 651         R2 +0.009/0.237
+Collapsing the ten immune groups into one reduces the same quantity
+twenty-fold. An estimate that moves by a factor of twenty with relabelling
+is unstable, not merely low.
+
+## The decisive obstacle
+The pre-specified model applies a centred log-ratio transform, which is
+undefined at zero. With 215 to 275 samples estimated at exactly zero for the
+immune compartment, the primary model cannot be fitted. This is structural,
+not a judgement about plausibility.
+
+## The new measurement
+Per-sample rank-based signature score (singscore) for each cell type.
+A rank-based score depends only on within-sample gene ordering, so cell size
+factors play no part and the systematic difference between full-length bulk
+sequencing and 3-prime single-cell sequencing largely cancels, that
+difference being close to monotone in gene length.
+
+Marker sets are derived from the reference by a fixed rule, specified here
+before any score is computed:
+  - candidate genes: the 31,745 genes of the analysis set
+  - exclude the sex-linked genes listed in Amendment 3
+  - for each of the 19 groups, rank genes by the ratio of mean expression in
+    that group to mean expression across all other groups
+  - require detection in at least 25 per cent of cells of that group
+  - take the top 50 genes
+  - a gene appearing in more than one group's top 50 is removed from all
+The rule is fixed; the resulting gene lists are whatever the rule produces.
+
+## Outcomes
+Primary: total immune signature (union of the ten immune groups' marker sets,
+with the overlap rule applied) and Langerhans cell signature.
+Secondary: the remaining group signatures.
+
+## Unchanged
+Hypothesis; model specification (score ~ AGE_MID * SEX + factor(DTHHRDY) +
+SMTSISCH + SMRIN); all 651 samples with sensitivity analyses S1 to S3;
+Benjamini-Hochberg correction.
+
+## Added sensitivity analysis
+S4: adjust for the interfollicular epidermis signature score. A signature
+score is relative to the whole transcriptome, so a rise in epidermal content
+with age would depress every other score mechanically. S4 tests whether any
+association survives that adjustment.
+
+## What is given up
+The work can no longer state what percentage of skin a cell type represents.
+It can state whether a cell type's signature changes with age and whether
+that change differs by sex, which is what the hypothesis asserts and what
+comparison with Swindell et al. requires.
+
+## Retained as a result
+The deconvolution failure is reported, not discarded: whole-tissue
+deconvolution against a multi-study single-cell atlas did not recover the
+immune compartment, and the cell size factors derived from merged datasets
+were implausible by an order of magnitude for the cell types most affected
+by dissociation.

@@ -1,0 +1,21 @@
+marker set          found     mean CPM   median CPM    max CPM
+Adipocyte           8/8            520          381       5903
+Keratinocyte        5/6          45170        44157      99116
+Fibroblast          5/5           3296         2050     101374
+Schwann/neural      5/5            224          212        577
+Muscle              3/3            421          337       3796
+Endothelial         3/3            324          275       1411
+Melanocyte          3/3            139          112        927
+Immune (all)        1/1             11            9         65
+T cell              3/3              5            4         29
+Macrophage          3/3             71           49        730
+Langerhans          2/2             42           37        227
+Mast cell           2/2             54           42        393
+Sebaceous           3/3            218          140       1666
+Eccrine gland       3/3            868          467       9949
+
+adipocyte markers as % of library, per sample
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+   0.01    0.02    0.04    0.05    0.06    0.59 
+samples above 1% : 0 of 651 
+samples above 5% : 0 of 651 

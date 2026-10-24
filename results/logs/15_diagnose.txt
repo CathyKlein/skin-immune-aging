@@ -1,0 +1,90 @@
+[  0.3 min] computing music_basis ...
+[ 10.5 min] basis saved; components: Disgn.mtx, S, M.S, M.theta, Sigma
+
+S (cell size factor per cell type)
+Interfollicular Epidermis        Pilosebaceous Unit                 B lineage 
+                  11714.9                   11028.3                    9686.5 
+      Eccrine sweat Gland                       cDC               Vascular EC 
+                   9379.3                    8567.9                    7628.3 
+                 Monocyte           Langerhans cell                Melanocyte 
+                   7463.5                    7094.9                    6463.3 
+               Fibroblast              Lymphatic EC                    Muscle 
+                   6030.4                    5874.8                    4971.7 
+               Macrophage              Other T cell                   NK cell 
+                   4759.2                    4195.1                    3393.9 
+              CD4+ T cell               CD8+ T cell                    Neural 
+                   3388.3                    2871.5                    2647.6 
+                Mast cell 
+                   1299.9 
+
+M.S (cell size factor per cell type)
+Interfollicular Epidermis        Pilosebaceous Unit                 B lineage 
+                  11714.9                   11028.3                    9686.5 
+      Eccrine sweat Gland                       cDC               Vascular EC 
+                   9379.3                    8567.9                    7628.3 
+                 Monocyte           Langerhans cell                Melanocyte 
+                   7463.5                    7094.9                    6463.3 
+               Fibroblast              Lymphatic EC                    Muscle 
+                   6030.4                    5874.8                    4971.7 
+               Macrophage              Other T cell                   NK cell 
+                   4759.2                    4195.1                    3393.9 
+              CD4+ T cell               CD8+ T cell                    Neural 
+                   3388.3                    2871.5                    2647.6 
+                Mast cell 
+                   1299.9 
+
+library size of each cell-type profile (column sums of design matrix)
+Interfollicular Epidermis        Pilosebaceous Unit                 B lineage 
+                    11715                     11028                      9686 
+      Eccrine sweat Gland                       cDC               Vascular EC 
+                     9379                      8568                      7628 
+                 Monocyte           Langerhans cell                Melanocyte 
+                     7464                      7095                      6463 
+               Fibroblast              Lymphatic EC                    Muscle 
+                     6030                      5875                      4972 
+               Macrophage              Other T cell                   NK cell 
+                     4759                      4195                      3394 
+              CD4+ T cell               CD8+ T cell                    Neural 
+                     3388                      2871                      2648 
+                Mast cell 
+                     1300 
+
+cells per coarse group
+
+                Appendage               Endothelial                Fibroblast 
+                     3000                      3000                      1500 
+                   Immune Interfollicular Epidermis                Melanocyte 
+                    14439                      1500                      1500 
+                   Muscle                    Neural 
+                     1500                      1500 
+[ 10.5 min] running music_prop at 8 coarse groups ...
+[ 18.3 min] coarse fit saved
+
+coarse: mean estimated fraction
+                   Neural Interfollicular Epidermis                Fibroblast 
+                   0.4587                    0.3377                    0.1430 
+                Appendage               Endothelial                Melanocyte 
+                   0.0215                    0.0160                    0.0156 
+                   Muscle                    Immune 
+                   0.0067                    0.0009 
+
+coarse: samples with an exactly zero estimate
+                Appendage               Endothelial                Fibroblast 
+                      128                        52                         0 
+                   Immune Interfollicular Epidermis                Melanocyte 
+                      256                         5                         9 
+                   Muscle                    Neural 
+                      430                         0 
+
+coarse: per-sample R-squared
+    Min.  1st Qu.   Median     Mean  3rd Qu.     Max. 
+-0.07809  0.17146  0.20317  0.20796  0.23677  0.49372 
+
+coarse, unweighted (Est.prop.allgene) for comparison
+Interfollicular Epidermis                Melanocyte                    Neural 
+                   0.7438                    0.1943                    0.0437 
+                Appendage                Fibroblast               Endothelial 
+                   0.0144                    0.0038                    0.0000 
+                   Immune                    Muscle 
+                   0.0000                    0.0000 
+[ 18.3 min] done
