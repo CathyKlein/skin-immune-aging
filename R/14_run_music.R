@@ -50,6 +50,11 @@ fit <- music_prop(bulk.mtx  = bulk,
                   verbose   = TRUE)
 step("music_prop finished")
 
+## ---- save immediately, before any diagnostic can fail ---------------------
+dir.create(OUTDIR, showWarnings = FALSE, recursive = TRUE)
+saveRDS(fit, file.path(OUTDIR, "music_fit.rds"))
+step("fit saved")
+
 P <- fit$Est.prop.weighted
 stopifnot(nrow(P) == ncol(bulk), ncol(P) == length(groups))
 
@@ -61,6 +66,10 @@ cat("any negative               : ", any(P < 0), "\n")
 rs <- rowSums(P)
 cat("row sums, min / max        : ", sprintf("%.6f / %.6f", min(rs), max(rs)), "\n")
 cat("rows summing to 1 (1e-6)   : ", sum(abs(rs - 1) < 1e-6), " of ", nrow(P), "\n")
+
+cat("\nsamples with an exactly zero estimate, per group\n")
+z <- sort(colSums(P == 0), decreasing = TRUE)
+for (g in names(z)) cat(sprintf("  %-26s %4d of %d\n", g, z[[g]], nrow(P)))
 
 cat("\nmean estimated fraction per group\n")
 mf <- sort(colMeans(P), decreasing = TRUE)
@@ -79,7 +88,8 @@ if (all(c("Monocyte", "Macrophage") %in% colnames(P))) {
   cat(sprintf("Spearman correlation       : %+.3f\n", rho))
   cat("pre-specified threshold    : -0.500\n")
   cat("decision                   : ",
-      if (rho < -0.5) "MERGE into mononuclear phagocyte"
+      if (is.na(rho)) "UNDEFINED - one group is constant"
+      else if (rho < -0.5) "MERGE into mononuclear phagocyte"
       else "KEEP separate", "\n")
 } else {
   cat("one of the two groups is absent from the estimate\n")
