@@ -426,3 +426,123 @@ deconvolution against a multi-study single-cell atlas did not recover the
 immune compartment, and the cell size factors derived from merged datasets
 were implausible by an order of magnitude for the cell types most affected
 by dissociation.
+
+---
+
+# Amendment 5 - 2026-10-24
+Made before any association between cell content and age or sex has been
+examined. Four deconvolution configurations have been run; none of their
+outputs has been regressed on age, sex or any covariate. The git history
+establishes that ordering.
+
+## What changes
+The primary measurement changes from MuSiC cell-type proportions to
+rank-based signature scores computed per sample. Deconvolution is abandoned
+for the primary outcome. The single-cell reference is retained, but only to
+derive marker gene sets.
+
+## Why - the evidence
+Pre-specified run, 19 groups: Neural 0.4418 of whole tissue; CD4+ T, CD8+ T,
+Other T, cDC and Monocyte estimated at exactly zero in all 651 samples;
+per-sample R-squared median 0.200, minimum -0.221. A negative R-squared means
+the model fits worse than the sample mean, indicating misspecification.
+
+Marker counts measured directly in the bulk: Schwann/neural markers total
+224 CPM, 0.022 per cent of library, so the 44 per cent neural estimate has no
+support in the data. Immune markers are present (macrophage 71 CPM, mast cell
+54 CPM, Langerhans 42 CPM, PTPRC 11 CPM), so an immune estimate near zero is
+a model error, not tissue absence. Adipocyte contamination was tested and
+excluded: 520 CPM, 0.05 per cent of library, no sample above 1 per cent.
+
+Cell size factors estimated by MuSiC from the reference: Neural 2,648, second
+lowest of nineteen, against 11,715 for interfollicular epidermis. Neurons and
+Schwann cells are large and RNA-rich; the factor is measuring dissociation
+survival, not cell size. MuSiC assumption A3 requires the ratio of average
+library size across cell types to be constant regardless of subject AND
+study; the reference merges 34 studies, so A3 does not hold here.
+
+Immune fraction across configurations:
+  19 groups, pre-specified     0.0190   0 of 651 at zero   R2 -0.221/0.200
+  8 coarse groups              0.0009   256 of 651         R2 -0.078/0.203
+  8 groups, uniform cell size  0.0007   275 of 651         R2 -0.102/0.210
+  7 groups, Neural removed     0.0019   215 of 651         R2 +0.012/0.235
+  7 groups, both               0.0010   218 of 651         R2 +0.009/0.237
+Removing Neural raises the minimum R-squared from -0.221 to +0.012,
+confirming that profile was acting as a sink. The immune compartment does not
+respond to any configuration. Collapsing the ten immune groups into one
+reduces the same quantity twenty-fold; an estimate that moves by a factor of
+twenty with relabelling is unstable, not merely low.
+
+## The decisive obstacle
+The pre-specified model applies a centred log-ratio transform, undefined at
+zero. With 215 to 275 samples estimated at exactly zero for the immune
+compartment, the primary model cannot be fitted. This is structural, not a
+judgement about plausibility.
+
+## The new measurement
+Per-sample rank-based signature score (singscore; Foroutan et al. 2018).
+Genes are ranked within each sample and a score reflects where a marker set
+sits in that ranking. Cell size factors play no part, and the systematic
+difference between full-length bulk sequencing and 3-prime single-cell
+sequencing largely cancels, that difference being close to monotone in gene
+length. Scores are always defined, so there are no zeros to obstruct
+modelling.
+
+## Marker derivation - rule fixed before any score is computed
+Candidate genes: the 31,745 genes of the analysis set, excluding the
+sex-linked genes listed in Amendment 3.
+A gene qualifies for a set if it is detected in at least 25 per cent of the
+cells of that group. This threshold is the default used by Seurat for marker
+detection and is adopted for that reason.
+Qualifying genes are ranked by log fold change of mean expression in the
+group against mean expression across all other groups.
+The top 50 genes form the marker set. The analysis is repeated with the top
+100 as a robustness check; the 50-gene result is the reported one.
+Genes may appear in more than one marker set. No de-duplication is applied:
+forcing sets apart would strip the most shared genes from transcriptionally
+similar types and distort exactly the comparisons of interest. Pairwise
+correlations between the resulting scores are reported.
+
+The rule is fixed here; the gene lists are whatever the rule produces.
+
+## Two levels of application
+Total immune signature: the rule is applied once with two groups, immune
+against structural, as defined by the compartment labels of Amendment 3.
+This surfaces pan-leukocyte genes such as PTPRC, which a group-level rule
+would reject because the comparison set would include the other immune types.
+Cell-type signatures: the rule is applied with the 19 analysis groups, giving
+one marker set per group, Langerhans cells included.
+
+## Outcomes
+Primary: total immune signature; Langerhans cell signature.
+Secondary: the remaining 18 group signatures.
+
+## Unchanged from earlier amendments
+Hypothesis. Model specification:
+  score ~ AGE_MID * SEX + factor(DTHHRDY) + SMTSISCH + SMRIN
+All 651 samples in the primary analysis, with sensitivity analyses
+S1 (exclude the 22 QC-flagged samples, n = 629), S2 (DTHHRDY == 0) and
+S3 (add SMEXNCRT + SMRRNART + SMDPMPRT).
+Benjamini-Hochberg correction across the group signatures.
+
+## Added sensitivity analysis
+S4: adjust for the interfollicular epidermis signature score. A rank-based
+score is relative to the whole transcriptome, so a rise in epidermal content
+with age would depress every other score mechanically. S4 tests whether any
+association survives that adjustment.
+
+## Stated limitations of the new measurement
+A score is a position on a scale, not a proportion. The work can no longer
+state what percentage of skin a cell type represents.
+Langerhans cells and cDC share a large part of their transcriptome, so their
+signatures will correlate. The correlation is reported and the Langerhans
+result is interpreted in light of it rather than independently of it.
+The top-50 cutoff is conventional rather than derived; the 100-gene
+robustness check exists for that reason.
+
+## Retained as a result
+The deconvolution failure is reported, not discarded: whole-tissue
+deconvolution against a multi-study single-cell atlas did not recover the
+immune compartment, and the cell size factors derived from merged datasets
+were implausible by an order of magnitude for the cell types most affected
+by dissociation.
