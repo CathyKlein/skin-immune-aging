@@ -1,0 +1,68 @@
+cell sizes (rows = POST50)
+   
+    female male
+  0     72  136
+  1    134  309
+
+======================================================================
+all brackets
+======================================================================
+
+TOTAL_immune   (n = 651)
+  POST50 in women      +0.012  [-0.282, +0.306]
+  POST50 in men        +0.035  [-0.180, +0.249]
+  menopause-specific   -0.023  [-0.375, +0.329]   p = 0.899
+  SE of contrast        0.179   (Amendment 6 predicted 0.18)
+  exceeds 0.50 SD      no
+
+Langerhans cell   (n = 651)
+  POST50 in women      -0.004  [-0.284, +0.276]
+  POST50 in men        +0.151  [-0.053, +0.355]
+  menopause-specific   -0.155  [-0.490, +0.180]   p = 0.365
+  SE of contrast        0.171   (Amendment 6 predicted 0.18)
+  exceeds 0.50 SD      no
+
+Mast cell   (n = 651)
+  POST50 in women      +0.105  [-0.188, +0.398]
+  POST50 in men        -0.067  [-0.281, +0.148]
+  menopause-specific   +0.172  [-0.179, +0.523]   p = 0.338
+  SE of contrast        0.179   (Amendment 6 predicted 0.18)
+  exceeds 0.50 SD      no
+
+======================================================================
+sensitivity: 40-49 bracket removed
+======================================================================
+
+TOTAL_immune   (n = 553)
+  POST50 in women      +0.150  [-0.240, +0.541]
+  POST50 in men        +0.076  [-0.194, +0.346]
+  menopause-specific   +0.075  [-0.383, +0.533]   p = 0.749
+  SE of contrast        0.234   (Amendment 6 predicted 0.18)
+  exceeds 0.50 SD      no
+
+Langerhans cell   (n = 553)
+  POST50 in women      -0.035  [-0.403, +0.333]
+  POST50 in men        +0.070  [-0.185, +0.324]
+  menopause-specific   -0.104  [-0.535, +0.327]   p = 0.635
+  SE of contrast        0.220   (Amendment 6 predicted 0.18)
+  exceeds 0.50 SD      no
+
+Mast cell   (n = 553)
+  POST50 in women      +0.252  [-0.137, +0.642]
+  POST50 in men        -0.010  [-0.279, +0.259]
+  menopause-specific   +0.263  [-0.194, +0.719]   p = 0.26
+  SE of contrast        0.233   (Amendment 6 predicted 0.18)
+  exceeds 0.50 SD      no
+
+BH-adjusted p across the three targets (main analysis)
+         signature     p     q
+            <char> <num> <num>
+1:    TOTAL_immune 0.899 0.899
+2: Langerhans cell 0.365 0.547
+3:       Mast cell 0.338 0.547
+
+written: results/tables/menopause_exploratory.csv
+
+Reminder (Amendment 6): effects below 0.50 SD are not reliably
+detectable here. A null does not exclude them, and a nominally
+significant result is hypothesis-generating only.
