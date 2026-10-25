@@ -1,0 +1,26 @@
+extreme-group sample sizes
+       
+        female male
+  young     33   77
+  old       74  168
+
+Swindell had 5 young and 5 old per sex.
+
+signature             women old-young      men old-young p(diverge)     q(BH)
+TOTAL_immune       +0.135 [-0.30,+0.57] +0.156 [-0.16,+0.48]      0.934     0.934
+CD4+ T cell        +0.249 [-0.18,+0.68] +0.133 [-0.18,+0.45]      0.643     0.827
+CD8+ T cell        +0.385 [-0.05,+0.82] +0.222 [-0.10,+0.54]      0.516     0.827
+Other T cell       +0.239 [-0.18,+0.66] +0.022 [-0.29,+0.33]      0.377     0.827
+B lineage          +0.114 [-0.32,+0.55] -0.087 [-0.41,+0.23]      0.428     0.827
+Macrophage         +0.012 [-0.41,+0.43] +0.141 [-0.17,+0.45]      0.598     0.827
+cDC                +0.029 [-0.38,+0.44] +0.129 [-0.18,+0.43]      0.677     0.827
+Monocyte           +0.008 [-0.41,+0.42] +0.143 [-0.16,+0.45]      0.576     0.827
+Langerhans cell    -0.063 [-0.46,+0.33] +0.061 [-0.23,+0.35]      0.593     0.827
+Mast cell          +0.279 [-0.16,+0.71] +0.064 [-0.26,+0.39]      0.396     0.827
+Melanocyte         -0.704 [-1.10,-0.31] -0.674 [-0.96,-0.38]      0.893     0.934
+
+Swindell's claim: women positive, men negative, for T cells, B cells,
+macrophages, dendritic cells and monocytes.
+signatures matching that pattern in sign: 1 of 7
+
+written: results/tables/swindell_design.csv
