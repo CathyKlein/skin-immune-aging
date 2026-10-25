@@ -1,0 +1,49 @@
+reading TPM matrix (slow) ...
+gct: 74628 x 653 
+genes found: 18 of 18 
+         used (Mb) gc trigger  (Mb) limit (Mb) max used  (Mb)
+Ncells 383643 20.5     700311  37.5         NA   700311  37.5
+Vcells 792384  6.1   70522362 538.1      24576 77666984 592.6
+samples: 651 
+
+gene          mean   age/dec     p(age)     q(BH)       RIN    p(int)
+TYR           3.18   -0.1762   7.36e-09  1.32e-07   +0.4560     0.625
+MLANA         3.54   -0.1407   1.89e-07   1.7e-06   +0.3350     0.967
+CDKN2A        0.47   +0.0423   3.61e-06  2.17e-05   +0.0386     0.934
+DCT           4.50   -0.1350   0.000103  0.000466   +0.4827     0.912
+PMEL          5.32   -0.1056    0.00643    0.0232   +0.4964     0.303
+PTPRC         1.82   +0.0425       0.05      0.15   +0.1340     0.963
+LMNB1         3.16   +0.0260      0.143     0.368   +0.2740      0.88
+CD3E          2.15   +0.0348      0.166     0.374   +0.1404     0.456
+CD207         5.01   +0.0463       0.19      0.38   +0.3153     0.657
+CD68          4.77   -0.0349      0.276     0.497   +0.0987     0.845
+ACTB         10.39   +0.0142      0.357     0.569   +0.1232      0.11
+GAPDH        10.39   +0.0147      0.379     0.569   +0.2362     0.479
+ELN           5.64   +0.0295      0.451     0.624   +0.0804    0.0548
+CDKN1A        8.08   +0.0117       0.54     0.694   +0.0383     0.892
+TPSAB1        5.20   +0.0115      0.755     0.887   -0.0025     0.216
+COL1A2        7.68   -0.0128      0.789     0.887   +0.4018     0.134
+COL1A1        7.73   +0.0090      0.857     0.887   +0.3756     0.259
+COL3A1        6.92   -0.0065      0.887     0.887   +0.4342     0.205
+
+expectations
+  TYR      melanocyte - expect decline
+  MLANA    melanocyte - expect decline
+  CDKN2A   p16, senescence - expect increase
+  DCT      melanocyte - expect decline
+  PMEL     melanocyte - expect decline
+  PTPRC    pan-leukocyte - flat in the signature analysis
+  LMNB1    lamin B1 - expect decrease with senescence
+  CD3E     T cell - flat in the signature analysis
+  CD207    Langerhans - flat in the signature analysis
+  CD68     macrophage - flat in the signature analysis
+  ACTB     housekeeping - expect flat
+  GAPDH    housekeeping - expect flat
+  ELN      elastin - literature says decline
+  CDKN1A   p21, senescence - expect increase
+  TPSAB1   mast cell
+  COL1A2   dermal collagen - literature says decline
+  COL1A1   dermal collagen - literature says decline
+  COL3A1   dermal collagen - literature says decline
+
+written: results/tables/gene_level_control.csv
