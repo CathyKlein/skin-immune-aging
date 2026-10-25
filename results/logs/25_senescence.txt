@@ -1,0 +1,87 @@
+           used  (Mb) gc trigger   (Mb) limit (Mb)  max used   (Mb)
+Ncells  8269052 441.7   12832545  685.4         NA  11432241  610.6
+Vcells 95085866 725.5  294533451 2247.2      24576 306000344 2334.6
+SAUL_SEN_MAYO                                               124
+FRIDMAN_SENESCENCE_UP                                        77
+REACTOME_CELLULAR_SENESCENCE                                197
+REACTOME_SENESCENCE_ASSOCIATED_SECRETORY_PHENOTYPE_SASP     111
+FRIDMAN_SENESCENCE_DN                                        13
+
+reading TPM matrix (slow) ...
+            used  (Mb) gc trigger   (Mb) limit (Mb)  max used   (Mb)
+Ncells   8383698 447.8   12832545  685.4         NA  11432241  610.6
+Vcells 116231004 886.8  294533451 2247.2      24576 306000344 2334.6
+expression matrix: 31745 x 651 
+immune marker genes: 447   all marker genes: 928 
+
+                                                       set n_set n_mapped
+                                                    <char> <int>    <int>
+1:                                           SAUL_SEN_MAYO   124      124
+2:                                   FRIDMAN_SENESCENCE_UP    77       77
+3:                            REACTOME_CELLULAR_SENESCENCE   197      186
+4: REACTOME_SENESCENCE_ASSOCIATED_SECRETORY_PHENOTYPE_SASP   111      103
+5:                                   FRIDMAN_SENESCENCE_DN    13       12
+   n_immune_overlap n_after_immune n_after_marker
+              <int>          <int>          <int>
+1:               16            108            100
+2:                3             74             66
+3:                3            183            182
+4:                2            101            100
+5:                0             12             11
+
+TPM vs counts total immune score, Spearman: 0.994
+
+correlation of each senescence score with total immune (counts basis)
+  SAUL_SEN_MAYO                                              full    +0.576
+  SAUL_SEN_MAYO                                              no_imm  +0.505
+  SAUL_SEN_MAYO                                              no_mk   +0.497
+  FRIDMAN_SENESCENCE_UP                                      full    +0.319
+  FRIDMAN_SENESCENCE_UP                                      no_imm  +0.277
+  FRIDMAN_SENESCENCE_UP                                      no_mk   +0.244
+  REACTOME_CELLULAR_SENESCENCE                               full    -0.059
+  REACTOME_CELLULAR_SENESCENCE                               no_imm  -0.068
+  REACTOME_CELLULAR_SENESCENCE                               no_mk   -0.069
+  REACTOME_SENESCENCE_ASSOCIATED_SECRETORY_PHENOTYPE_SASP    full    -0.047
+  REACTOME_SENESCENCE_ASSOCIATED_SECRETORY_PHENOTYPE_SASP    no_imm  -0.055
+  REACTOME_SENESCENCE_ASSOCIATED_SECRETORY_PHENOTYPE_SASP    no_mk   -0.057
+  FRIDMAN_SENESCENCE_DN                                      full    +0.230
+  FRIDMAN_SENESCENCE_DN                                      no_imm  +0.230
+  FRIDMAN_SENESCENCE_DN                                      no_mk   +0.203
+
+--- AGE effect (SD per decade) ---
+set                                                        variant      age           95% CI          p     q(BH)
+SAUL_SEN_MAYO                                              full      +0.038 [-0.027,+0.103]      0.254     0.805
+REACTOME_CELLULAR_SENESCENCE                               full      -0.012 [-0.065,+0.040]      0.649     0.805
+FRIDMAN_SENESCENCE_DN                                      full      +0.012 [-0.053,+0.078]       0.71     0.805
+REACTOME_SENESCENCE_ASSOCIATED_SECRETORY_PHENOTYPE_SASP    full      -0.010 [-0.063,+0.044]      0.725     0.805
+FRIDMAN_SENESCENCE_UP                                      full      +0.008 [-0.056,+0.072]      0.805     0.805
+SAUL_SEN_MAYO                                              no_imm    +0.032 [-0.034,+0.097]      0.343      0.87
+REACTOME_CELLULAR_SENESCENCE                               no_imm    -0.012 [-0.065,+0.041]      0.656      0.87
+FRIDMAN_SENESCENCE_DN                                      no_imm    +0.012 [-0.053,+0.078]       0.71      0.87
+REACTOME_SENESCENCE_ASSOCIATED_SECRETORY_PHENOTYPE_SASP    no_imm    -0.010 [-0.064,+0.044]      0.729      0.87
+FRIDMAN_SENESCENCE_UP                                      no_imm    -0.005 [-0.070,+0.060]       0.87      0.87
+SAUL_SEN_MAYO                                              no_mk     +0.031 [-0.034,+0.096]      0.345      0.91
+FRIDMAN_SENESCENCE_DN                                      no_mk     +0.022 [-0.043,+0.087]      0.515      0.91
+REACTOME_CELLULAR_SENESCENCE                               no_mk     -0.012 [-0.065,+0.041]      0.655      0.91
+REACTOME_SENESCENCE_ASSOCIATED_SECRETORY_PHENOTYPE_SASP    no_mk     -0.010 [-0.064,+0.044]      0.728      0.91
+FRIDMAN_SENESCENCE_UP                                      no_mk     -0.001 [-0.065,+0.064]      0.984     0.984
+
+--- SEX and interaction ---
+set                                                        variant  sex M-F     p(sex)     p(int)
+SAUL_SEN_MAYO                                              full      +0.023      0.786      0.844
+REACTOME_CELLULAR_SENESCENCE                               full      +0.083      0.225      0.419
+FRIDMAN_SENESCENCE_DN                                      full      -0.234    0.00603      0.701
+REACTOME_SENESCENCE_ASSOCIATED_SECRETORY_PHENOTYPE_SASP    full      +0.085      0.222       0.33
+FRIDMAN_SENESCENCE_UP                                      full      +0.052      0.527      0.146
+SAUL_SEN_MAYO                                              no_imm    +0.051      0.545      0.629
+REACTOME_CELLULAR_SENESCENCE                               no_imm    +0.082       0.23      0.407
+FRIDMAN_SENESCENCE_DN                                      no_imm    -0.234    0.00603      0.701
+REACTOME_SENESCENCE_ASSOCIATED_SECRETORY_PHENOTYPE_SASP    no_imm    +0.087      0.214      0.313
+FRIDMAN_SENESCENCE_UP                                      no_imm    +0.087      0.303      0.185
+SAUL_SEN_MAYO                                              no_mk     +0.064      0.448      0.683
+FRIDMAN_SENESCENCE_DN                                      no_mk     -0.256    0.00249       0.89
+REACTOME_CELLULAR_SENESCENCE                               no_mk     +0.082      0.234      0.412
+REACTOME_SENESCENCE_ASSOCIATED_SECRETORY_PHENOTYPE_SASP    no_mk     +0.086      0.218      0.318
+FRIDMAN_SENESCENCE_UP                                      no_mk     +0.100      0.231      0.274
+
+written: results/tables/senescence_models.csv

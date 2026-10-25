@@ -1,0 +1,49 @@
+           used  (Mb) gc trigger   (Mb) limit (Mb)  max used   (Mb)
+Ncells  1079223  57.7    1649247   88.1         NA   1128163   60.3
+Vcells 82200056 627.2  248259546 1894.1      24576 288592498 2201.8
+genes across the five sets: 385 
+reading TPM matrix ...
+           used  (Mb) gc trigger   (Mb) limit (Mb)  max used   (Mb)
+Ncells  1194014  63.8    2411767  128.9         NA   1340115   71.6
+Vcells 83153292 634.5  248259546 1894.1      24576 288592498 2201.8
+genes tested: 373 
+
+--- linear vs factor age ---
+SAUL_SEN_MAYO                                              F =  0.83  p = 0.505
+    bracket means:  20-29 -0.18  30-39 -0.21  40-49 +0.06  50-59 -0.05  60-69 +0.09  70-79 +0.26 
+FRIDMAN_SENESCENCE_UP                                      F =  0.59  p = 0.673
+    bracket means:  20-29 -0.16  30-39 -0.16  40-49 -0.01  50-59 +0.01  60-69 +0.05  70-79 +0.20 
+REACTOME_CELLULAR_SENESCENCE                               F =  1.23  p = 0.297
+    bracket means:  20-29 -0.40  30-39 -0.15  40-49 -0.24  50-59 +0.05  60-69 +0.15  70-79 +0.38 
+REACTOME_SENESCENCE_ASSOCIATED_SECRETORY_PHENOTYPE_SASP    F =  1.31  p = 0.264
+    bracket means:  20-29 -0.39  30-39 -0.16  40-49 -0.23  50-59 +0.06  60-69 +0.14  70-79 +0.37 
+FRIDMAN_SENESCENCE_DN                                      F =  1.78  p = 0.131
+    bracket means:  20-29 +0.15  30-39 -0.09  40-49 +0.15  50-59 -0.05  60-69 -0.07  70-79 +0.36 
+CDKN2A (gene)                                              F =  0.87  p = 0.48
+    bracket means:  20-29 -0.36  30-39 -0.44  40-49 -0.03  50-59 +0.02  60-69 +0.16  70-79 +0.29 
+
+--- how many genes in each set move with age ---
+SAUL_SEN_MAYO                                              tested 124   up  7   down  1  (q<0.05)
+FRIDMAN_SENESCENCE_UP                                      tested  77   up  6   down  0  (q<0.05)
+REACTOME_CELLULAR_SENESCENCE                               tested 186   up 24   down  1  (q<0.05)
+REACTOME_SENESCENCE_ASSOCIATED_SECRETORY_PHENOTYPE_SASP    tested 103   up 10   down  0  (q<0.05)
+FRIDMAN_SENESCENCE_DN                                      tested  12   up  1   down  0  (q<0.05)
+
+top 15 senescence-set genes by age association
+  CDKN2A        +0.0423  p = 3.61e-06   q = 0.00135
+  CXCL10        +0.1577  p = 4.18e-05   q = 0.00779
+  MDM2          +0.0420  p = 9.94e-05   q = 0.0106
+  SMURF2        +0.0472  p = 0.000152   q = 0.0106
+  WNT2          -0.0730  p = 0.000176   q = 0.0106
+  CCNE2         +0.0425  p = 0.000179   q = 0.0106
+  ANAPC10       +0.0456  p = 0.000212   q = 0.0106
+  STAT1         +0.0581  p = 0.000253   q = 0.0106
+  IL1A          +0.0886  p = 0.000257   q = 0.0106
+  MARCKS        +0.0660  p = 0.000345   q = 0.0129
+  RAD50         +0.0399  p = 0.000466   q = 0.0158
+  ANAPC16       +0.0413  p = 0.000649   q = 0.0196
+  RNF2          +0.0390  p = 0.000683   q = 0.0196
+  GDF15         +0.1193  p = 0.000815   q = 0.0217
+  VEGFA         +0.1101  p = 0.00093    q = 0.0231
+
+written: results/tables/senescence_gene_census.csv
