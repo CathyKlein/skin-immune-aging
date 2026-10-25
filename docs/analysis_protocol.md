@@ -546,3 +546,64 @@ deconvolution against a multi-study single-cell atlas did not recover the
 immune compartment, and the cell size factors derived from merged datasets
 were implausible by an order of magnitude for the cell types most affected
 by dissociation.
+
+---
+
+# Amendment 6 - 2026-10-25
+EXPLORATORY. Written and committed before the analysis it describes is run,
+but after the confirmatory results of Amendments 4 and 5 were seen. Nothing
+here is confirmatory and no result from it revises any pre-specified outcome.
+
+## Question
+Whether any of the cell-type signatures differs between women before and
+after the menopause, beyond what ageing alone would produce.
+
+## Why the obvious comparison is not valid
+GTEx records no menopausal status. The only available proxy is age, so
+"postmenopausal" and "older" are the same variable within women. A
+within-women comparison of under-50 against 50-and-over cannot distinguish
+menopause from five further decades of ageing and will not be made.
+
+## Design
+Men are used as the ageing control, since they age without menopause:
+  score ~ POST50 * SEX + factor(DTHHRDY) + SMTSISCH + SMRIN
+  POST50 = 1 for age brackets 50-59, 60-69, 70-79; 0 otherwise
+The main effect of POST50 is ageing common to both sexes. The menopause-
+specific quantity is the difference between the POST50 effect in women and
+the POST50 effect in men, that is the negative of the POST50 x male
+interaction coefficient. Scores are standardised, so effects are in SD.
+
+## Signatures tested - three, fixed here
+  TOTAL_immune      primary outcome
+  Langerhans cell   primary outcome
+  Mast cell         the only immune signature with a sex main effect
+                    surviving BH correction (q = 0.046, 2026-10-24)
+Testing all 21 after seeing that result would be selection on the outcome.
+
+## Power, stated before the result
+Cell sizes: women 72 before / 134 after; men 136 / 309.
+The standard error of the interaction is approximately
+  sqrt(1/72 + 1/134 + 1/136 + 1/309) = 0.18 SD
+so 80 per cent power corresponds to an effect of about 0.50 SD. For
+comparison, the largest sex difference observed across all 21 signatures was
+0.478 SD (Pilosebaceous Unit). This analysis can therefore detect only a
+menopause effect larger than the largest sex dimorphism measured in this
+tissue.
+
+## Rules of interpretation, fixed here
+Effect sizes with 95 per cent confidence intervals are the reported output.
+P-values are secondary.
+A null result does not exclude effects smaller than 0.50 SD and will not be
+described as evidence of no effect.
+A significant result is to be treated as hypothesis-generating. At this power
+a nominally significant finding is more likely to be a false positive than a
+true one, and any true effect it reflects will be overestimated in size.
+No result from this analysis will appear as a poster panel unless the point
+estimate exceeds 0.50 SD and survives sensitivity analysis S1.
+
+## Known misclassification
+The 40-49 bracket contains perimenopausal and postmenopausal women; the
+50-59 bracket contains some premenopausal women. Misclassification in both
+directions biases the estimate toward zero. One sensitivity analysis is
+pre-specified: repeat with the 40-49 bracket removed from both sexes. With
+33 premenopausal women remaining it is reported for completeness only.
