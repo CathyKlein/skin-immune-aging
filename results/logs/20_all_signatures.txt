@@ -1,0 +1,80 @@
+signatures: 21    n = 651 
+
+--- AGE, pooled across sex (SD per decade) ---
+signature                       slope             95% CI         p     q(BH)
+Melanocyte                     -0.198  [-0.259,-0.138] 3.302e-10 6.273e-09
+CD8+ T cell                    +0.077  [+0.011,+0.143]   0.02187    0.2078
+Lymphatic EC                   +0.051  [-0.014,+0.116]    0.1276     0.669
+CD4+ T cell                    +0.050  [-0.016,+0.115]    0.1408     0.669
+NK cell                        +0.045  [-0.021,+0.111]    0.1832    0.6963
+TOTAL_immune                   +0.038  [-0.028,+0.104]    0.2558         -
+Langerhans cell                +0.029  [-0.033,+0.092]    0.3586    0.8296
+cDC                            +0.029  [-0.035,+0.093]    0.3752    0.8296
+Other T cell                   +0.028  [-0.037,+0.093]    0.4051    0.8296
+Interfollicular Epidermis      -0.026  [-0.091,+0.040]     0.441    0.8296
+Neural                         -0.026  [-0.091,+0.040]    0.4442    0.8296
+B lineage                      -0.024  [-0.090,+0.042]    0.4803    0.8296
+Pilosebaceous Unit             -0.018  [-0.079,+0.043]    0.5573    0.8823
+Mast cell                      +0.017  [-0.049,+0.083]    0.6066    0.8866
+TOTAL_structural               +0.009  [-0.057,+0.076]    0.7796         -
+Eccrine sweat Gland            -0.007  [-0.072,+0.059]    0.8411    0.9358
+Monocyte                       -0.005  [-0.067,+0.058]    0.8807    0.9358
+Vascular EC                    +0.004  [-0.061,+0.070]    0.8998    0.9358
+Macrophage                     +0.003  [-0.060,+0.066]    0.9237    0.9358
+Fibroblast                     +0.003  [-0.061,+0.067]    0.9308    0.9358
+Muscle                         +0.003  [-0.063,+0.069]    0.9358    0.9358
+
+--- AGE x SEX interaction ---
+signature                       slope F    slope M         p     q(BH)
+Neural                           +0.097     -0.081  0.006099    0.1159
+Eccrine sweat Gland              +0.103     -0.056   0.01348    0.1281
+Fibroblast                       +0.069     -0.027    0.1298    0.7458
+Muscle                           +0.067     -0.026     0.157    0.7458
+Other T cell                     +0.077     +0.005    0.2705    0.7537
+Mast cell                        +0.067     -0.005    0.2744    0.7537
+TOTAL_structural                 +0.059     -0.013    0.2779         -
+NK cell                          +0.087     +0.026     0.358    0.7537
+Lymphatic EC                     +0.087     +0.034    0.4105    0.7537
+CD8+ T cell                      +0.111     +0.062    0.4499    0.7537
+cDC                              +0.001     +0.042    0.5204    0.7537
+Langerhans cell                  +0.003     +0.042    0.5319    0.7537
+Monocyte                         -0.031     +0.007    0.5373    0.7537
+CD4+ T cell                      +0.077     +0.037    0.5458    0.7537
+B lineage                        +0.001     -0.035    0.5833    0.7537
+Melanocyte                       -0.218     -0.190    0.6473    0.7537
+Vascular EC                      +0.023     -0.004    0.6704    0.7537
+Pilosebaceous Unit               -0.001     -0.026    0.6744    0.7537
+Macrophage                       -0.012     +0.010    0.7291    0.7644
+Interfollicular Epidermis        -0.039     -0.020    0.7644    0.7644
+TOTAL_immune                     +0.033     +0.041    0.8999         -
+
+--- SEX main effect (male minus female, SD) ---
+signature                          diff         p     q(BH)
+Pilosebaceous Unit               +0.478 2.519e-09 4.786e-08
+Eccrine sweat Gland              +0.327 0.0001256  0.001194
+Fibroblast                       -0.241  0.003786   0.02398
+Mast cell                        -0.222  0.009785   0.04648
+Lymphatic EC                     -0.198    0.0189   0.07184
+Interfollicular Epidermis        -0.159   0.06023    0.1907
+B lineage                        +0.148   0.08368    0.2229
+Monocyte                         -0.136   0.09385    0.2229
+Macrophage                       -0.112    0.1712    0.3614
+Melanocyte                       +0.102    0.1987    0.3775
+Vascular EC                      +0.087     0.308     0.532
+Langerhans cell                  +0.061    0.4563    0.6678
+Other T cell                     +0.063    0.4569    0.6678
+TOTAL_immune                     -0.050    0.5616         -
+NK cell                          -0.049    0.5675    0.7389
+Muscle                           +0.047    0.5842    0.7389
+CD4+ T cell                      +0.042    0.6223    0.7389
+TOTAL_structural                 -0.029    0.7385         -
+CD8+ T cell                      +0.026    0.7597     0.849
+Neural                           -0.012    0.8859    0.9352
+cDC                              -0.003    0.9672    0.9672
+
+written: results/tables/all_signature_models_50.csv
+
+signatures with q(BH) < 0.05
+  age        : 1 
+  sex        : 4 
+  interaction: 0 
