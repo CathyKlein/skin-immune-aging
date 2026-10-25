@@ -607,3 +607,66 @@ The 40-49 bracket contains perimenopausal and postmenopausal women; the
 directions biases the estimate toward zero. One sensitivity analysis is
 pre-specified: repeat with the 40-49 bracket removed from both sexes. With
 33 premenopausal women remaining it is reported for completeness only.
+
+---
+
+# Amendment 7 - 2026-10-26
+EXPLORATORY. Written and committed before the analysis is run, after the
+confirmatory results of Amendments 4 to 6 were seen. Nothing here revises a
+pre-specified outcome.
+
+## Question
+Whether senescence-associated transcriptional burden changes with age in
+sun-protected skin, and whether any such change is separable from immune
+cell content.
+
+## What cannot be claimed
+Bulk tissue gives one value per gene for the whole sample. Senescence cannot
+be attributed to fibroblasts or to any other cell type, because CDKN2A and
+the SASP genes are expressed by several cell types. The measured quantity is
+tissue-level senescence-associated transcriptional burden, and it will be
+named that way throughout.
+
+## Gene sets - fixed here, taken from MSigDB, not assembled by us
+  SAUL_SEN_MAYO                              124   standard burden score
+  FRIDMAN_SENESCENCE_UP                       77   human fibroblast-derived
+  REACTOME_CELLULAR_SENESCENCE               212   pathway machinery
+  REACTOME_SENESCENCE_ASSOCIATED_SECRETORY_PHENOTYPE_SASP  118  secretory arm
+  FRIDMAN_SENESCENCE_DN                       13   directional control
+Rejected: CHICAS_RB1_TARGETS_SENESCENT (708; effectively a proliferation
+set), GOBP_CELLULAR_SENESCENCE (redundant with Reactome), the WP metabolic
+subsets (too narrow to score reliably).
+
+## The circularity problem and how it is handled
+Senescence sets contain chemokines and cytokines that are also markers of
+immune cells. A rise in such a score could reflect senescence or immune
+infiltration. Two safeguards, both fixed here:
+  1. Each score is reported twice: on the full set, and after removing every
+     gene that also appears in any of the 21 immune marker sets derived in
+     Amendment 5. The number of genes removed is reported for each set.
+  2. The Spearman correlation between each senescence score and the total
+     immune signature is reported before any model is interpreted. Above
+     0.70 the two are not separable in this data and that is the finding.
+
+## Method
+Rank-based scores (singscore), as in Amendment 5, computed on the same
+31,745-gene analysis set. Model unchanged:
+  score ~ AGE_MID * SEXF + factor(DTHHRDY) + SMTSISCH + SMRIN
+All 651 samples. Benjamini-Hochberg across the five sets.
+
+## Note on the expression matrix
+The primary signature scores were computed from read counts on the VM. These
+scores are computed from the TPM matrix, which is the copy held locally.
+Ranks differ slightly between the two because TPM is length-normalised. A
+TPM-based total immune score is therefore computed alongside, and its
+correlation with the counts-based version is reported. If that correlation is
+high the two bases are interchangeable for rank-based scoring; if it is not,
+this analysis is repeated on the counts matrix before anything is reported.
+
+## Pre-stated interpretation
+A rise in the machinery sets with flat immune signatures, surviving removal
+of immune-overlapping genes, supports senescence accumulating without
+immune infiltration.
+A rise confined to the secretory set that disappears on gene removal
+indicates immune signal wearing a senescence label, and will be reported as
+such.
