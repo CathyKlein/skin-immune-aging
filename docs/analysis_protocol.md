@@ -670,3 +670,9 @@ immune infiltration.
 A rise confined to the secretory set that disappears on gene removal
 indicates immune signal wearing a senescence label, and will be reported as
 such.
+
+### Amendment 7 - addendum, 2026-10-27
+Amendment 7 above carries the date 2026-10-26 in its heading. It was written
+and committed on 2026-10-25; the git history is authoritative. The date in
+the heading is a transcription error and is corrected here rather than by
+editing the original text.
