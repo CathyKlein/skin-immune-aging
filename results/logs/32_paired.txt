@@ -1,0 +1,79 @@
+paired samples: 1118    donors: 559 
+outcomes: 31 
+
+within-donor differences in technical covariates
+  RIN      median +0.30   IQR 1.30
+  ischemic median -11.0   IQR 98.0  (minutes)
+
+============================================================================================
+PRIMARY: total compartments
+============================================================================================
+outcome                       exp-prot             95% CI          p     q(BH)
+TOTAL_structural                +0.529  [+0.418,+0.639]   1.85e-19         -
+TOTAL_immune                    -0.215  [-0.313,-0.116]   2.49e-05         -
+
+============================================================================================
+PRIMARY: individual genes
+============================================================================================
+outcome                       exp-prot             95% CI          p     q(BH)
+gene_CDKN1A                     -0.303  [-0.386,-0.220]   3.28e-12  8.21e-12
+gene_LMNB1                      -0.286  [-0.364,-0.207]   2.78e-12  8.21e-12
+gene_CDKN2A                     +0.198  [+0.092,+0.305]   0.000293  0.000488
+gene_TP53                       +0.055  [-0.029,+0.139]      0.201     0.252
+gene_MDM2                       +0.054  [-0.043,+0.152]      0.276     0.276
+
+============================================================================================
+SECONDARY: the 19 cell-type signatures
+============================================================================================
+outcome                       exp-prot             95% CI          p     q(BH)
+Muscle                          +0.745  [+0.635,+0.854]   1.83e-35  3.48e-34
+Pilosebaceous Unit              -0.637  [-0.731,-0.543]   4.97e-35  4.72e-34
+B lineage                       -0.566  [-0.655,-0.477]   1.59e-31     1e-30
+Other T cell                    -0.554  [-0.649,-0.459]   2.84e-27  1.35e-26
+CD4+ T cell                     -0.503  [-0.602,-0.404]   1.09e-21  4.14e-21
+CD8+ T cell                     -0.449  [-0.544,-0.355]   2.53e-19  8.02e-19
+Eccrine sweat Gland             +0.377  [+0.265,+0.488]   9.11e-11  2.47e-10
+Lymphatic EC                    +0.290  [+0.183,+0.396]   1.33e-07  2.52e-07
+Fibroblast                      +0.283  [+0.180,+0.386]    1.1e-07  2.33e-07
+Langerhans cell                 -0.267  [-0.359,-0.176]    1.6e-08  3.79e-08
+Vascular EC                     +0.226  [+0.114,+0.337]   8.58e-05  0.000136
+Melanocyte                      +0.211  [+0.119,+0.302]   7.67e-06  1.32e-05
+NK cell                         -0.193  [-0.290,-0.096]   0.000113  0.000165
+Mast cell                       +0.142  [+0.046,+0.239]    0.00406   0.00551
+Neural                          -0.110  [-0.213,-0.006]      0.038    0.0481
+Macrophage                      +0.094  [-0.007,+0.196]     0.0692    0.0822
+cDC                             -0.059  [-0.153,+0.034]      0.214     0.239
+Interfollicular Epidermis       -0.054  [-0.174,+0.065]      0.373     0.394
+Monocyte                        +0.023  [-0.070,+0.117]      0.622     0.622
+
+============================================================================================
+SECONDARY: senescence sets
+============================================================================================
+outcome                       exp-prot             95% CI          p     q(BH)
+REACTOME_CELLULAR_SENESCENCE__full    -0.532  [-0.622,-0.443]   1.94e-28  9.69e-28
+REACTOME_SENESCENCE_ASSOCIATED_SECRETORY_PHENOTYPE_SASP__full    -0.499  [-0.591,-0.408]   2.46e-24  6.14e-24
+FRIDMAN_SENESCENCE_UP__full     +0.182  [+0.078,+0.286]   0.000629   0.00105
+FRIDMAN_SENESCENCE_DN__full     +0.080  [-0.027,+0.187]      0.141     0.177
+SAUL_SEN_MAYO__full             +0.020  [-0.077,+0.117]      0.686     0.686
+
+============================================================================================
+Does the exposed-protected gap widen with age? (SD per decade)
+outcome                       age slope          p      q(BH)
+gene_CDKN2A                     +0.1242    0.00152          -
+Mast cell                       +0.0948    0.00833     0.0158
+Melanocyte                      +0.0807     0.0174     0.0301
+TOTAL_immune                    +0.0730     0.0476          -
+Langerhans cell                 -0.0539      0.113      0.165
+gene_MDM2                       +0.0488      0.176          -
+gene_TP53                       -0.0422      0.178          -
+gene_LMNB1                      -0.0173      0.554          -
+gene_CDKN1A                     -0.0128      0.681          -
+
+Amendment 8 designated Pilosebaceous Unit in advance as the illustration
+of the site confound (hair follicle density differs between leg and pubis
+for reasons unrelated to sun):
+    delta        p
+    <num>    <num>
+1: -0.637 4.97e-35
+
+written: results/tables/paired_photoexposure.csv

@@ -1,0 +1,62 @@
+reading TPM matrix ...
+         used (Mb) gc trigger  (Mb) limit (Mb) max used  (Mb)
+Ncells 383658 20.5     700311  37.5         NA   700311  37.5
+Vcells 796309  6.1   70522357 538.1      24576 77667583 592.6
+genes found: 21 of 21 
+
+============================================================
+CDKN2A - covariate decomposition
+============================================================
+model                 age/dec          p
+age alone             +0.0401   1.21e-06
++ sex                 +0.0396   1.36e-06
++ Hardy               +0.0408   7.89e-06
++ ischemic time       +0.0406   8.94e-06
++ RIN (full)          +0.0423   3.61e-06
+
+============================================================
+MDM2 - covariate decomposition
+============================================================
+model                 age/dec          p
+age alone             +0.0499   4.06e-07
++ sex                 +0.0508   1.74e-07
++ Hardy               +0.0404   0.000175
++ ischemic time       +0.0402    0.00019
++ RIN (full)          +0.0420   9.94e-05
+
+============================================================
+LMNB1 - covariate decomposition
+============================================================
+model                 age/dec          p
+age alone             +0.0708   0.000134
++ sex                 +0.0704   0.000146
++ Hardy               +0.0158      0.406
++ ischemic time       +0.0140       0.46
++ RIN (full)          +0.0260      0.143
+
+============================================================================================
+fully adjusted: age and sex effects on senotherapeutic target genes
+gene           mean   age/dec    q(age)   sex M-F    q(sex)  compound class
+CDKN2A         0.47   +0.0423  7.58e-05   +0.0750   0.00637  p16 - reference marker
+MDM2           4.17   +0.0420   0.00104   -0.1205  0.000239  UBX0101, nutlins
+HSP90AA1       8.46   +0.0408     0.113   -0.0994    0.0637  HSP90 inhibitors
+IL1B           0.78   +0.0450     0.155   +0.0190     0.835  SASP - senomorphic
+TP53           4.67   +0.0242     0.155   +0.0065     0.835  reference
+BCL2           2.54   +0.0254     0.186   -0.1075   0.00637  navitoclax / ABT-737
+MCL1           8.20   +0.0309     0.186   -0.1308   0.00691  BH3 family
+FOXO4          4.50   -0.0177     0.281   -0.0907   0.00637  FOXO4-DRI
+LMNB1          3.16   +0.0260     0.281   -0.0094     0.835  reference, expected down
+SERPINE1       4.22   +0.0594     0.281   -0.0236     0.835  PAI-1 - senomorphic
+NFKB1          5.09   +0.0158     0.281   -0.0499      0.15  SASP - senomorphic
+GLS            4.67   +0.0308     0.281   -0.0165     0.835  glutaminase inhibitors
+HSP90AB1       9.54   +0.0129     0.385   -0.0437     0.206  HSP90 inhibitors
+IL6            1.84   +0.0505     0.407   +0.0660     0.835  SASP - senomorphic
+BCL2L1         6.08   +0.0117     0.407   -0.0063     0.835  Bcl-xL - navitoclax, A1331852
+PIK3CD         2.37   +0.0145     0.407   -0.0493     0.284  dasatinib + quercetin
+BCL2L2         5.88   +0.0105      0.42   -0.1140  0.000569  Bcl-w - navitoclax
+CDKN1A         8.08   +0.0117      0.63   +0.0887     0.145  p21 - reference marker
+ATP1A1         7.30   -0.0068      0.83   +0.1170     0.083  cardiac glycosides
+EFNB3          3.13   +0.0031     0.882   +0.0715     0.145  ephrin - dasatinib + quercetin
+EFNB1          6.57   +0.0017     0.886   +0.0380     0.313  ephrin - dasatinib + quercetin
+
+written: results/tables/senotherapeutic_targets.csv

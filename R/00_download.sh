@@ -13,3 +13,6 @@ curl -L -O "$BASE/annotations/v11/metadata-files/GTEx_Analysis_v11_Annotations_S
 
 echo "Done."
 ls -lh
+
+# Sun-exposed skin, added 2026-10-27 for the paired photoexposure comparison
+curl -L -O "$BASE/bulk-gex/v11/rna-seq/tpms-by-tissue/gene_tpm_adult_gtex_v11_skin_sun_exposed_lower_leg.gct.gz"

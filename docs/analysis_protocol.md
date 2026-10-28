@@ -676,3 +676,73 @@ Amendment 7 above carries the date 2026-10-26 in its heading. It was written
 and committed on 2026-10-25; the git history is authoritative. The date in
 the heading is a transcription error and is corrected here rather than by
 editing the original text.
+
+---
+
+# Amendment 8 - 2026-10-28
+EXPLORATORY. Written and committed before any sun-exposed sample is scored.
+The confirmatory analyses of Amendments 4 and 5 are complete and unaffected.
+
+## Question
+Whether immune content and senescence burden differ between photoexposed
+and sun-protected skin, and whether any such difference widens with age.
+
+## Why this design is stronger than the age analysis
+559 GTEx donors contributed both Skin - Sun Exposed (Lower leg) and
+Skin - Not Sun Exposed (Suprapubic). Comparing the two within the same donor
+removes every donor-level confounder by construction: age, sex, Hardy scale,
+and all unmeasured donor characteristics are identical between the paired
+samples. The Hardy confounding established in the senescence analysis of
+2026-10-27 cannot operate here.
+
+## Sample set
+Primary: the 559 paired donors, 1118 samples.
+Excluded from the primary: 195 exposed-only and 92 protected-only samples.
+These are used only in a sensitivity analysis (S5) comparing the groups
+unpaired with donor covariates, to check that the paired donors are not
+unrepresentative.
+No donor contributes more than one sample per tissue.
+
+## Measurement
+The marker sets of Amendment 5 and the senescence sets of Amendment 7,
+unchanged. Scores computed by singscore on the TPM matrix of each tissue,
+over the same 31,745-gene analysis set. Gene identity between the two
+expression files is verified before scoring and the script stops if it
+differs.
+
+## Model
+For each donor, the within-donor difference is formed:
+  delta = score(exposed) - score(protected)
+Donor-level covariates cancel in the difference. The two samples of a donor
+may still differ in RNA integrity and ischemic time, so:
+  delta ~ 1 + d_RIN + d_ischemic
+The intercept tests whether photoexposure shifts the score.
+
+Secondary, and the question of primary interest:
+  delta ~ AGE_MID + SEX + d_RIN + d_ischemic
+A positive age coefficient would indicate that the gap between exposed and
+protected skin widens with age, which is what cumulative photodamage
+predicts.
+
+## Outcomes
+Primary: total immune signature; CDKN2A.
+Secondary: the 19 cell-type signatures, the five senescence sets, and the
+senotherapeutic target genes.
+Benjamini-Hochberg across the 19 cell-type signatures, and separately across
+the senescence sets, as in the earlier amendments.
+
+## Stated confound, fixed here before any result
+The two tissues differ in anatomical site (lower leg versus suprapubic), not
+only in sun exposure. Any difference found is a site-plus-exposure
+difference and will be described that way throughout. This is the standard
+comparison used in the photoaging literature and it is confounded there too.
+The pilosebaceous signature is designated in advance as the illustration of
+this limitation: hair follicle density differs greatly between leg and
+pubic skin for reasons unrelated to sun, so a large difference there is
+expected and is evidence of the site effect rather than of photoaging.
+
+## Interpretation fixed in advance
+A difference in the immune signature between tissues does not revise the
+null finding for age in sun-protected skin; they are different questions.
+An age-dependent widening of the difference would be the result that
+connects photoexposure to ageing, and is the one to report if found.

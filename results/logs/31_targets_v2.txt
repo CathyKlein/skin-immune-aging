@@ -1,0 +1,60 @@
+panel size: 46 genes
+reading TPM matrix ...
+         used (Mb) gc trigger  (Mb) limit (Mb) max used  (Mb)
+Ncells 383799 20.5     700311  37.5         NA   700311  37.5
+Vcells 829202  6.4   70522519 538.1      24576 77684746 592.7
+found: 46 of 46 
+
+====================================================================================================
+gene           mean   age/dec    q(age)   sex M-F    q(sex)  class
+CDKN2A         0.47   +0.0423  0.000166   +0.0750   0.00432  reference marker (p16)
+MDM2           4.17   +0.0420   0.00229   -0.1205  0.000175  FOXO4-p53 (UBX0101, nutlins)
+STAT1          4.32   +0.0581   0.00295   -0.0853    0.0783  JAK/STAT
+IL1A           1.26   +0.0886   0.00295   -0.0435     0.628  SASP (senomorphic)
+SIRT1          3.85   +0.0450    0.0129   -0.1301   0.00121  sirtuin (resveratrol)
+RICTOR         4.06   +0.0430    0.0225   -0.1383  0.000893  mTORC2
+JAK2           4.05   +0.0501    0.0363   -0.1955  0.000239  JAK/STAT (JAK inhibitors)
+MAPK14         4.85   +0.0242    0.0368   -0.0822   0.00121  p38 MAPK (senomorphic)
+HSP90AA1       8.46   +0.0408    0.0776   -0.0994    0.0574  HSP90 inhibitors
+PRKAA1         4.61   +0.0319    0.0776   -0.1408  0.000282  AMPK (metformin)
+RPTOR          3.63   -0.0269     0.106   -0.0452     0.249  mTORC1 (rapamycin)
+PIK3CA         3.66   +0.0272     0.106   -0.1294  0.000291  PI3K/AKT (quercetin, fisetin)
+RPS6KB1        3.86   +0.0226     0.106   -0.0628    0.0544  mTOR effector (rapamycin)
+EIF4EBP1       5.38   -0.0351     0.106   -0.1778  0.000239  mTOR effector (rapamycin)
+IL1B           0.78   +0.0450     0.106   +0.0190     0.854  SASP (senomorphic)
+TP53           4.67   +0.0242     0.106   +0.0065     0.854  p53 axis
+MMP3           1.89   -0.1066     0.123   +0.8451  3.48e-08  SASP, matrix (senomorphic)
+BAX            5.24   +0.0183      0.13   -0.0508    0.0783  BCL-2 family (pro-apoptotic)
+BCL2           2.54   +0.0254     0.135   -0.1075   0.00498  BCL-2 family (navitoclax, ABT-737, fisetin)
+MCL1           8.20   +0.0309     0.143   -0.1308   0.00606  BCL-2 family
+FOXO4          4.50   -0.0177     0.237   -0.0907   0.00432  FOXO4-p53 (FOXO4-DRI)
+LMNB1          3.16   +0.0260     0.288   -0.0094     0.854  reference marker (lamin B1)
+SERPINE1       4.22   +0.0594     0.288   -0.0236     0.854  SASP, PAI-1 (senomorphic)
+NFKB1          5.09   +0.0158     0.288   -0.0499     0.157  NF-kB (senomorphic)
+GLS            4.67   +0.0308     0.288   -0.0165     0.854  glutaminase inhibitors
+JAK1           5.40   +0.0139     0.288   -0.0321     0.304  JAK/STAT (JAK inhibitors)
+HSP90AB1       9.54   +0.0129     0.406   -0.0437     0.216  HSP90 inhibitors
+MMP1           0.27   -0.0175     0.458   -0.0197     0.766  SASP, matrix (senomorphic)
+IL6            1.84   +0.0505      0.46   +0.0660     0.743  SASP (senomorphic)
+BCL2L1         6.08   +0.0117      0.46   -0.0063     0.854  BCL-2 family (navitoclax, A1331852)
+PIK3CD         2.37   +0.0145      0.46   -0.0493     0.289  PI3K/AKT (quercetin, fisetin)
+BCL2L2         5.88   +0.0105     0.489   -0.1140  0.000312  BCL-2 family (navitoclax; BCL-W, skin-specific)
+EPHA2          6.09   +0.0176     0.508   -0.0653     0.296  ephrin receptor (dasatinib)
+STAT3          6.33   +0.0134     0.522   +0.0421     0.396  JAK/STAT (JAK inhibitors)
+AKT1           5.22   +0.0078     0.525   +0.0225     0.475  PI3K/AKT
+PRKAA2         0.89   +0.0131     0.525   -0.0033     0.935  AMPK (metformin)
+FYN            4.41   -0.0119     0.618   -0.2023  0.000153  Src kinases (dasatinib)
+LYN            2.23   +0.0106      0.63   -0.0570     0.289  Src kinases (dasatinib)
+CDKN1A         8.08   +0.0117     0.637   +0.0887     0.144  reference marker (p21)
+MTOR           4.09   +0.0047      0.72   +0.0317     0.304  mTOR (rapamycin)
+CXCL8          0.74   +0.0101      0.72   -0.0366     0.646  SASP (senomorphic)
+RELA           5.98   -0.0035     0.785   -0.0073     0.854  NF-kB (senomorphic)
+SRC            4.31   +0.0031     0.785   -0.0375      0.21  Src kinases (dasatinib)
+ATP1A1         7.30   -0.0068     0.785   +0.1170    0.0783  cardiac glycosides
+EFNB3          3.13   +0.0031     0.859   +0.0715     0.141  ephrin (dasatinib)
+EFNB1          6.57   +0.0017     0.886   +0.0380     0.304  ephrin (dasatinib)
+
+genes with q(age) < 0.05: 8 of 46 
+genes with q(sex) < 0.05: 15 of 46 
+
+written: results/tables/senotherapeutic_targets_v2.csv

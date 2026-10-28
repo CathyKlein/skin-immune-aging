@@ -1,0 +1,32 @@
+marker sets: 21    genes: 1050 
+           used  (Mb) gc trigger   (Mb) limit (Mb)  max used   (Mb)
+Ncells  8344972 445.7   12641907  675.2         NA  10448110  558.0
+Vcells 95449924 728.3  274083367 2091.1      24576 319920518 2440.8
+[ 0.3 min] reading sun-protected ...
+[ 0.3 min] reading sun-exposed ...
+protected: 31745 x 651    exposed: 31745 x 754 
+gene identifiers identical across both files: TRUE
+[ 0.3 min] scoring protected ...
+[ 0.4 min] scoring exposed ...
+Warning messages:
+1: In `[.data.table`(out, , `:=`(TISSUE, label)) :
+  A shallow copy of this data.table was taken so that := can add or remove 1 columns by reference. At an earlier point, this data.table was copied by R (or was created manually using structure() or similar). Avoid names<- and attr<- which in R currently (and oddly) may copy the whole data.table. Use set* syntax instead to avoid copying: ?set, ?setnames and ?setattr. It's also not unusual for data.table-agnostic packages to produce tables affected by this issue. If this message doesn't help, please report your use case to the data.table issue tracker so the root cause can be fixed or this message improved.
+2: In `[.data.table`(out, , `:=`(TISSUE, label)) :
+  A shallow copy of this data.table was taken so that := can add or remove 1 columns by reference. At an earlier point, this data.table was copied by R (or was created manually using structure() or similar). Avoid names<- and attr<- which in R currently (and oddly) may copy the whole data.table. Use set* syntax instead to avoid copying: ?set, ?setnames and ?setattr. It's also not unusual for data.table-agnostic packages to produce tables affected by this issue. If this message doesn't help, please report your use case to the data.table issue tracker so the root cause can be fixed or this message improved.
+           used  (Mb) gc trigger   (Mb) limit (Mb)  max used   (Mb)
+Ncells  8395309 448.4   12641907  675.2         NA  12641907  675.2
+Vcells 95613546 729.5  274083367 2091.1      24576 319920518 2440.8
+
+unmatched after metadata join: 0 
+     SEXF     N
+   <fctr> <int>
+1: female   206
+2:   male   445
+sex coding verified against the 206 / 445 split
+           
+            FALSE TRUE
+  exposed     195  559
+  protected    92  559
+
+written: results/tables/skin_both_scores.csv  ( 1405 rows )
+[ 0.4 min] done

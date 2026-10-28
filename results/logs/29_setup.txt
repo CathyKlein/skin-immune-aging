@@ -1,0 +1,40 @@
+subject phenotype columns: SUBJID, SEX, AGE, DTHHRDY 
+SEX values in phenotype file:
+
+  1   2 
+654 327 
+
+example SAMPID -> SUBJID:
+                     SAMPID     SUBJID
+                     <char>     <char>
+1: GTEX-1117F-2926-SM-5GZYI GTEX-1117F
+2: GTEX-111CU-1126-SM-5EGIM GTEX-111CU
+3: GTEX-111CU-1926-SM-5GZYZ GTEX-111CU
+
+Skin - Not Sun Exposed (Suprapubic)      Skin - Sun Exposed (Lower leg) 
+                                651                                 754 
+
+donors, sun exposed : 754 
+donors, protected   : 651 
+donors with BOTH    : 559 
+donor-tissue pairs with >1 sample: 0 
+
+unmatched donors after phenotype join: 0 
+
+samples by tissue and paired status
+           
+            FALSE TRUE
+  exposed     195  559
+  protected    92  559
+
+age bracket by tissue, paired donors only
+       
+        exposed protected
+  20-29      49        49
+  30-39      48        48
+  40-49      79        79
+  50-59     168       168
+  60-69     191       191
+  70-79      24        24
+
+written: data/processed/skin_both_metadata.csv  ( 1405 rows )
