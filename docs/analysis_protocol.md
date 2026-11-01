@@ -746,3 +746,78 @@ A difference in the immune signature between tissues does not revise the
 null finding for age in sun-protected skin; they are different questions.
 An age-dependent widening of the difference would be the result that
 connects photoexposure to ageing, and is the one to report if found.
+
+---
+
+# Amendment 9 - 2026-11-01
+Exploratory deconvolution with a homogeneous reference. Made before any
+deconvolution has been run on the reference described here. The
+confirmatory rerun of the Amendment 4 analysis (2026-11-01) reproduced the
+original estimates exactly (maximum absolute difference 0 for
+Est.prop.weighted, Est.prop.allgene and R-squared).
+
+## Audit findings that motivate this amendment
+- Bulk and reference inputs meet the MuSiC requirements: raw integer
+  counts in both, identical genes and order, no donor ID collisions, no
+  duplicated cells in the reference.
+- 84 per cent of the Neural group carries the atlas labels Neuron or
+  CNTNAP2+ Neuron, and 3 per cent Neural progenitor. Neuronal cell bodies
+  are not expected in a skin biopsy; these cells have low library sizes in
+  nearly every contributing dataset.
+- The reference mixes 10x 3' v1, v2, v3 and 5' v2 chemistry, realigned
+  core datasets with author-provided matrices, and non-full-thickness
+  sampling (suction blister, micrograft, microdissection).
+- Removing Neural (Amendment 5, variant V2) moved the excess to
+  melanocytes rather than resolving it.
+
+## Reference
+HSCA extended, label-transfer threshold 0.20 as in Amendment 3, restricted
+to: 10x 3' v2 and v3 chemistry; sampling types other than suction blister,
+micrograft and microdissection; datasets other than Ganier_Lynch_2024_2 and
+Cheng_Cho_2018_2; atlas labels Neuron, CNTNAP2+ Neuron and Neural
+progenitor removed, Schwann cells retained. Up to 1,500 cells per group,
+spread across donors (seed 42).
+Tier T2 was selected by the rule "strictest tier in which every group has
+at least 5 donors and at least 100 cells", applied to metadata only
+(results/logs/45_reference_feasibility.txt). Tier T3 failed on B lineage
+alone (56 cells).
+
+## Groups (14)
+T/NK lymphocyte (CD4+ T, regulatory T, CD8+ T, gamma-delta T,
+proliferating T, NK); Myeloid (macrophage, monocyte, cDC, mature DC,
+proliferating DC); Langerhans cell; Mast cell; B lineage; Interfollicular
+epidermis; Fibroblast; Vascular EC; Lymphatic EC; Muscle; Pilosebaceous
+unit; Eccrine sweat gland; Melanocyte; Schwann cell.
+
+## Genes
+The shared gene set of Amendment 3, excluding mitochondrial (MT-),
+ribosomal (RPL, RPS) and dissociation-response genes (FOS, FOSB, JUN, JUNB,
+JUND, EGR1, ATF3, IER2, IER3, HSPA1A, HSPA1B, HSPA8, HSPB1, DNAJB1, DUSP1,
+ZFP36, NR4A1, KLF2, KLF4, KLF6, SOCS3, PPP1R15A), passed to music_prop
+through the markers argument.
+
+## Step 1 - pseudobulk validation
+Reference donors are split in half (seed 42). Pseudobulk samples are built
+from one half and deconvolved against a reference built from the other.
+Pass criterion: Pearson r >= 0.70 between true and estimated fractions for
+every group with true mean >= 1 per cent, and overall RMSE <= 0.05.
+If Step 1 fails, GTEx deconvolution is not run.
+
+## Step 2 - GTEx suprapubic, 651 samples
+Success requires all of:
+  (a) Mast cell and Myeloid estimated above zero in >= 90 per cent of samples;
+  (b) no group other than interfollicular epidermis and fibroblast above
+      30 per cent mean fraction;
+  (c) median per-sample R-squared above 0.20;
+  (d) Spearman rho >= 0.50 between estimated Mast cell fraction and
+      TPSAB1 + CPA3 CPM, and between estimated Myeloid fraction and
+      CD68 + CD163 CPM.
+Criterion (d) is an external check independent of MuSiC.
+
+## Secondary
+Tier T3 (core datasets only) without B lineage, same steps and criteria.
+
+## Status
+Exploratory. The primary outcome remains the signature scores of
+Amendment 5. Lower-leg deconvolution is considered only if Step 2
+succeeds, and then with the same reference.
