@@ -821,3 +821,90 @@ Tier T3 (core datasets only) without B lineage, same steps and criteria.
 Exploratory. The primary outcome remains the signature scores of
 Amendment 5. Lower-leg deconvolution is considered only if Step 2
 succeeds, and then with the same reference.
+
+---
+
+# Amendment 10 - 2026-11-02
+Exploratory deconvolution with Bisque. Made before any Bisque run.
+
+## Results of Amendment 9
+- T2, Step 1 (pseudobulk): PASS. All 14 groups Pearson r >= 0.806;
+  overall RMSE 0.0153. Immune groups r 0.92-0.98, with level bias for
+  T/NK (-17 per cent), Mast (-12 per cent) and B lineage (+25 per cent).
+- T2, Step 2 (GTEx suprapubic): FAIL. (a) Mast > 0 in 0.3 per cent of
+  samples, Myeloid in 0.9 per cent; (b) pass; (c) median R-squared 0.008;
+  (d) Mast rho -0.04, Myeloid rho 0.02.
+- T3 secondary (core datasets, without B lineage): Step 1 PASS; Step 2
+  FAIL: Myeloid > 0 in 76 per cent of samples, rho 0.28; Mast rho -0.07;
+  median R-squared 0.18.
+- Conclusion: MuSiC recovers composition from single-cell-derived
+  pseudobulk but not from GTEx bulk. The failure is attributed to the
+  difference between bulk and 3' single-cell measurement (full-length
+  versus 3' UMI counting, dissociation, post-mortem tissue); this design
+  cannot separate those components.
+
+## Method
+Bisque reference-based decomposition (R package BisqueRNA, CRAN),
+use.overlap = FALSE (no individual has both bulk and single-cell data),
+old.cpm = TRUE. The package version is recorded at run time.
+
+## Reference
+- T2 cell filters of Amendment 9, then datasets restricted to full-
+  thickness skin: at least 10 per cent Cutaneous Epithelial and at least
+  10 per cent Stroma among all T2 cells, by atlas level-1 labels
+  (results/logs/51_dataset_composition.txt).
+- Excluded datasets: Ahlers_Siracusa_2022, Cheng_Cho_2018_1,
+  Chu_Midha_2022, Ganier_Lynch_2024_1, Kim_Krüger_2022,
+  Mariottoni_MacLeod_2021, Wang_Atwood_2020, Zou_Liu_2021.
+- The rule is defined on tissue structure, not on immune content, because
+  Bisque anchors its estimates to the reference composition.
+- All cells of the 14 groups of Amendment 9, without a per-group cap:
+  363,515 cells, 78 donors (results/logs/52_bisque_feasibility.txt).
+  Natural per-donor proportions are kept because Bisque derives its
+  transformation from them.
+- Fallback, used only if memory is exhausted: a random 50 per cent of
+  cells within each donor (seed 42).
+- Reference anchor recorded before any run (mean per-donor composition):
+  epidermis 25.7, fibroblast 24.3, vascular EC 13.4, muscle 12.3,
+  T/NK 7.8, eccrine 4.6, myeloid 3.8, pilosebaceous 2.3, lymphatic EC 1.8,
+  melanocyte 1.8, mast 1.7, Langerhans 0.27, Schwann 0.19, B lineage 0.06
+  per cent; total immune 13.7 per cent.
+
+## Markers
+- Rule of Amendment 5 (R/18) applied to this reference: detection in at
+  least 25 per cent of the cells of the group; ranking by log2 fold change
+  of mean CPM in the group against the mean of the other groups' means;
+  top 50 per group; union of the 14 sets.
+- Candidates: the 31,745 shared genes, excluding sex-linked genes
+  (Amendment 3), mitochondrial, ribosomal and dissociation-response genes
+  (Amendment 9), and the held-out check genes TPSAB1, CPA3, CD68, CD163,
+  CD207, CD1A, CD3E, CD2, NKG7, MS4A1 and CD79A, so that criterion (d)
+  remains independent of the fit.
+
+## Step 1 - pseudobulk validation
+Reference donors are split in half (seed 42). The reference is built from
+half A. One pseudobulk is built per half-B donor by summing that donor's
+cells; the truth is that donor's composition. Pass: Pearson r >= 0.70 for
+every group with true mean >= 1 per cent, and overall RMSE <= 0.05.
+Groups below 1 per cent are reported, not judged. If Step 1 fails, GTEx
+is not run.
+
+## Step 2 - GTEx suprapubic, 651 samples
+Pass requires both:
+  (a) Mast cell and Myeloid estimated above zero in >= 90 per cent of
+      samples;
+  (d) Spearman rho >= 0.50 between estimated Mast cell fraction and
+      TPSAB1 + CPA3 CPM, and between estimated Myeloid fraction and
+      CD68 + CD163 CPM.
+Criteria (b) and (c) of Amendment 9 do not apply: mean levels are anchored
+to the reference, and Bisque reports no R-squared. The mean composition
+and the residual norm (rnorm) are reported descriptively.
+
+## Interpretation
+Bisque estimates are read as differences between samples, not as tissue
+proportions. If Step 2 passes, the age analysis follows the model of
+Amendment 5, with the signature scores as reference.
+
+## Status
+Exploratory. The primary outcome remains the signature scores of
+Amendment 5. BayesPrism follows under a separate amendment.
