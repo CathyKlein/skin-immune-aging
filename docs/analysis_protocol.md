@@ -908,3 +908,59 @@ Amendment 5, with the signature scores as reference.
 ## Status
 Exploratory. The primary outcome remains the signature scores of
 Amendment 5. BayesPrism follows under a separate amendment.
+
+---
+
+# Amendment 11 - 2026-11-02 (post hoc)
+Written after the Bisque pseudobulk result (Amendment 10, Step 1) was seen,
+and before any Bisque run on GTEx. It narrows the question; it does not
+change the Amendment 10 verdict, which stands and is reported as such.
+
+## Results of Amendment 10, Step 1: FAIL
+Reference 363,515 cells, 78 donors, 699 marker genes; BisqueRNA 1.0.5
+(CRAN archive, archived June 2025 for a dependency). One pseudobulk per
+half-B donor (39 donors).
+- r >= 0.70: epidermis 0.85, fibroblast 0.73, vascular EC 0.85, muscle
+  0.89, T/NK lymphocyte 0.82, eccrine 0.77, Myeloid 0.77, melanocyte 0.84.
+- Failing: pilosebaceous unit 0.36, lymphatic EC 0.39, mast cell 0.45.
+- Not judged (true mean < 1 per cent): Langerhans 0.08, Schwann 0.56,
+  B lineage 0.23.
+- Overall RMSE 0.0551 (criterion <= 0.05). GTEx not run under Amendment 10.
+
+## Narrowed question
+Bisque is used only for T/NK lymphocyte and Myeloid, the immune groups
+that met the pseudobulk criterion. Mast cell, Langerhans and B lineage
+estimates are not interpreted. Reference, markers, settings and
+decomposition are unchanged from Amendment 10: all 14 groups enter the
+fit; only two are read.
+
+## GTEx suprapubic, 651 samples
+Pass requires both, per group:
+  (a) estimate above zero in >= 90 per cent of samples;
+  (d) Spearman rho >= 0.50 between estimated Myeloid and CD68 + CD163 CPM,
+      and between estimated T/NK and CD3E + CD2 + NKG7 CPM. All five genes
+      were held out of the Bisque markers (Amendment 10).
+A group failing (a) or (d) is not carried forward; a passing group is
+carried forward on its own. Mean composition and residual norm are
+reported descriptively. No criterion is revised after the GTEx result.
+
+## Age analysis, only for groups that pass
+Model of Amendment 5 with the Bisque estimate as outcome:
+estimate ~ AGE_MID * SEX + factor(DTHHRDY) + SMTSISCH + SMRIN; all 651
+samples; sensitivity analyses S1-S3 of Amendment 5; Benjamini-Hochberg
+across the groups carried forward. Each age slope is reported beside the
+slope of the matching signature score (Amendment 5), as a check of
+agreement in direction.
+
+## Lower leg (sun-exposed)
+Only for groups that pass on suprapubic skin, with the same reference and
+criteria (a) and (d) applied first to the lower-leg samples. Requires the
+GTEx gene-read file for lower leg.
+
+## Descriptive, post hoc, not affecting any verdict
+MuSiC is run on the same per-donor pseudobulk, to report whether the
+per-donor design is harder for both methods.
+
+## Status
+Exploratory and post hoc. The primary outcome remains the signature
+scores of Amendment 5.
