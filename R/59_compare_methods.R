@@ -28,6 +28,7 @@ meta[, SEXF := factor(tolower(trimws(SEX)), levels = c("female", "male"))]
 meta[, HARDY := factor(DTHHRDY)]
 
 slope <- function(y, ids) {
+  if (!is.finite(sd(y)) || sd(y) == 0) return(c(slope = NA, lo = NA, hi = NA, p = NA, n = 0))  # constant estimate (e.g. all zero)
   d <- meta[match(ids, SAMPID)]; d$Y <- as.numeric(scale(y))
   d <- d[complete.cases(d[, .(Y, AGE_MID, SEXF, HARDY, SMTSISCH, SMRIN)])]
   contrasts(d$SEXF) <- contr.sum(2)
@@ -60,7 +61,7 @@ lab <- res[, {
   good <- rho >= 0.50 & !is.na(rho)
   dirs <- sign(slope10[good])
   lvl <- if (sum(good) >= 2 && length(unique(dirs)) == 1) "Supported"
-         else if (max(rho, na.rm = TRUE) >= 0.30 || (sum(good) >= 2)) "Weak"
+         else if (isTRUE(max(c(rho, -1), na.rm = TRUE) >= 0.30) || (sum(good) >= 2)) "Weak"
          else "Not measurable"
   list(support = lvl, n_methods_rho50 = sum(good),
        direction = if (sum(good) && length(unique(dirs)) == 1) c("down", "flat", "up")[dirs[1] + 2] else "-")
