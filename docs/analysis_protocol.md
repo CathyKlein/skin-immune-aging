@@ -964,3 +964,58 @@ per-donor design is harder for both methods.
 ## Status
 Exploratory and post hoc. The primary outcome remains the signature
 scores of Amendment 5.
+
+---
+
+# Amendment 12 - 2026-11-03 (exploratory)
+Results of Amendment 11: Bisque on GTEx suprapubic, T/NK nonzero in 94.5
+per cent of samples, Myeloid 92.6 per cent; Spearman rho with held-out
+markers 0.28 (T/NK) and 0.26 (Myeloid); carried forward: none. Mean
+estimates close to the reference anchor.
+
+## Aim
+Describe what three deconvolution methods estimate in GTEx suprapubic
+skin and how each estimate changes with age. Exploratory and descriptive:
+no pass/fail gates; support levels are labels.
+
+## Methods
+- MuSiC: T2 reference and settings of Amendment 9.
+- Bisque: full-thickness reference and settings of Amendment 10.
+- BayesPrism: capped T2 reference (19,275 cells, 14 groups), Bisque marker
+  genes as gene set, cell state = cell type, default settings, 4 cores;
+  package version recorded at run time.
+- MuSiC and Bisque are rerun with the held-out genes below removed; these
+  reruns supersede the Amendment 9-11 estimates for this comparison only.
+
+## Held-out check genes (removed from every method's gene set)
+melanocyte TYR, PMEL, DCT; fibroblast COL1A1, DCN; interfollicular
+epidermis KRT14, KRT5; vascular EC PECAM1, VWF, CDH5; muscle DES, MYH11;
+eccrine gland DCD, SCGB2A2, MUCL1; pilosebaceous unit AWAT2, ELOVL3;
+Schwann cell MPZ, PRX; lymphatic EC PROX1, CCL21; mast cell TPSAB1, CPA3;
+myeloid CD68, CD163; Langerhans CD207, CD1A; T/NK CD3E, CD2, NKG7;
+B lineage MS4A1, CD79A.
+Genes shared with other lineages were avoided (S100B, PMP22, PLIN2, MGST1,
+LYVE1 not used). Marker expression reflects activity as well as cell
+number; a low rho is reported with that caveat.
+
+## Reported per method and cell type
+Mean estimate; Spearman rho between estimate and the sum of its check-gene
+CPM; age slope from the model of Amendment 5 (estimate ~ AGE_MID * SEX +
+factor(DTHHRDY) + SMTSISCH + SMRIN), with 95 per cent confidence interval.
+
+## Support levels
+- Supported: rho >= 0.50 in at least two methods, and the same direction
+  of age slope in all methods with rho >= 0.50.
+- Weak: rho between 0.30 and 0.50 in the best method, or directions
+  disagree among methods with rho >= 0.50.
+- Not measurable: rho < 0.30 in all methods.
+
+## Positive control
+Melanocyte age slope, expected negative (signature scores, Amendment 5
+analyses). A method that does not recover a negative slope has its other
+age slopes flagged as unreliable.
+
+## Also reported
+Per-method composition; Amendment 9-11 results; BayesPrism pseudobulk
+(Dirichlet design of R/48) if time allows. Lower leg only if time allows,
+with the same references.
