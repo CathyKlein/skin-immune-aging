@@ -23,7 +23,7 @@ prism <- new.prism(reference = ref, mixture = mix, input.type = "count.matrix",
                    cell.type.labels = lab, cell.state.labels = lab, key = NULL,
                    outlier.cut = 0.01, outlier.fraction = 0.1)
 step("running BayesPrism (slow) ...")
-res <- run.prism(prism = prism, n.cores = 4)
+res <- run.prism(prism = prism, n.cores = 2)
 dir.create("results/exploratory", showWarnings = FALSE)
 saveRDS(res, "results/exploratory/58b_bayesprism_lowerleg_fit.rds")
 theta <- get.fraction(bp = res, which.theta = "final", state.or.type = "type")

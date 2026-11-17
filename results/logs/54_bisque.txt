@@ -1,0 +1,71 @@
+BisqueRNA version: 1.0.5 
+[  0.3 min] reference 699 marker genes x 363515 cells, 78 donors
+
+half A (reference): cells / donors per group
+                        group cells donors
+                       <char> <int>  <int>
+ 1:                 B lineage   140     16
+ 2:              Schwann cell   226     29
+ 3:           Langerhans cell  1035     34
+ 4:                Melanocyte  2676     39
+ 5:              Lymphatic EC  3229     39
+ 6:                 Mast cell  3777     35
+ 7:        Pilosebaceous Unit  4539     30
+ 8:                   Myeloid  8911     39
+ 9:       Eccrine sweat Gland 11047     39
+10:           T/NK lymphocyte 13333     39
+11:                    Muscle 21301     39
+12:               Vascular EC 24787     39
+13:                Fibroblast 50597     39
+14: Interfollicular Epidermis 62206     38
+[  0.3 min] pseudobulk: 39 half-B donors
+Aviso:
+In asMethod(object) :
+  sparse->dense coercion: allocating vector of size 1.1 GiB
+Decomposing into 14 cell types.
+Using 699 genes in both bulk and single-cell expression.
+Converting single-cell counts to CPM and filtering zero variance genes.
+Filtered 0 zero variance genes.
+Converting bulk counts to CPM and filtering unexpressed genes.
+Filtered 0 unexpressed genes.
+Generating single-cell based reference from 207804 cells.
+
+Inferring bulk transformation from single-cell alone.
+Applying transformation to bulk samples and decomposing.
+
+--- Step 1 per group (Bisque vs true, half-B donors) ---
+                        group true_mean est_mean pearson_r    rmse zeros judged
+                       <char>     <num>    <num>     <num>   <num> <num> <lgcl>
+ 1: Interfollicular Epidermis  0.252389   0.2494    0.8533 0.13468     0   TRUE
+ 2:                Fibroblast  0.235419   0.2461    0.7347 0.08419     0   TRUE
+ 3:               Vascular EC  0.140079   0.1206    0.8463 0.06045     0   TRUE
+ 4:                    Muscle  0.122332   0.1195    0.8868 0.03922     0   TRUE
+ 5:           T/NK lymphocyte  0.082338   0.0601    0.8151 0.05344     2   TRUE
+ 6:       Eccrine sweat Gland  0.048682   0.0416    0.7714 0.04635    13   TRUE
+ 7:                   Myeloid  0.033241   0.0412    0.7745 0.02948     4   TRUE
+ 8:        Pilosebaceous Unit  0.026656   0.0464    0.3595 0.06558    15   TRUE
+ 9:              Lymphatic EC  0.019380   0.0153    0.3902 0.01839     1   TRUE
+10:                Melanocyte  0.017865   0.0154    0.8404 0.01473     7   TRUE
+11:                 Mast cell  0.016981   0.0263    0.4506 0.02698    11   TRUE
+12:           Langerhans cell  0.002301   0.0139    0.0847 0.02573    23  FALSE
+13:              Schwann cell  0.001924   0.0027    0.5649 0.00312    16  FALSE
+14:                 B lineage  0.000413   0.0015    0.2329 0.00293    20  FALSE
+      pass
+    <lgcl>
+ 1:   TRUE
+ 2:   TRUE
+ 3:   TRUE
+ 4:   TRUE
+ 5:   TRUE
+ 6:   TRUE
+ 7:   TRUE
+ 8:  FALSE
+ 9:  FALSE
+10:   TRUE
+11:  FALSE
+12:   TRUE
+13:   TRUE
+14:   TRUE
+
+overall RMSE: 0.0551  (criterion <= 0.05)
+STEP 1 VERDICT: FAIL - GTEx not run (Amendment 10) 

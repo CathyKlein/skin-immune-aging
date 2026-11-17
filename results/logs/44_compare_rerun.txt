@@ -1,0 +1,3 @@
+Est.prop.weighted  max abs difference: 0.00e+00   identical: TRUE
+Est.prop.allgene   max abs difference: 0.00e+00   identical: TRUE
+R-squared identical: TRUE 

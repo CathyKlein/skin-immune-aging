@@ -1,0 +1,47 @@
+[  0.3 min] bulk 31745 x 651   reference 31745 x 19275
+[  0.3 min] running music_prop (slow) ...
+[  9.0 min] fit saved
+
+--- mean estimated fraction and samples at exactly zero ---
+                        group     mean   median zeros
+                       <char>    <num>    <num> <num>
+ 1: Interfollicular Epidermis 6.92e-01 7.32e-01     3
+ 2:                Fibroblast 1.70e-01 1.42e-01     0
+ 3:               Vascular EC 6.06e-02 5.15e-02     0
+ 4:        Pilosebaceous Unit 2.36e-02 0.00e+00   480
+ 5:       Eccrine sweat Gland 1.71e-02 7.21e-03   132
+ 6:                    Muscle 1.56e-02 1.51e-03   292
+ 7:              Schwann cell 9.29e-03 8.30e-03     5
+ 8:                Melanocyte 7.61e-03 6.01e-03    16
+ 9:           Langerhans cell 2.92e-03 1.38e-03    96
+10:              Lymphatic EC 1.88e-03 9.63e-04   111
+11:                 B lineage 1.36e-04 2.35e-06   276
+12:           T/NK lymphocyte 1.26e-05 0.00e+00   642
+13:                   Myeloid 3.85e-06 0.00e+00   645
+14:                 Mast cell 7.93e-07 0.00e+00   649
+
+per-sample R-squared:
+     Min.   1st Qu.    Median      Mean   3rd Qu.      Max. 
+-2.585989 -0.256653  0.007539 -0.100777  0.143046  0.670183 
+
+total immune fraction:
+     Min.   1st Qu.    Median      Mean   3rd Qu.      Max. 
+0.0000000 0.0004002 0.0015286 0.0030703 0.0046329 0.0219147 
+
+--- Amendment 9 criteria ---
+                                    criterion    value threshold   pass
+                                       <char>    <num>    <char> <lgcl>
+1:             (a) Mast > 0, share of samples  0.00307   >= 0.90  FALSE
+2:          (a) Myeloid > 0, share of samples  0.00922   >= 0.90  FALSE
+3: (b) largest other group mean (Vascular EC)  0.06062   <= 0.30   TRUE
+4:                       (c) median R-squared  0.00754    > 0.20  FALSE
+5:           (d) Spearman Mast vs TPSAB1+CPA3 -0.03685   >= 0.50  FALSE
+6:         (d) Spearman Myeloid vs CD68+CD163  0.02086   >= 0.50  FALSE
+
+--- descriptive only, not criteria ---
+Spearman Langerhans vs CD207+CD1A      : +0.531
+Spearman T/NK vs CD3E+CD2+NKG7         : +0.007
+Spearman B lineage vs MS4A1+CD79A      : +0.502
+
+STEP 2 VERDICT: FAIL - see criteria above 
+[  9.0 min] done

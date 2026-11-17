@@ -1,0 +1,137 @@
+
+================== R/47_music_inputs_t2.R (T3) ==================
+--- checks ---
+reference                 : 31745 x 18217 
+genes identical to bulk   : TRUE 
+excluded mitochondrial    : 13 
+excluded ribosomal        : 99 
+excluded dissociation     : 22 of 22 listed
+markers retained          : 31611 
+
+chemistry by group (percent v3) and median counts per cell
+                        group cells pct_v3 median_lib_v2 median_lib_v3
+                       <char> <int>  <num>         <num>         <num>
+ 1:              Lymphatic EC  1500     19          3087          3669
+ 2:                 Mast cell  1500     15          1469           848
+ 3:                   Myeloid  1500     13          6183          4513
+ 4:                    Muscle  1500     10          5138          3904
+ 5:           Langerhans cell  1500      9          9551          8162
+ 6:       Eccrine sweat Gland  1500      9          9823          9472
+ 7:                Melanocyte  1500      8          7066          5127
+ 8:                Fibroblast  1500      8          5198          5202
+ 9:               Vascular EC  1500      8          5001          5612
+10:        Pilosebaceous Unit  1500      7          9496          9559
+11:           T/NK lymphocyte  1500      7          3647          2118
+12: Interfollicular Epidermis  1500      7         12659         10660
+13:              Schwann cell   217      6          4419          2303
+
+written: data/processed/music_t3/reference_sce.rds and markers.rds
+<environment: 0x5c1ff6ed3530>
+
+================== R/48_pseudobulk_validation.R (T3) ==================
+cells / donors per group and half
+Clave <group>
+                        group cells_A cells_B donors_A donors_B
+                       <char>   <int>   <int>    <int>    <int>
+ 1:       Eccrine sweat Gland     770     730       24       25
+ 2:                Fibroblast     673     827       20       24
+ 3: Interfollicular Epidermis     770     730       24       26
+ 4:           Langerhans cell    1113     387       22       22
+ 5:              Lymphatic EC     758     742       20       24
+ 6:                 Mast cell    1048     452       18       19
+ 7:                Melanocyte     773     727       23       25
+ 8:                    Muscle     675     825       19       24
+ 9:                   Myeloid     795     705       23       26
+10:        Pilosebaceous Unit     721     779       23       25
+11:              Schwann cell     103     114       12       15
+12:           T/NK lymphocyte     721     779       25       26
+13:               Vascular EC     659     841       20       24
+[  0.2 min] pseudobulk built: 31745 genes x 100 samples
+[  0.2 min] running music_prop on pseudobulk ...
+[  1.2 min] fit saved
+
+--- per group (Est.prop.weighted vs true) ---
+                        group true_mean est_mean pearson_r    rmse zeros judged
+                       <char>     <num>    <num>     <num>   <num> <num> <lgcl>
+ 1: Interfollicular Epidermis    0.3534   0.3610     0.969 0.01514     0   TRUE
+ 2:                Fibroblast    0.2484   0.2337     0.975 0.01767     0   TRUE
+ 3:               Vascular EC    0.0816   0.0890     0.960 0.01280     0   TRUE
+ 4:        Pilosebaceous Unit    0.0567   0.0660     0.849 0.01697     0   TRUE
+ 5:       Eccrine sweat Gland    0.0563   0.0486     0.774 0.01972     0   TRUE
+ 6:                    Muscle    0.0404   0.0497     0.971 0.01091     0   TRUE
+ 7:                Melanocyte    0.0317   0.0303     0.978 0.00387     0   TRUE
+ 8:           T/NK lymphocyte    0.0310   0.0216     0.978 0.01013     3   TRUE
+ 9:                   Myeloid    0.0296   0.0383     0.972 0.01011     0   TRUE
+10:                 Mast cell    0.0199   0.0194     0.958 0.00374     0   TRUE
+11:              Lymphatic EC    0.0184   0.0151     0.925 0.00604     0   TRUE
+12:           Langerhans cell    0.0180   0.0152     0.976 0.00405     5   TRUE
+13:              Schwann cell    0.0144   0.0121     0.985 0.00306     7   TRUE
+      pass
+    <lgcl>
+ 1:   TRUE
+ 2:   TRUE
+ 3:   TRUE
+ 4:   TRUE
+ 5:   TRUE
+ 6:   TRUE
+ 7:   TRUE
+ 8:   TRUE
+ 9:   TRUE
+10:   TRUE
+11:   TRUE
+12:   TRUE
+13:   TRUE
+
+overall RMSE: 0.0118  (criterion <= 0.05)
+groups failing r >= 0.70: none 
+
+STEP 1 VERDICT: PASS - proceed to GTEx (Step 2) 
+[  1.2 min] done
+
+================== R/49_gtex_t2.R (T3) ==================
+[  0.1 min] bulk 31745 x 651   reference 31745 x 18217
+[  0.1 min] running music_prop (slow) ...
+[  5.1 min] fit saved
+
+--- mean estimated fraction and samples at exactly zero ---
+                        group     mean   median zeros
+                       <char>    <num>    <num> <num>
+ 1: Interfollicular Epidermis 6.66e-01 0.700349     1
+ 2:                Fibroblast 1.92e-01 0.170827     0
+ 3:               Vascular EC 6.45e-02 0.056735     0
+ 4:                    Muscle 1.77e-02 0.006629   224
+ 5:        Pilosebaceous Unit 1.70e-02 0.000000   499
+ 6:       Eccrine sweat Gland 1.42e-02 0.006270    75
+ 7:              Schwann cell 1.02e-02 0.008831    12
+ 8:                Melanocyte 8.02e-03 0.006613     4
+ 9:           Langerhans cell 6.49e-03 0.005628    37
+10:              Lymphatic EC 3.06e-03 0.001839    43
+11:                   Myeloid 4.55e-04 0.000324   153
+12:           T/NK lymphocyte 8.16e-05 0.000000   615
+13:                 Mast cell 6.70e-06 0.000000   646
+
+per-sample R-squared:
+    Min.  1st Qu.   Median     Mean  3rd Qu.     Max. 
+-1.70081  0.02666  0.17784  0.10822  0.25044  0.67291 
+
+total immune fraction:
+    Min.  1st Qu.   Median     Mean  3rd Qu.     Max. 
+0.000000 0.003265 0.006153 0.007031 0.009996 0.034825 
+
+--- Amendment 9 criteria ---
+                                    criterion    value threshold   pass
+                                       <char>    <num>    <char> <lgcl>
+1:             (a) Mast > 0, share of samples  0.00768   >= 0.90  FALSE
+2:          (a) Myeloid > 0, share of samples  0.76498   >= 0.90  FALSE
+3: (b) largest other group mean (Vascular EC)  0.06448   <= 0.30   TRUE
+4:                       (c) median R-squared  0.17784    > 0.20  FALSE
+5:           (d) Spearman Mast vs TPSAB1+CPA3 -0.07138   >= 0.50  FALSE
+6:         (d) Spearman Myeloid vs CD68+CD163  0.27660   >= 0.50  FALSE
+
+--- descriptive only, not criteria ---
+Spearman Langerhans vs CD207+CD1A      : +0.527
+Spearman T/NK vs CD3E+CD2+NKG7         : +0.080
+
+STEP 2 VERDICT: FAIL - see criteria above 
+[  5.2 min] done
+<environment: 0x5c202c2404c8>

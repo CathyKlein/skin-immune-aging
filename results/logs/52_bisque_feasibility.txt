@@ -1,0 +1,47 @@
+datasets retained: 16
+   ['Direder_Mildner_2022', 'Dunlap_Rao_2022', 'Gao_Hu_2021', 'He_Yassky_2020', 'Kim_Nagao_2020_three_prime', 'Li_Church_2025', 'Liu_Landen_2025_1', 'Liu_Landen_2025_2', 'Singh_Sen_2022', 'Sole-boldo_Lyko_2020', 'Tabib_Lafyatis_2021', 'Theocharidis_Bhasin_2022', 'Wang_Xie_2025', 'Wiedemann_Anderson_2023', 'Zheng_Zhao_2022', 'Zhou_Zheng_2024']
+datasets excluded: 8
+   ['Ahlers_Siracusa_2022', 'Cheng_Cho_2018_1', 'Chu_Midha_2022', 'Ganier_Lynch_2024_1', 'Kim_Krüger_2022', 'Mariottoni_MacLeod_2021', 'Wang_Atwood_2020', 'Zou_Liu_2021']
+
+cells in the 14 groups after the rule: 363,515  donors: 78
+
+== per group (Amendment 9 rule: >= 5 donors, >= 100 cells) ==
+                            cells  donors  datasets  passes_rule
+group                                                           
+B lineage                     216      34        13         True
+Schwann cell                  440      53        15         True
+Langerhans cell              1355      65        16         True
+Melanocyte                   5156      75        16         True
+Lymphatic EC                 6232      76        16         True
+Mast cell                    6506      68        16         True
+Pilosebaceous Unit           8663      64        15         True
+Myeloid                     13609      77        16         True
+Eccrine sweat Gland         20323      76        16         True
+T/NK lymphocyte             24803      78        16         True
+Muscle                      40096      76        16         True
+Vascular EC                 47256      76        16         True
+Fibroblast                  86521      76        16         True
+Interfollicular Epidermis  102339      76        16         True
+
+all 14 groups pass: True
+
+== anchor: mean proportion across 78 reference donors ==
+group
+Interfollicular Epidermis    25.72
+Fibroblast                   24.25
+Vascular EC                  13.38
+Muscle                       12.34
+T/NK lymphocyte               7.81
+Eccrine sweat Gland           4.55
+Myeloid                       3.84
+Pilosebaceous Unit            2.29
+Lymphatic EC                  1.82
+Melanocyte                    1.76
+Mast cell                     1.73
+Langerhans cell               0.27
+Schwann cell                  0.19
+B lineage                     0.06
+total immune (mean per donor): 13.7%
+donors with >= 1 immune cell: 78 of 78
+
+approx. dense size at 700 marker genes: 2.0 GB

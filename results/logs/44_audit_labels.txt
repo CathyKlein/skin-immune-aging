@@ -1,0 +1,165 @@
+== obs columns ==
+['nCount_RNA', 'nFeature_RNA', 'barcode', 'sample', 'subject_ID', 'age_years', 'age_range', 'sex', 'ethnicity', 'anatomical_region_level1', 'anatomical_region_level2', 'anatomical_region_level3', 'sequencing_platform', 'reference_genome_compact', 'cell_ranger_version_compact', 'single_cell_platform', 'tissue_sampling_type', 'Accession_source', 'Dataset', 'Condition', 'Core', 'percent_mito', 'nCount_original.counts', 'nFeature_original.counts', 'seurat_clusters', 'orig_celltype_lvl_3', 'inherited_celltype_lvl_1', 'inherited_celltype_lvl_2', 'inherited_celltype_lvl_3', 'inherited_celltype_lvl_4', 'inherited_celltype_lvl_5', 'barcode.1', 'celltype_lvl_1', 'celltype_lvl_2', 'celltype_lvl_3', 'celltype_lvl_4', 'celltype_lvl_5', 'inherited_celltype_lvl_1_transferred_label_unfiltered', 'inherited_celltype_lvl_2_transferred_label_unfiltered', 'inherited_celltype_lvl_3_transferred_label_unfiltered', 'inherited_celltype_lvl_4_transferred_label_unfiltered', 'inherited_celltype_lvl_5_transferred_label_unfiltered', 'inherited_celltype_lvl_1_transfer_uncert', 'inherited_celltype_lvl_2_transfer_uncert', 'inherited_celltype_lvl_3_transfer_uncert', 'inherited_celltype_lvl_4_transfer_uncert', 'inherited_celltype_lvl_5_transfer_uncert', 'inherited_celltype_lvl_1_transferred_label', 'inherited_celltype_lvl_2_transferred_label', 'inherited_celltype_lvl_3_transferred_label', 'inherited_celltype_lvl_4_transferred_label', 'inherited_celltype_lvl_5_transferred_label', 'single_cell_platform_specific', 'inherited_celltype_lvl_1_extended', 'inherited_celltype_lvl_2_extended', 'inherited_celltype_lvl_3_extended', 'inherited_celltype_lvl_4_extended', 'inherited_celltype_lvl_5_extended', 'celltype_lvl_1_extended', 'celltype_lvl_2_extended', 'celltype_lvl_3_extended', 'celltype_lvl_4_extended', 'celltype_lvl_5_extended', 'UMAP_1', 'UMAP_2']
+
+finest label column used: inherited_celltype_lvl_5_extended
+
+== Neural: fine label x dataset ==
+Dataset                            Ahlers_Siracusa_2022  ...   All
+inherited_celltype_lvl_5_extended                        ...      
+CNTNAP2+ Neuron_4                                     0  ...    55
+Neural progenitor_2                                   0  ...    40
+Neuron_2                                             92  ...  1207
+Schwann cell_2                                        4  ...   198
+All                                                  96  ...  1500
+
+[5 rows x 30 columns]
+
+technical columns found: ['sample', 'sequencing_platform', 'single_cell_platform', 'tissue_sampling_type', 'Condition', 'single_cell_platform_specific']
+
+== group x sample ==
+sample                     EGAF00002191945  ...  WS_SKN_KCL9369632
+group                                       ...                   
+B lineage                                0  ...                 11
+CD4+ T cell                             11  ...                 12
+CD8+ T cell                              1  ...                 27
+Eccrine sweat Gland                     13  ...                  8
+Fibroblast                               0  ...                 12
+Interfollicular Epidermis               12  ...                 10
+Langerhans cell                         45  ...                 12
+Lymphatic EC                             0  ...                 13
+Macrophage                               3  ...                 25
+Mast cell                                0  ...                 16
+Melanocyte                              10  ...                 12
+Monocyte                                 1  ...                 23
+Muscle                                   0  ...                 12
+NK cell                                  0  ...                 10
+Neural                                   0  ...                 10
+Other T cell                             3  ...                  5
+Pilosebaceous Unit                      40  ...                 12
+Vascular EC                              0  ...                 11
+cDC                                      9  ...                 22
+
+[19 rows x 174 columns]
+
+== group x sequencing_platform ==
+sequencing_platform        Illumina HiSeq 2500  ...  nan
+group                                           ...     
+B lineage                                    9  ...    0
+CD4+ T cell                                105  ...   57
+CD8+ T cell                                 57  ...   11
+Eccrine sweat Gland                        113  ...  111
+Fibroblast                                  96  ...    0
+Interfollicular Epidermis                   71  ...  128
+Langerhans cell                             58  ...  245
+Lymphatic EC                                95  ...    0
+Macrophage                                  60  ...   28
+Mast cell                                    4  ...    0
+Melanocyte                                  77  ...  149
+Monocyte                                    10  ...    4
+Muscle                                      95  ...    0
+NK cell                                     44  ...    4
+Neural                                      69  ...    1
+Other T cell                                49  ...    7
+Pilosebaceous Unit                         173  ...  164
+Vascular EC                                 95  ...    0
+cDC                                         83  ...   55
+
+[19 rows x 7 columns]
+
+== group x single_cell_platform ==
+single_cell_platform       10X 3'  10X 3' v1  ...  10x single cell 5' PE  nan
+group                                         ...                            
+B lineage                       0         81  ...                      3    1
+CD4+ T cell                    20         94  ...                     43   20
+CD8+ T cell                     2         93  ...                     55    4
+Eccrine sweat Gland            23         98  ...                     48   23
+Fibroblast                      0        109  ...                     48    0
+Interfollicular Epidermis      26         79  ...                     36   18
+Langerhans cell                52         10  ...                     10   21
+Lymphatic EC                    0        104  ...                     86    0
+Macrophage                      0        111  ...                     55   16
+Mast cell                       0        113  ...                     15    3
+Melanocyte                     23         78  ...                     48   22
+Monocyte                        0         46  ...                      8    1
+Muscle                          0        112  ...                     51    0
+NK cell                         1        169  ...                     53    0
+Neural                          0        127  ...                     36    1
+Other T cell                    1        101  ...                     27    1
+Pilosebaceous Unit             36         75  ...                     43   64
+Vascular EC                     0        108  ...                     48    0
+cDC                            16         84  ...                     46   10
+
+[19 rows x 8 columns]
+
+== group x tissue_sampling_type ==
+tissue_sampling_type       Skin Suction blister  ...  surgical
+group                                            ...          
+B lineage                                    17  ...       169
+CD4+ T cell                                  63  ...       419
+CD8+ T cell                                  63  ...       300
+Eccrine sweat Gland                          24  ...       667
+Fibroblast                                   24  ...       457
+Interfollicular Epidermis                    59  ...       589
+Langerhans cell                             114  ...       799
+Lymphatic EC                                 26  ...       461
+Macrophage                                   30  ...       368
+Mast cell                                    34  ...       449
+Melanocyte                                   65  ...       537
+Monocyte                                     14  ...       149
+Muscle                                       24  ...       452
+NK cell                                      59  ...       273
+Neural                                        9  ...       434
+Other T cell                                194  ...       253
+Pilosebaceous Unit                           25  ...       583
+Vascular EC                                  23  ...       479
+cDC                                          62  ...       414
+
+[19 rows x 7 columns]
+
+== group x Condition ==
+Condition                  Death due to traumatic brain injury  ...  Healthy skin adjacent to expansion skin
+group                                                           ...                                         
+B lineage                                                   17  ...                                        0
+CD4+ T cell                                                 10  ...                                       20
+CD8+ T cell                                                 14  ...                                        2
+Eccrine sweat Gland                                         17  ...                                       23
+Fibroblast                                                  12  ...                                        0
+Interfollicular Epidermis                                   10  ...                                       26
+Langerhans cell                                             29  ...                                       52
+Lymphatic EC                                                11  ...                                        0
+Macrophage                                                  12  ...                                        0
+Mast cell                                                    0  ...                                        0
+Melanocyte                                                  10  ...                                       23
+Monocyte                                                    29  ...                                        0
+Muscle                                                      13  ...                                        0
+NK cell                                                     11  ...                                        1
+Neural                                                      12  ...                                        0
+Other T cell                                                 4  ...                                        1
+Pilosebaceous Unit                                          15  ...                                       36
+Vascular EC                                                 18  ...                                        0
+cDC                                                         10  ...                                       16
+
+[19 rows x 3 columns]
+
+== group x single_cell_platform_specific ==
+single_cell_platform_specific  10X 3' v1  10X 3' v2  10X 3' v3  10X 5' v2  nan
+group                                                                         
+B lineage                             81        181        636         20   21
+CD4+ T cell                           94        869        421         23   93
+CD8+ T cell                           93        683        614         35   75
+Eccrine sweat Gland                   98        930        350         11  111
+Fibroblast                           109        886        433         12   60
+Interfollicular Epidermis             79        978        344          9   90
+Langerhans cell                       10        936        442          0  112
+Lymphatic EC                         104        804        495          0   97
+Macrophage                           111        691        603         12   83
+Mast cell                            113        704        653         12   18
+Melanocyte                            78        924        386          9  103
+Monocyte                              46        150       1064        202   38
+Muscle                               112        866        446         12   64
+NK cell                              169        633        509        124   65
+Neural                               127        847        465         12   49
+Other T cell                         101        984        368         14   33
+Pilosebaceous Unit                    75        830        437          0  158
+Vascular EC                          108        860        447         19   66
+cDC                                   84        830        486         18   82

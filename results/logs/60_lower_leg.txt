@@ -1,0 +1,142 @@
+[  0.3 min] lower-leg bulk: 31745 genes x 754 samples
+samples with metadata: 754 of 754 
+
+female   male 
+   248    506 
+[  0.4 min] MuSiC ...
+Aviso:
+In asMethod(object) :
+  sparse->dense coercion: allocating vector of size 1.8 GiB
+[ 11.1 min] Bisque ...
+
+--- protected vs exposed, per method (slope = SD per 10 years) ---
+Clave <group, method>
+                        group method rho_lower leg (exposed)
+                       <char> <char>                   <num>
+ 1:                 B lineage Bisque                  -0.110
+ 2:                 B lineage  MuSiC                   0.461
+ 3:       Eccrine sweat Gland Bisque                   0.500
+ 4:       Eccrine sweat Gland  MuSiC                   0.828
+ 5:                Fibroblast Bisque                   0.808
+ 6:                Fibroblast  MuSiC                   0.858
+ 7: Interfollicular Epidermis Bisque                   0.631
+ 8: Interfollicular Epidermis  MuSiC                   0.450
+ 9:           Langerhans cell Bisque                   0.253
+10:           Langerhans cell  MuSiC                   0.434
+11:              Lymphatic EC Bisque                  -0.103
+12:              Lymphatic EC  MuSiC                   0.390
+13:                 Mast cell Bisque                  -0.244
+14:                 Mast cell  MuSiC                  -0.041
+15:                Melanocyte Bisque                   0.701
+16:                Melanocyte  MuSiC                   0.575
+17:                    Muscle Bisque                   0.737
+18:                    Muscle  MuSiC                   0.564
+19:                   Myeloid Bisque                   0.495
+20:                   Myeloid  MuSiC                   0.106
+21:        Pilosebaceous Unit Bisque                   0.225
+22:        Pilosebaceous Unit  MuSiC                   0.197
+23:              Schwann cell Bisque                  -0.352
+24:              Schwann cell  MuSiC                   0.349
+25:           T/NK lymphocyte Bisque                   0.336
+26:           T/NK lymphocyte  MuSiC                   0.060
+27:               Vascular EC Bisque                   0.748
+28:               Vascular EC  MuSiC                   0.835
+                        group method rho_lower leg (exposed)
+                       <char> <char>                   <num>
+    rho_suprapubic (protected) slope10_lower leg (exposed)
+                         <num>                       <num>
+ 1:                    -0.1009                      0.0040
+ 2:                     0.5031                      0.0840
+ 3:                     0.3210                     -0.0122
+ 4:                     0.8469                     -0.0016
+ 5:                     0.8310                      0.0907
+ 6:                     0.8328                      0.1189
+ 7:                     0.5466                     -0.0763
+ 8:                     0.3750                     -0.0734
+ 9:                     0.2892                     -0.0204
+10:                     0.5884                      0.0803
+11:                    -0.2048                      0.0527
+12:                     0.3410                      0.0305
+13:                    -0.1954                      0.0150
+14:                         NA                     -0.0273
+15:                     0.5940                     -0.0982
+16:                     0.5596                     -0.1276
+17:                     0.7450                      0.0077
+18:                     0.6004                     -0.0244
+19:                     0.2952                      0.0355
+20:                    -0.0059                      0.0603
+21:                     0.3577                      0.0011
+22:                     0.5201                      0.0270
+23:                    -0.4223                      0.0043
+24:                     0.4004                      0.0081
+25:                     0.3530                      0.0902
+26:                     0.0421                     -0.0029
+27:                     0.7695                      0.0124
+28:                     0.8313                      0.0132
+    rho_suprapubic (protected) slope10_lower leg (exposed)
+                         <num>                       <num>
+    slope10_suprapubic (protected) change_lower leg (exposed)
+                             <num>                     <char>
+ 1:                        -0.0615                     stable
+ 2:                        -0.0090                         up
+ 3:                        -0.0977                     stable
+ 4:                         0.0161                     stable
+ 5:                         0.0117                         up
+ 6:                         0.0158                         up
+ 7:                         0.0084                       down
+ 8:                        -0.0213                       down
+ 9:                        -0.0206                     stable
+10:                         0.0879                         up
+11:                         0.0214                     stable
+12:                         0.0044                     stable
+13:                         0.0402                     stable
+14:                             NA                     stable
+15:                        -0.1242                       down
+16:                        -0.1814                       down
+17:                         0.0473                     stable
+18:                         0.0502                     stable
+19:                        -0.0180                     stable
+20:                        -0.0153                     stable
+21:                         0.0099                     stable
+22:                         0.0203                     stable
+23:                        -0.0059                     stable
+24:                        -0.0530                     stable
+25:                         0.0363                         up
+26:                        -0.0223                     stable
+27:                        -0.0139                     stable
+28:                         0.0143                     stable
+    slope10_suprapubic (protected) change_lower leg (exposed)
+                             <num>                     <char>
+    change_suprapubic (protected)
+                           <char>
+ 1:                        stable
+ 2:                        stable
+ 3:                          down
+ 4:                        stable
+ 5:                        stable
+ 6:                        stable
+ 7:                        stable
+ 8:                        stable
+ 9:                        stable
+10:                            up
+11:                        stable
+12:                        stable
+13:                        stable
+14:                             -
+15:                          down
+16:                          down
+17:                        stable
+18:                        stable
+19:                        stable
+20:                        stable
+21:                        stable
+22:                        stable
+23:                        stable
+24:                        stable
+25:                        stable
+26:                        stable
+27:                        stable
+28:                        stable
+    change_suprapubic (protected)
+                           <char>
+[ 12.2 min] done

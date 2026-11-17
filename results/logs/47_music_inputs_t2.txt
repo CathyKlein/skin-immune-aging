@@ -1,0 +1,27 @@
+--- checks ---
+reference                 : 31745 x 19275 
+genes identical to bulk   : TRUE 
+excluded mitochondrial    : 13 
+excluded ribosomal        : 99 
+excluded dissociation     : 22 of 22 listed
+markers retained          : 31611 
+
+chemistry by group (percent v3) and median counts per cell
+                        group cells pct_v3 median_lib_v2 median_lib_v3
+                       <char> <int>  <num>         <num>         <num>
+ 1:                 B lineage   800     80          5034          3320
+ 2:                 Mast cell  1500     48           969          1068
+ 3:              Lymphatic EC  1500     39          3660          3969
+ 4:                   Myeloid  1500     38          4563          6576
+ 5:                    Muscle  1500     35          3959          5256
+ 6:               Vascular EC  1500     35          4536          5491
+ 7:           T/NK lymphocyte  1500     35          2742          3375
+ 8:           Langerhans cell  1500     34          8585          8692
+ 9:                Fibroblast  1500     34          4257          6414
+10:        Pilosebaceous Unit  1500     33          9150          8032
+11:                Melanocyte  1500     32          5766          4986
+12:       Eccrine sweat Gland  1500     28          9075          7994
+13: Interfollicular Epidermis  1500     28         10008         10262
+14:              Schwann cell   475     28          3386          3384
+
+written: data/processed/music_t2/reference_sce.rds and markers.rds

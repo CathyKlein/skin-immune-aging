@@ -1,0 +1,27 @@
+held-out genes among Bisque markers: 16 
+markers after hold-out: 683   cells with zero marker counts removed: 1 
+Aviso:
+In asMethod(object) :
+  sparse->dense coercion: allocating vector of size 1.8 GiB
+[  0.5 min] running Bisque ...
+Decomposing into 14 cell types.
+Using 683 genes in both bulk and single-cell expression.
+Converting single-cell counts to CPM and filtering zero variance genes.
+Filtered 0 zero variance genes.
+Converting bulk counts to CPM and filtering unexpressed genes.
+Filtered 0 unexpressed genes.
+Generating single-cell based reference from 363514 cells.
+
+Inferring bulk transformation from single-cell alone.
+Applying transformation to bulk samples and decomposing.
+Interfollicular Epidermis                Fibroblast               Vascular EC 
+                   0.2664                    0.2382                    0.1269 
+                   Muscle           T/NK lymphocyte       Eccrine sweat Gland 
+                   0.1180                    0.0645                    0.0413 
+                  Myeloid        Pilosebaceous Unit                 Mast cell 
+                   0.0315                    0.0312                    0.0261 
+               Melanocyte              Lymphatic EC           Langerhans cell 
+                   0.0176                    0.0165                    0.0161 
+             Schwann cell                 B lineage 
+                   0.0041                    0.0015 
+[  1.5 min] done

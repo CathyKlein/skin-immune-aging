@@ -1,0 +1,63 @@
+paired donors in metadata: 559 
+methods with both tissues: MuSiC, Bisque, BayesPrism 
+
+--- tissue x age interaction, key outcomes (SD per 10 years) ---
+                      outcome          method     n inter10     lo     hi       p          call
+                       <char>          <char> <int>   <num>  <num>  <num>   <num>        <char>
+ 1:                Fibroblast      BayesPrism   559   0.213  0.140  0.286 1.9e-08    gap widens
+ 2:                Fibroblast          Bisque   559   0.169  0.093  0.244 1.4e-05    gap widens
+ 3:                Fibroblast           MuSiC   559   0.221  0.147  0.294 6.8e-09    gap widens
+ 4:                Fibroblast Signature score   559   0.206  0.132  0.279 5.9e-08    gap widens
+ 5: Interfollicular Epidermis      BayesPrism   559  -0.119 -0.200 -0.038 4.2e-03   gap narrows
+ 6: Interfollicular Epidermis          Bisque   559  -0.138 -0.213 -0.063 3.2e-04   gap narrows
+ 7: Interfollicular Epidermis           MuSiC   559  -0.122 -0.206 -0.039 4.3e-03   gap narrows
+ 8: Interfollicular Epidermis Signature score   559   0.037 -0.050  0.125 4.0e-01 no difference
+ 9:                Melanocyte      BayesPrism   559   0.076  0.006  0.147 3.3e-02    gap widens
+10:                Melanocyte          Bisque   559   0.056 -0.019  0.130 1.4e-01 no difference
+11:                Melanocyte           MuSiC   559   0.151  0.078  0.224 5.3e-05    gap widens
+12:                Melanocyte Signature score   559   0.081  0.014  0.147 1.7e-02    gap widens
+13:              TOTAL_immune Signature score   559   0.073  0.001  0.145 4.8e-02    gap widens
+14: log(epidermis/fibroblast)      BayesPrism   559  -0.109 -0.195 -0.024 1.2e-02   gap narrows
+15: log(epidermis/fibroblast)          Bisque   559  -0.092 -0.177 -0.007 3.5e-02   gap narrows
+16: log(epidermis/fibroblast)           MuSiC   559  -0.112 -0.197 -0.027 9.6e-03   gap narrows
+
+--- all other cell types ---
+                outcome     method inter10     lo     hi       p          call
+                 <char>     <char>   <num>  <num>  <num>   <num>        <char>
+ 1:           B lineage BayesPrism   0.094  0.013  0.175 0.02200    gap widens
+ 2:           B lineage     Bisque   0.068 -0.008  0.144 0.07800 no difference
+ 3:           B lineage      MuSiC   0.082  0.001  0.163 0.04600    gap widens
+ 4: Eccrine sweat Gland BayesPrism   0.003 -0.077  0.083 0.94000 no difference
+ 5: Eccrine sweat Gland     Bisque   0.096  0.025  0.166 0.00800    gap widens
+ 6: Eccrine sweat Gland      MuSiC  -0.033 -0.117  0.051 0.44000 no difference
+ 7:     Langerhans cell BayesPrism  -0.116 -0.187 -0.046 0.00130   gap narrows
+ 8:     Langerhans cell     Bisque   0.036 -0.037  0.109 0.33000 no difference
+ 9:     Langerhans cell      MuSiC  -0.019 -0.094  0.055 0.61000 no difference
+10:        Lymphatic EC BayesPrism   0.121  0.057  0.185 0.00020    gap widens
+11:        Lymphatic EC     Bisque   0.013 -0.061  0.087 0.73000 no difference
+12:        Lymphatic EC      MuSiC   0.052 -0.026  0.130 0.19000 no difference
+13:           Mast cell BayesPrism   0.114  0.048  0.180 0.00074    gap widens
+14:           Mast cell     Bisque  -0.008 -0.074  0.058 0.81000 no difference
+15:           Mast cell      MuSiC  -0.072 -0.160  0.017 0.11000 no difference
+16:              Muscle BayesPrism   0.004 -0.077  0.085 0.92000 no difference
+17:              Muscle     Bisque  -0.041 -0.126  0.044 0.35000 no difference
+18:              Muscle      MuSiC  -0.090 -0.176 -0.005 0.03900   gap narrows
+19:             Myeloid BayesPrism   0.129  0.054  0.204 0.00075    gap widens
+20:             Myeloid     Bisque   0.058 -0.010  0.126 0.09600 no difference
+21:             Myeloid      MuSiC   0.066 -0.023  0.155 0.15000 no difference
+22:  Pilosebaceous Unit BayesPrism  -0.004 -0.079  0.071 0.91000 no difference
+23:  Pilosebaceous Unit     Bisque  -0.006 -0.084  0.072 0.88000 no difference
+24:  Pilosebaceous Unit      MuSiC   0.058 -0.029  0.144 0.19000 no difference
+25:        Schwann cell BayesPrism  -0.006 -0.078  0.067 0.87000 no difference
+26:        Schwann cell     Bisque  -0.033 -0.112  0.045 0.41000 no difference
+27:        Schwann cell      MuSiC   0.053 -0.016  0.122 0.13000 no difference
+28:     T/NK lymphocyte BayesPrism   0.042 -0.034  0.118 0.27000 no difference
+29:     T/NK lymphocyte     Bisque   0.024 -0.055  0.104 0.55000 no difference
+30:     T/NK lymphocyte      MuSiC   0.040 -0.050  0.129 0.39000 no difference
+31:         Vascular EC BayesPrism  -0.002 -0.085  0.081 0.96000 no difference
+32:         Vascular EC     Bisque   0.019 -0.063  0.100 0.65000 no difference
+33:         Vascular EC      MuSiC  -0.015 -0.094  0.063 0.70000 no difference
+                outcome     method inter10     lo     hi       p          call
+                 <char>     <char>   <num>  <num>  <num>   <num>        <char>
+
+written: results/tables/61_tissue_age_interaction.csv

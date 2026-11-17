@@ -1,0 +1,61 @@
+cells / donors per group and half
+Clave <group>
+                        group cells_A cells_B donors_A donors_B
+                       <char>   <int>   <int>    <int>    <int>
+ 1:                 B lineage     415     385       26       31
+ 2:       Eccrine sweat Gland     698     802       53       55
+ 3:                Fibroblast     712     788       51       56
+ 4: Interfollicular Epidermis     745     755       60       63
+ 5:           Langerhans cell     778     722       51       53
+ 6:              Lymphatic EC     680     820       51       59
+ 7:                 Mast cell     657     843       47       54
+ 8:                Melanocyte     710     790       59       62
+ 9:                    Muscle     716     784       50       56
+10:                   Myeloid     722     778       58       63
+11:        Pilosebaceous Unit     753     747       47       51
+12:              Schwann cell     207     268       33       33
+13:           T/NK lymphocyte     721     779       59       62
+14:               Vascular EC     693     807       51       59
+[  0.5 min] pseudobulk built: 31745 genes x 100 samples
+[  0.5 min] running music_prop on pseudobulk ...
+[  2.3 min] fit saved
+
+--- per group (Est.prop.weighted vs true) ---
+                        group true_mean est_mean pearson_r    rmse zeros judged
+                       <char>     <num>    <num>     <num>   <num> <num> <lgcl>
+ 1: Interfollicular Epidermis    0.3412   0.3367     0.964 0.01467     0   TRUE
+ 2:                Fibroblast    0.2447   0.2497     0.983 0.01010     0   TRUE
+ 3:               Vascular EC    0.0798   0.0933     0.964 0.01631     0   TRUE
+ 4:        Pilosebaceous Unit    0.0617   0.0252     0.926 0.03794    13   TRUE
+ 5:       Eccrine sweat Gland    0.0525   0.0749     0.806 0.03134     0   TRUE
+ 6:                    Muscle    0.0381   0.0432     0.972 0.00755     0   TRUE
+ 7:                   Myeloid    0.0347   0.0337     0.968 0.00467     0   TRUE
+ 8:                Melanocyte    0.0313   0.0302     0.983 0.00388     0   TRUE
+ 9:           T/NK lymphocyte    0.0305   0.0252     0.949 0.00792     4   TRUE
+10:                 Mast cell    0.0195   0.0171     0.922 0.00497     0   TRUE
+11:           Langerhans cell    0.0187   0.0185     0.978 0.00281     1   TRUE
+12:              Lymphatic EC    0.0173   0.0163     0.908 0.00535     1   TRUE
+13:                 B lineage    0.0170   0.0213     0.952 0.00694     0   TRUE
+14:              Schwann cell    0.0132   0.0148     0.981 0.00270     0   TRUE
+      pass
+    <lgcl>
+ 1:   TRUE
+ 2:   TRUE
+ 3:   TRUE
+ 4:   TRUE
+ 5:   TRUE
+ 6:   TRUE
+ 7:   TRUE
+ 8:   TRUE
+ 9:   TRUE
+10:   TRUE
+11:   TRUE
+12:   TRUE
+13:   TRUE
+14:   TRUE
+
+overall RMSE: 0.0153  (criterion <= 0.05)
+groups failing r >= 0.70: none 
+
+STEP 1 VERDICT: PASS - proceed to GTEx (Step 2) 
+[  2.3 min] done

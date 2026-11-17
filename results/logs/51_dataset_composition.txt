@@ -1,0 +1,27 @@
+level-1 labels: ['Cutaneous Epithelial', 'Endothelial', 'Immune', 'Neural lineage', 'Other', 'Stroma']
+lvl1                        Cutaneous Epithelial  Endothelial  Immune  Neural lineage  Other  Stroma   cells  donors
+dataset                                                                                                             
+Cheng_Cho_2018_1                            94.8          0.0     1.4             3.9    0.0     0.0   45345       6
+Wang_Atwood_2020                            92.7          0.7     0.7             5.7    0.2     0.0   15990       5
+Zou_Liu_2021                                85.1          2.4     4.2             2.2    0.0     6.1   43976       9
+Kim_Krüger_2022                             80.4          0.0    17.9             1.6    0.1     0.0    3252       5
+Li_Church_2025                              59.9         13.0     6.6             2.2    0.0    18.3   55850       3
+Liu_Landen_2025_2                           59.2          8.6     7.0             2.5    0.1    22.6   18635       3
+Wiedemann_Anderson_2023                     58.3          6.1     5.4             3.6    0.0    26.5   16255       4
+Wang_Xie_2025                               45.3         18.6     6.5             1.8    0.0    27.8   42162       3
+Liu_Landen_2025_1                           44.9          4.7    27.7             1.0    0.0    21.7   11589       3
+Direder_Mildner_2022                        39.7         13.5    13.8             2.6    0.1    30.4    9592       1
+Dunlap_Rao_2022                             39.6          8.9    16.5             5.1    0.0    29.8   21937      14
+Zhou_Zheng_2024                             38.1         16.8     7.7             2.2    0.1    35.1    8922       1
+Gao_Hu_2021                                 34.5         14.4    14.3             1.4    0.0    35.4    9011       3
+He_Yassky_2020                              28.7         27.9    16.5             1.4    0.0    25.5   21679       8
+Tabib_Lafyatis_2021                         25.9         15.1     6.8             3.7    0.0    48.5    9532       4
+Theocharidis_Bhasin_2022                    25.4         11.3    13.7             1.9    0.0    47.7   42551      14
+Kim_Nagao_2020_three_prime                  23.1         11.6    16.4             3.3    0.0    45.6   12009       3
+Zheng_Zhao_2022                             16.4         12.7    20.8             2.4    0.0    47.6   52817       5
+Singh_Sen_2022                              12.3         29.9    24.2             0.7    0.4    32.5   22679       4
+Sole-boldo_Lyko_2020                        11.7         10.5    33.3             0.7    0.1    43.7   23469       5
+Mariottoni_MacLeod_2021                      3.2         40.8    16.2             2.2    0.1    37.5    6549       1
+Ganier_Lynch_2024_1                          3.0          3.4    59.1             1.4    2.1    31.0  114606      14
+Ahlers_Siracusa_2022                         2.2          4.4    15.4             2.2    0.3    75.5   74310       7
+Chu_Midha_2022                               0.0          0.0     0.0             0.8   99.2     0.0   13592       3

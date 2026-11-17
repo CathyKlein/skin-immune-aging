@@ -1,0 +1,52 @@
+BisqueRNA version: 1.0.5 
+cells with zero marker counts removed: 1 
+Aviso:
+In asMethod(object) :
+  sparse->dense coercion: allocating vector of size 1.9 GiB
+[  0.4 min] running Bisque on GTEx (651 samples, 699 markers) ...
+Decomposing into 14 cell types.
+Using 699 genes in both bulk and single-cell expression.
+Converting single-cell counts to CPM and filtering zero variance genes.
+Filtered 0 zero variance genes.
+Converting bulk counts to CPM and filtering unexpressed genes.
+Filtered 0 unexpressed genes.
+Generating single-cell based reference from 363514 cells.
+
+Inferring bulk transformation from single-cell alone.
+Applying transformation to bulk samples and decomposing.
+genes used: 699 
+
+--- mean estimate vs reference anchor (descriptive) ---
+                        group gtex_mean   anchor zeros
+                       <char>     <num>    <num> <num>
+ 1: Interfollicular Epidermis   0.26086 0.257166    72
+ 2:                Fibroblast   0.23805 0.242460     0
+ 3:               Vascular EC   0.12502 0.133754     1
+ 4:                    Muscle   0.11694 0.123353     0
+ 5:           T/NK lymphocyte   0.06312 0.078068    36
+ 6:        Pilosebaceous Unit   0.04553 0.022905   339
+ 7:       Eccrine sweat Gland   0.03813 0.045550   169
+ 8:                   Myeloid   0.03144 0.038381    48
+ 9:                 Mast cell   0.02631 0.017324   201
+10:                Melanocyte   0.01822 0.017584   163
+11:              Lymphatic EC   0.01615 0.018235    58
+12:           Langerhans cell   0.01570 0.002704   282
+13:              Schwann cell   0.00306 0.001938   247
+14:                 B lineage   0.00149 0.000578   276
+
+residual norm:
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+  14545   31494   38113   43728   48521  176828 
+
+--- Amendment 11 criteria ---
+             group a_nonzero a_pass d_rho d_pass carried_forward
+            <char>     <num> <lgcl> <num> <lgcl>          <lgcl>
+1: T/NK lymphocyte     0.945   TRUE 0.281  FALSE           FALSE
+2:         Myeloid     0.926   TRUE 0.264  FALSE           FALSE
+
+--- not interpreted (Amendment 11), shown for the record ---
+Mast vs TPSAB1+CPA3       : -0.228
+Langerhans vs CD207+CD1A  : +0.273
+
+VERDICT: carried forward -> none 
+[  1.4 min] done

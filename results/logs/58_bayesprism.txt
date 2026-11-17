@@ -1,0 +1,70 @@
+Avisos:
+1: replacing previous import ‘gplots::lowess’ by ‘stats::lowess’ when loading ‘BayesPrism’ 
+2: replacing previous import ‘BiocParallel::register’ by ‘NMF::register’ when loading ‘BayesPrism’ 
+BayesPrism version: 2.2.3 
+genes used: 683 
+cells with zero counts removed: 0 
+[  0.3 min] reference 19275 cells; mixture 651 samples
+number of cells in each cell state 
+cell.state.labels
+             Schwann cell                 B lineage       Eccrine sweat Gland 
+                      475                       800                      1500 
+               Fibroblast Interfollicular Epidermis           Langerhans cell 
+                     1500                      1500                      1500 
+             Lymphatic EC                 Mast cell                Melanocyte 
+                     1500                      1500                      1500 
+                   Muscle                   Myeloid        Pilosebaceous Unit 
+                     1500                      1500                      1500 
+          T/NK lymphocyte               Vascular EC 
+                     1500                      1500 
+No tumor reference is speficied. Reference cell types are treated equally. 
+Number of outlier genes filtered from mixture = 25 
+Aligning reference and mixture... 
+Normalizing reference... 
+[  0.4 min] running BayesPrism (slow) ...
+Run Gibbs sampling... 
+Current time:  2026-11-04 20:36:58.620831 
+Estimated time to complete:  3hrs 37mins 
+Estimated finishing time:  2026-11-05 00:13:13.420831 
+Start run... 
+R Version:  R version 4.6.1 (2026-06-24) 
+
+snowfall 1.84-6.3 initialized (using snow 0.4-4): parallel execution on 2 CPUs.
+
+
+Stopping cluster
+
+Update the reference matrix ... 
+snowfall 1.84-6.3 initialized (using snow 0.4-4): parallel execution on 2 CPUs.
+
+
+Stopping cluster
+
+Run Gibbs sampling using updated reference ... 
+Current time:  2026-11-04 22:07:38.794368 
+Estimated time to complete:  3hrs 17mins 
+Estimated finishing time:  2026-11-05 01:23:53.914367 
+Start run... 
+snowfall 1.84-6.3 initialized (using snow 0.4-4): parallel execution on 2 CPUs.
+
+
+Stopping cluster
+
+Avisos:
+1: In searchCommandline(parallel, cpus = cpus, type = type, socketHosts = socketHosts,  :
+  Unknown option on commandline: --file
+2: In searchCommandline(parallel, cpus = cpus, type = type, socketHosts = socketHosts,  :
+  Unknown option on commandline: --file
+3: In searchCommandline(parallel, cpus = cpus, type = type, socketHosts = socketHosts,  :
+  Unknown option on commandline: --file
+Interfollicular Epidermis                Fibroblast        Pilosebaceous Unit 
+                   0.4230                    0.1719                    0.1293 
+              Vascular EC       Eccrine sweat Gland                    Muscle 
+                   0.0784                    0.0645                    0.0642 
+          Langerhans cell                Melanocyte              Lymphatic EC 
+                   0.0171                    0.0158                    0.0121 
+             Schwann cell                 Mast cell                   Myeloid 
+                   0.0066                    0.0057                    0.0050 
+                B lineage           T/NK lymphocyte 
+                   0.0039                    0.0026 
+[179.2 min] done

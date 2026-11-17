@@ -1,0 +1,77 @@
+Avisos:
+1: replacing previous import ‘gplots::lowess’ by ‘stats::lowess’ when loading ‘BayesPrism’ 
+2: replacing previous import ‘BiocParallel::register’ by ‘NMF::register’ when loading ‘BayesPrism’ 
+[  0.4 min] pseudobulk built: 683 genes x 100 samples
+number of cells in each cell state 
+cell.state.labels
+             Schwann cell                 B lineage                 Mast cell 
+                      207                       415                       657 
+             Lymphatic EC               Vascular EC       Eccrine sweat Gland 
+                      680                       693                       698 
+               Melanocyte                Fibroblast                    Muscle 
+                      710                       712                       716 
+          T/NK lymphocyte                   Myeloid Interfollicular Epidermis 
+                      721                       722                       745 
+       Pilosebaceous Unit           Langerhans cell 
+                      753                       778 
+No tumor reference is speficied. Reference cell types are treated equally. 
+Number of outlier genes filtered from mixture = 26 
+Aligning reference and mixture... 
+Normalizing reference... 
+[  0.4 min] running BayesPrism ...
+Run Gibbs sampling... 
+Current time:  2026-11-06 07:58:56.624819 
+Estimated time to complete:  32mins 
+Estimated finishing time:  2026-11-06 08:30:40.624819 
+Start run... 
+R Version:  R version 4.6.1 (2026-06-24) 
+
+snowfall 1.84-6.3 initialized (using snow 0.4-4): parallel execution on 2 CPUs.
+
+
+Stopping cluster
+
+Update the reference matrix ... 
+snowfall 1.84-6.3 initialized (using snow 0.4-4): parallel execution on 2 CPUs.
+
+
+Stopping cluster
+
+Run Gibbs sampling using updated reference ... 
+Current time:  2026-11-06 08:12:53.176015 
+Estimated time to complete:  31mins 
+Estimated finishing time:  2026-11-06 08:43:13.176015 
+Start run... 
+snowfall 1.84-6.3 initialized (using snow 0.4-4): parallel execution on 2 CPUs.
+
+
+Stopping cluster
+
+Avisos:
+1: In searchCommandline(parallel, cpus = cpus, type = type, socketHosts = socketHosts,  :
+  Unknown option on commandline: --file
+2: In searchCommandline(parallel, cpus = cpus, type = type, socketHosts = socketHosts,  :
+  Unknown option on commandline: --file
+3: In searchCommandline(parallel, cpus = cpus, type = type, socketHosts = socketHosts,  :
+  Unknown option on commandline: --file
+
+--- BayesPrism pseudobulk (R/48 design) ---
+                        group true_mean est_mean pearson_r    rmse meets_r
+                       <char>     <num>    <num>     <num>   <num>  <lgcl>
+ 1: Interfollicular Epidermis    0.3412  0.32514     0.923 0.02654    TRUE
+ 2:                Fibroblast    0.2447  0.22230     0.958 0.02613    TRUE
+ 3:               Vascular EC    0.0798  0.09995     0.959 0.02288    TRUE
+ 4:        Pilosebaceous Unit    0.0617  0.03528     0.899 0.02891    TRUE
+ 5:       Eccrine sweat Gland    0.0525  0.08685     0.701 0.05076    TRUE
+ 6:                    Muscle    0.0381  0.03817     0.973 0.00463    TRUE
+ 7:                   Myeloid    0.0347  0.05095     0.953 0.01934    TRUE
+ 8:                Melanocyte    0.0313  0.03094     0.982 0.00389    TRUE
+ 9:           T/NK lymphocyte    0.0305  0.01334     0.965 0.01974    TRUE
+10:                 Mast cell    0.0195  0.00624     0.955 0.01526    TRUE
+11:           Langerhans cell    0.0187  0.02198     0.975 0.00522    TRUE
+12:              Lymphatic EC    0.0173  0.01324     0.932 0.00589    TRUE
+13:                 B lineage    0.0170  0.04484     0.905 0.03877    TRUE
+14:              Schwann cell    0.0132  0.01076     0.979 0.00385    TRUE
+
+overall RMSE: 0.0238
+[ 28.6 min] done

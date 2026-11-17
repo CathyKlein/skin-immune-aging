@@ -1,0 +1,74 @@
+--- suprapubic: support per cell type ---
+                        group                    label             measurable_in best_rho                                      slopes
+                       <char>                   <char>                    <char>    <num>                                      <char>
+ 1:           Langerhans cell                    Mixed         MuSiC, BayesPrism     0.84 MuSiC +0.09; Bisque -0.02; BayesPrism +0.06
+ 2:                Melanocyte Supported: change (down) MuSiC, Bisque, BayesPrism     0.82 MuSiC -0.18; Bisque -0.12; BayesPrism -0.20
+ 3:                 B lineage        Supported: stable         MuSiC, BayesPrism     0.51 MuSiC -0.01; Bisque -0.06; BayesPrism -0.03
+ 4:       Eccrine sweat Gland        Supported: stable         MuSiC, BayesPrism     0.89 MuSiC +0.02; Bisque -0.10; BayesPrism +0.01
+ 5:                Fibroblast        Supported: stable MuSiC, Bisque, BayesPrism     0.83 MuSiC +0.02; Bisque +0.01; BayesPrism +0.03
+ 6:                    Muscle        Supported: stable MuSiC, Bisque, BayesPrism     0.84 MuSiC +0.05; Bisque +0.05; BayesPrism +0.04
+ 7:        Pilosebaceous Unit        Supported: stable         MuSiC, BayesPrism     0.71 MuSiC +0.02; Bisque +0.01; BayesPrism +0.02
+ 8:               Vascular EC        Supported: stable MuSiC, Bisque, BayesPrism     0.87 MuSiC +0.01; Bisque -0.01; BayesPrism +0.00
+ 9: Interfollicular Epidermis                     Weak                    Bisque     0.55 MuSiC -0.02; Bisque +0.01; BayesPrism -0.03
+10:              Lymphatic EC                     Weak                               0.34 MuSiC +0.00; Bisque +0.02; BayesPrism +0.06
+11:                 Mast cell                     Weak                BayesPrism     0.87    MuSiC NA; Bisque +0.04; BayesPrism +0.05
+12:                   Myeloid                     Weak                BayesPrism     0.85 MuSiC -0.02; Bisque -0.02; BayesPrism -0.01
+13:              Schwann cell                     Weak                BayesPrism     0.60 MuSiC -0.05; Bisque -0.01; BayesPrism +0.03
+14:           T/NK lymphocyte                     Weak                BayesPrism     0.79 MuSiC -0.02; Bisque +0.04; BayesPrism +0.05
+
+--- tissue x age interaction with FDR (49 tests) ---
+                      outcome          method inter10     lo     hi       p       q                  call_fdr
+                       <char>          <char>   <num>  <num>  <num>   <num>   <num>                    <char>
+ 1:                Fibroblast           MuSiC   0.221  0.147  0.294 6.8e-09 3.3e-07                gap widens
+ 2:                Fibroblast      BayesPrism   0.213  0.140  0.286 1.9e-08 4.7e-07                gap widens
+ 3:                Fibroblast Signature score   0.206  0.132  0.279 5.9e-08 9.6e-07                gap widens
+ 4:                Fibroblast          Bisque   0.169  0.093  0.244 1.4e-05 1.7e-04                gap widens
+ 5:                Melanocyte           MuSiC   0.151  0.078  0.224 5.3e-05 5.2e-04                gap widens
+ 6:              Lymphatic EC      BayesPrism   0.121  0.057  0.185 2.0e-04 1.7e-03                gap widens
+ 7: Interfollicular Epidermis          Bisque  -0.138 -0.213 -0.063 3.2e-04 2.3e-03               gap narrows
+ 8:                   Myeloid      BayesPrism   0.129  0.054  0.204 7.5e-04 4.1e-03                gap widens
+ 9:                 Mast cell      BayesPrism   0.114  0.048  0.180 7.4e-04 4.1e-03                gap widens
+10:           Langerhans cell      BayesPrism  -0.116 -0.187 -0.046 1.3e-03 6.3e-03               gap narrows
+11: Interfollicular Epidermis           MuSiC  -0.122 -0.206 -0.039 4.3e-03 1.7e-02               gap narrows
+12: Interfollicular Epidermis      BayesPrism  -0.119 -0.200 -0.038 4.2e-03 1.7e-02               gap narrows
+13:       Eccrine sweat Gland          Bisque   0.096  0.025  0.166 8.0e-03 3.0e-02                gap widens
+14: log(epidermis/fibroblast)           MuSiC  -0.112 -0.197 -0.027 9.6e-03 3.3e-02               gap narrows
+15: log(epidermis/fibroblast)      BayesPrism  -0.109 -0.195 -0.024 1.2e-02 4.0e-02               gap narrows
+16:                Melanocyte Signature score   0.081  0.014  0.147 1.7e-02 5.3e-02 not significant after FDR
+17:                 B lineage      BayesPrism   0.094  0.013  0.175 2.2e-02 6.4e-02 not significant after FDR
+18: log(epidermis/fibroblast)          Bisque  -0.092 -0.177 -0.007 3.5e-02 8.9e-02 not significant after FDR
+19:                Melanocyte      BayesPrism   0.076  0.006  0.147 3.3e-02 8.9e-02 not significant after FDR
+20:                    Muscle           MuSiC  -0.090 -0.176 -0.005 3.9e-02 9.5e-02 not significant after FDR
+21:                 B lineage           MuSiC   0.082  0.001  0.163 4.6e-02 1.1e-01 not significant after FDR
+22:              TOTAL_immune Signature score   0.073  0.001  0.145 4.8e-02 1.1e-01 not significant after FDR
+23:                 B lineage          Bisque   0.068 -0.008  0.144 7.8e-02 1.7e-01 not significant after FDR
+24:                   Myeloid          Bisque   0.058 -0.010  0.126 9.6e-02 2.0e-01 not significant after FDR
+25:                 Mast cell           MuSiC  -0.072 -0.160  0.017 1.1e-01 2.2e-01 not significant after FDR
+26:              Schwann cell           MuSiC   0.053 -0.016  0.122 1.3e-01 2.4e-01 not significant after FDR
+27:                   Myeloid           MuSiC   0.066 -0.023  0.155 1.5e-01 2.6e-01 not significant after FDR
+28:                Melanocyte          Bisque   0.056 -0.019  0.130 1.4e-01 2.6e-01 not significant after FDR
+29:              Lymphatic EC           MuSiC   0.052 -0.026  0.130 1.9e-01 3.2e-01 not significant after FDR
+30:        Pilosebaceous Unit           MuSiC   0.058 -0.029  0.144 1.9e-01 3.2e-01 not significant after FDR
+31:           T/NK lymphocyte      BayesPrism   0.042 -0.034  0.118 2.7e-01 4.3e-01 not significant after FDR
+32:           Langerhans cell          Bisque   0.036 -0.037  0.109 3.3e-01 5.1e-01 not significant after FDR
+33:                    Muscle          Bisque  -0.041 -0.126  0.044 3.5e-01 5.2e-01 not significant after FDR
+34:           T/NK lymphocyte           MuSiC   0.040 -0.050  0.129 3.9e-01 5.5e-01 not significant after FDR
+35:              Schwann cell          Bisque  -0.033 -0.112  0.045 4.1e-01 5.5e-01 not significant after FDR
+36: Interfollicular Epidermis Signature score   0.037 -0.050  0.125 4.0e-01 5.5e-01 not significant after FDR
+37:       Eccrine sweat Gland           MuSiC  -0.033 -0.117  0.051 4.4e-01 5.8e-01 not significant after FDR
+38:           T/NK lymphocyte          Bisque   0.024 -0.055  0.104 5.5e-01 7.0e-01 not significant after FDR
+39:           Langerhans cell           MuSiC  -0.019 -0.094  0.055 6.1e-01 7.7e-01 not significant after FDR
+40:               Vascular EC          Bisque   0.019 -0.063  0.100 6.5e-01 8.0e-01 not significant after FDR
+41:               Vascular EC           MuSiC  -0.015 -0.094  0.063 7.0e-01 8.4e-01 not significant after FDR
+42:              Lymphatic EC          Bisque   0.013 -0.061  0.087 7.3e-01 8.5e-01 not significant after FDR
+43:                 Mast cell          Bisque  -0.008 -0.074  0.058 8.1e-01 9.2e-01 not significant after FDR
+44:        Pilosebaceous Unit          Bisque  -0.006 -0.084  0.072 8.8e-01 9.5e-01 not significant after FDR
+45:              Schwann cell      BayesPrism  -0.006 -0.078  0.067 8.7e-01 9.5e-01 not significant after FDR
+46:                    Muscle      BayesPrism   0.004 -0.077  0.085 9.2e-01 9.6e-01 not significant after FDR
+47:       Eccrine sweat Gland      BayesPrism   0.003 -0.077  0.083 9.4e-01 9.6e-01 not significant after FDR
+48:        Pilosebaceous Unit      BayesPrism  -0.004 -0.079  0.071 9.1e-01 9.6e-01 not significant after FDR
+49:               Vascular EC      BayesPrism  -0.002 -0.085  0.081 9.6e-01 9.6e-01 not significant after FDR
+                      outcome          method inter10     lo     hi       p       q                  call_fdr
+                       <char>          <char>   <num>  <num>  <num>   <num>   <num>                    <char>
+
+written: results/tables/62_support_labels_suprapubic.csv, 62_interaction_fdr.csv

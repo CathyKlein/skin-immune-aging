@@ -1,0 +1,15 @@
+group,compartment,available,sampled,donors,datasets
+T/NK lymphocyte,immune,60649,1500,121,23
+Myeloid,immune,35065,1500,121,23
+Langerhans cell,immune,2335,1500,104,22
+Mast cell,immune,9602,1500,101,21
+B lineage,immune,800,800,57,17
+Interfollicular Epidermis,structural,187502,1500,123,23
+Fibroblast,structural,163665,1500,107,20
+Vascular EC,structural,55773,1500,110,21
+Lymphatic EC,structural,8403,1500,110,21
+Muscle,structural,56819,1500,106,20
+Pilosebaceous Unit,structural,20219,1500,98,20
+Eccrine sweat Gland,structural,22840,1500,108,21
+Melanocyte,structural,11619,1500,121,24
+Schwann cell,structural,475,475,66,19

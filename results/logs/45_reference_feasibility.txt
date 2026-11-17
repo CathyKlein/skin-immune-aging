@@ -1,0 +1,42 @@
+cells matching more than one group: 0
+duplicated cells in the ORIGINAL reference: 0
+
+== chemistry, whole atlas ==
+10X 3' v2    456515
+10X 3' v3    290991
+nan           39790
+10X 3' v1     24762
+10X 5' v2      6893
+Name: count, dtype: int64
+
+== sampling type, whole atlas ==
+surgical                      315584
+biopsies (unspecified)        189360
+punch biopsies                154435
+nan                           134550
+Skin Suction blister           17384
+micrografts                     4287
+biopsies (microdissection)      3351
+Name: count, dtype: int64
+
+== cells / donors / datasets per group and tier ==
+                            cells                 donors          passes_rule             
+tier                           T1      T2      T3     T1   T2  T3          T1    T2     T3
+group                                                                                     
+B lineage                     902     800      56     67   57  20        True  True  False
+Eccrine sweat Gland         24682   22840   17432    126  108  49        True  True   True
+Fibroblast                 176336  163665   32806    121  107  44        True  True   True
+Interfollicular Epidermis  200909  187502  121205    141  123  50        True  True   True
+Langerhans cell              2636    2335    1550    118  104  44        True  True   True
+Lymphatic EC                10957    8403    2822    124  110  44        True  True   True
+Mast cell                   10316    9602    2361    114  101  37        True  True   True
+Melanocyte                  13760   11619    5727    139  121  48        True  True   True
+Muscle                      61142   56819   17067    120  106  43        True  True   True
+Myeloid                     37225   35065    3773    139  121  49        True  True   True
+Pilosebaceous Unit          25878   20219   17844    113   98  48        True  True   True
+Schwann cell                  491     475     217     72   66  27        True  True   True
+T/NK lymphocyte             65956   60649   11566    139  121  51        True  True   True
+Vascular EC                 64867   55773   25660    124  110  44        True  True   True
+T3: all 14 groups pass the rule -> False
+T2: all 14 groups pass the rule -> True
+T1: all 14 groups pass the rule -> True

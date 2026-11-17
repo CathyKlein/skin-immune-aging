@@ -1,0 +1,15 @@
+group,label,measurable_in,best_rho,slopes
+Melanocyte,Supported: change (down),"MuSiC, Bisque, BayesPrism",0.82,MuSiC -0.18; Bisque -0.12; BayesPrism -0.20
+Fibroblast,Supported: stable,"MuSiC, Bisque, BayesPrism",0.83,MuSiC +0.02; Bisque +0.01; BayesPrism +0.03
+Interfollicular Epidermis,Weak,Bisque,0.55,MuSiC -0.02; Bisque +0.01; BayesPrism -0.03
+Vascular EC,Supported: stable,"MuSiC, Bisque, BayesPrism",0.87,MuSiC +0.01; Bisque -0.01; BayesPrism +0.00
+Muscle,Supported: stable,"MuSiC, Bisque, BayesPrism",0.84,MuSiC +0.05; Bisque +0.05; BayesPrism +0.04
+Eccrine sweat Gland,Supported: stable,"MuSiC, BayesPrism",0.89,MuSiC +0.02; Bisque -0.10; BayesPrism +0.01
+Pilosebaceous Unit,Supported: stable,"MuSiC, BayesPrism",0.71,MuSiC +0.02; Bisque +0.01; BayesPrism +0.02
+Schwann cell,Weak,BayesPrism,0.6,MuSiC -0.05; Bisque -0.01; BayesPrism +0.03
+Lymphatic EC,Weak,"",0.34,MuSiC +0.00; Bisque +0.02; BayesPrism +0.06
+Mast cell,Weak,BayesPrism,0.87,MuSiC NA; Bisque +0.04; BayesPrism +0.05
+Myeloid,Weak,BayesPrism,0.85,MuSiC -0.02; Bisque -0.02; BayesPrism -0.01
+Langerhans cell,Mixed,"MuSiC, BayesPrism",0.84,MuSiC +0.09; Bisque -0.02; BayesPrism +0.06
+T/NK lymphocyte,Weak,BayesPrism,0.79,MuSiC -0.02; Bisque +0.04; BayesPrism +0.05
+B lineage,Supported: stable,"MuSiC, BayesPrism",0.51,MuSiC -0.01; Bisque -0.06; BayesPrism -0.03

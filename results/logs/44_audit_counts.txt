@@ -1,0 +1,99 @@
+== 1. bulk.mtx ==
+dimensions        : 31745 651 
+all integers      : TRUE 
+library sizes (TPM would all be 1e6):
+     Min.   1st Qu.    Median      Mean   3rd Qu.      Max. 
+ 29606675  49111937  55963447  58750059  65864880 136432521 
+
+== 2. sc.sce counts ==
+dimensions        : 31745 27939 
+same genes/order  : TRUE 
+cells with non-integer counts: 0 of 27939 
+
+non-integer cells, core vs projected
+        core cells pct_nonint median_lib
+      <char> <int>      <num>      <num>
+1:      core 10271          0       4561
+2: projected 17668          0       3575
+
+by dataset
+                       dataset      core cells pct_nonint median_lib
+                        <char>    <char> <int>      <num>      <num>
+ 1:       Ahlers_Siracusa_2022 projected  1316          0       1722
+ 2:       Bangert_Brunner_2024 projected   759          0       2023
+ 3:           Cheng_Cho_2018_1      core   620          0       9366
+ 4:           Cheng_Cho_2018_2 projected   344          0       8562
+ 5:             Chu_Midha_2022 projected    23          0       4957
+ 6:       Direder_Mildner_2022 projected   235          0        937
+ 7:            Dunlap_Rao_2022      core  2172          0       5510
+ 8:        Ganier_Lynch_2024_1 projected  4380          0       4396
+ 9:        Ganier_Lynch_2024_2      core   133          0       9719
+10:                Gao_Hu_2021 projected   524          0       5989
+11:                He_Guo_2020      core   254          0       1973
+12:             He_Yassky_2020      core  1158          0       2040
+13:            Kim_Krüger_2022 projected   154          0       3477
+14:  Kim_Nagao_2020_five_prime projected   544          0       6665
+15: Kim_Nagao_2020_three_prime      core   649          0       4793
+16:             Li_Church_2025      core   944          0       7096
+17:          Liu_Landen_2025_1 projected   582          0      10727
+18:          Liu_Landen_2025_2 projected   570          0       3462
+19:    Mariottoni_MacLeod_2021 projected   310          0       2210
+20:        Rojahn_Brunner_2020 projected   929          0       2914
+21:         Rustagi_Singh_2022 projected   754          0       3674
+22:             Singh_Sen_2022 projected  1010          0       2911
+23:       Sole-boldo_Lyko_2020 projected   923          0       1733
+24:               Sun_Liu_2022 projected   200          0      11029
+25:        Tabib_Lafyatis_2020      core  1038          0       2408
+26:        Tabib_Lafyatis_2021      core   678          0       3280
+27:       Takahashi_Lowry_2019      core   205          0       7958
+28:   Theocharidis_Bhasin_2022 projected  2165          0       3935
+29:           Wang_Atwood_2020 projected   267          0       7395
+30:              Wang_Xie_2025      core   799          0       3705
+31:    Wiedemann_Anderson_2023 projected   623          0       2626
+32:            Zheng_Zhao_2022 projected  1056          0       3694
+33:            Zhou_Zheng_2024      core   219          0       4941
+34:               Zou_Liu_2021      core  1402          0       5658
+                       dataset      core cells pct_nonint median_lib
+                        <char>    <char> <int>      <num>      <num>
+
+== 3. Neural group ==
+                       dataset      core cells median_lib pct_nonint
+                        <char>    <char> <int>      <num>      <num>
+ 1:   Theocharidis_Bhasin_2022 projected   173       2324          0
+ 2:            Dunlap_Rao_2022      core   166       2688          0
+ 3:            Zheng_Zhao_2022 projected   134       2418          0
+ 4:        Ganier_Lynch_2024_1 projected   127       1809          0
+ 5:       Ahlers_Siracusa_2022 projected    96       1470          0
+ 6:    Wiedemann_Anderson_2023 projected    91       1296          0
+ 7:        Tabib_Lafyatis_2020      core    86       1481          0
+ 8:        Tabib_Lafyatis_2021      core    83       1770          0
+ 9:             He_Yassky_2020      core    68       1094          0
+10:              Wang_Xie_2025      core    60       1988          0
+11:             Li_Church_2025      core    53       3712          0
+12:          Liu_Landen_2025_2 projected    49       1828          0
+13:         Rustagi_Singh_2022 projected    41        923          0
+14:             Singh_Sen_2022 projected    39       1260          0
+15: Kim_Nagao_2020_three_prime      core    37       3072          0
+16:       Bangert_Brunner_2024 projected    36       1050          0
+17:                Gao_Hu_2021 projected    28       3372          0
+18:       Sole-boldo_Lyko_2020 projected    25       1103          0
+19:            Zhou_Zheng_2024      core    23       3904          0
+20:             Chu_Midha_2022 projected    18       4980          0
+21:                He_Guo_2020      core    12       1250          0
+22:  Kim_Nagao_2020_five_prime projected    12       4182          0
+23:    Mariottoni_MacLeod_2021 projected    12       1685          0
+24:        Rojahn_Brunner_2020 projected     9       1311          0
+25:       Direder_Mildner_2022 projected     9        712          0
+26:          Liu_Landen_2025_1 projected     7       5390          0
+27:               Zou_Liu_2021      core     4       2259          0
+28:       Takahashi_Lowry_2019      core     1        801          0
+29:           Cheng_Cho_2018_2 projected     1      14582          0
+                       dataset      core cells median_lib pct_nonint
+                        <char>    <char> <int>      <num>      <num>
+
+age values in Neural:
+
+  18   22   23   24   25   27   28   29   33   37   42   44   46   48   51   53 
+   1    3   31   13   11    8   10    3    9   35    4    1    5   51    7   34 
+  54   56   57   61   62   63   64   66   69   70   76  NaN 
+  59   14   13   13   13   31   26   14    4    9    1 1077 

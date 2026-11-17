@@ -1,0 +1,141 @@
+methods found: MuSiC, Bisque, BayesPrism 
+
+--- per method and cell type (slope = SD of estimate per 10 years) ---
+        method                     group     mean zeros      rho  slope10
+        <char>                    <char>    <num> <int>    <num>    <num>
+ 1: BayesPrism                 B lineage 3.89e-03     0  0.51454 -0.02613
+ 2:     Bisque                 B lineage 1.55e-03   253 -0.10093 -0.06149
+ 3:      MuSiC                 B lineage 1.37e-04   281  0.50306 -0.00901
+ 4: BayesPrism       Eccrine sweat Gland 6.45e-02     0  0.89175  0.00548
+ 5:     Bisque       Eccrine sweat Gland 4.13e-02   226  0.32099 -0.09774
+ 6:      MuSiC       Eccrine sweat Gland 3.61e-02   162  0.84693  0.01610
+ 7: BayesPrism                Fibroblast 1.72e-01     0  0.79317  0.03265
+ 8:     Bisque                Fibroblast 2.38e-01     0  0.83096  0.01173
+ 9:      MuSiC                Fibroblast 1.69e-01     0  0.83278  0.01585
+10: BayesPrism Interfollicular Epidermis 4.23e-01     0  0.30045 -0.03165
+11:     Bisque Interfollicular Epidermis 2.66e-01    66  0.54660  0.00844
+12:      MuSiC Interfollicular Epidermis 6.77e-01     6  0.37498 -0.02134
+13: BayesPrism           Langerhans cell 1.71e-02     0  0.83818  0.05577
+14:     Bisque           Langerhans cell 1.61e-02   265  0.28918 -0.02062
+15:      MuSiC           Langerhans cell 3.29e-03    83  0.58839  0.08786
+16: BayesPrism              Lymphatic EC 1.21e-02     0  0.33496  0.06436
+17:     Bisque              Lymphatic EC 1.65e-02   106 -0.20480  0.02135
+18:      MuSiC              Lymphatic EC 1.37e-03   185  0.34099  0.00436
+19: BayesPrism                 Mast cell 5.67e-03     0  0.86802  0.05211
+20:     Bisque                 Mast cell 2.61e-02   228 -0.19541  0.04023
+21:      MuSiC                 Mast cell 0.00e+00   651       NA       NA
+22: BayesPrism                Melanocyte 1.58e-02     0  0.82111 -0.19731
+23:     Bisque                Melanocyte 1.76e-02   143  0.59402 -0.12419
+24:      MuSiC                Melanocyte 5.32e-03    65  0.55960 -0.18136
+25: BayesPrism                    Muscle 6.42e-02     0  0.84306  0.04306
+26:     Bisque                    Muscle 1.18e-01     0  0.74505  0.04727
+27:      MuSiC                    Muscle 1.49e-02   258  0.60039  0.05024
+28: BayesPrism                   Myeloid 4.96e-03     0  0.84625 -0.01236
+29:     Bisque                   Myeloid 3.15e-02    44  0.29518 -0.01802
+30:      MuSiC                   Myeloid 3.07e-06   645 -0.00588 -0.01530
+31: BayesPrism        Pilosebaceous Unit 1.29e-01     0  0.70740  0.01733
+32:     Bisque        Pilosebaceous Unit 3.12e-02   309  0.35768  0.00992
+33:      MuSiC        Pilosebaceous Unit 1.85e-02   498  0.52009  0.02027
+34: BayesPrism              Schwann cell 6.62e-03     0  0.59529  0.02899
+35:     Bisque              Schwann cell 4.14e-03   247 -0.42233 -0.00590
+36:      MuSiC              Schwann cell 1.44e-02     6  0.40039 -0.05303
+37: BayesPrism           T/NK lymphocyte 2.63e-03     0  0.78988  0.04968
+38:     Bisque           T/NK lymphocyte 6.45e-02    34  0.35297  0.03634
+39:      MuSiC           T/NK lymphocyte 9.10e-06   644  0.04213 -0.02232
+40: BayesPrism               Vascular EC 7.84e-02     0  0.86617  0.00457
+41:     Bisque               Vascular EC 1.27e-01     1  0.76948 -0.01386
+42:      MuSiC               Vascular EC 6.05e-02     0  0.83128  0.01433
+        method                     group     mean zeros      rho  slope10
+        <char>                    <char>    <num> <int>    <num>    <num>
+          lo       hi        p
+       <num>    <num>    <num>
+ 1: -0.09669  0.04443 4.67e-01
+ 2: -0.12809  0.00511 7.03e-02
+ 3: -0.07984  0.06183 8.03e-01
+ 4: -0.06456  0.07551 8.78e-01
+ 5: -0.16201 -0.03347 2.93e-03
+ 6: -0.05399  0.08619 6.52e-01
+ 7: -0.03512  0.10041 3.45e-01
+ 8: -0.05525  0.07872 7.31e-01
+ 9: -0.05325  0.08494 6.53e-01
+10: -0.10174  0.03845 3.76e-01
+11: -0.05571  0.07260 7.96e-01
+12: -0.09142  0.04874 5.50e-01
+13: -0.01225  0.12379 1.08e-01
+14: -0.08540  0.04416 5.32e-01
+15:  0.01862  0.15711 1.30e-02
+16: -0.00146  0.13018 5.53e-02
+17: -0.04543  0.08813 5.30e-01
+18: -0.06525  0.07397 9.02e-01
+19: -0.01718  0.12139 1.40e-01
+20: -0.02408  0.10455 2.20e-01
+21:       NA       NA       NA
+22: -0.26407 -0.13056 1.02e-08
+23: -0.19253 -0.05585 3.86e-04
+24: -0.24766 -0.11506 1.10e-07
+25: -0.02659  0.11271 2.25e-01
+26: -0.02205  0.11660 1.81e-01
+27: -0.01905  0.11953 1.55e-01
+28: -0.07988  0.05517 7.20e-01
+29: -0.08599  0.04996 6.03e-01
+30: -0.08608  0.05548 6.71e-01
+31: -0.05222  0.08688 6.25e-01
+32: -0.05850  0.07835 7.76e-01
+33: -0.04961  0.09016 5.69e-01
+34: -0.03868  0.09667 4.01e-01
+35: -0.07466  0.06287 8.66e-01
+36: -0.11915  0.01309 1.16e-01
+37: -0.02038  0.11975 1.64e-01
+38: -0.03346  0.10614 3.07e-01
+39: -0.09248  0.04785 5.32e-01
+40: -0.06497  0.07410 8.97e-01
+41: -0.08205  0.05433 6.90e-01
+42: -0.05420  0.08286 6.82e-01
+          lo       hi        p
+       <num>    <num>    <num>
+
+--- support per cell type ---
+                        group   support n_methods_rho50 direction sig_slope10
+                       <char>    <char>           <int>    <char>       <num>
+ 1:                 B lineage Supported               2      down    -0.01696
+ 2:       Eccrine sweat Gland Supported               2        up     0.02342
+ 3:                Fibroblast Supported               3        up     0.02097
+ 4:           Langerhans cell Supported               2        up     0.02214
+ 5:                Melanocyte Supported               3      down    -0.20371
+ 6:                    Muscle Supported               3        up     0.02021
+ 7:        Pilosebaceous Unit Supported               2        up    -0.01345
+ 8: Interfollicular Epidermis      Weak               1        up    -0.02933
+ 9:              Lymphatic EC      Weak               0         -     0.06056
+10:                 Mast cell      Weak               1        up     0.03082
+11:                   Myeloid      Weak               1      down          NA
+12:              Schwann cell      Weak               1        up          NA
+13:           T/NK lymphocyte      Weak               1        up          NA
+14:               Vascular EC      Weak               3         -     0.00941
+      sig_lo  sig_hi
+       <num>   <num>
+ 1: -0.08723  0.0533
+ 2: -0.04592  0.0928
+ 3: -0.04726  0.0892
+ 4: -0.04504  0.0893
+ 5: -0.26877 -0.1386
+ 6: -0.05025  0.0907
+ 7: -0.07845  0.0515
+ 8: -0.09903  0.0404
+ 9: -0.00877  0.1299
+10: -0.03955  0.1012
+11:       NA      NA
+12:       NA      NA
+13:       NA      NA
+14: -0.06037  0.0792
+
+--- positive control: melanocyte age slope (expected negative) ---
+       method   rho slope10     lo      hi        p recovers_decline
+       <char> <num>   <num>  <num>   <num>    <num>           <lgcl>
+1:      MuSiC 0.560  -0.181 -0.248 -0.1151 1.10e-07             TRUE
+2:     Bisque 0.594  -0.124 -0.193 -0.0559 3.86e-04             TRUE
+3: BayesPrism 0.821  -0.197 -0.264 -0.1306 1.02e-08             TRUE
+        group sig_slope10 sig_lo sig_hi
+       <char>       <num>  <num>  <num>
+1: Melanocyte      -0.204 -0.269 -0.139
+
+written: results/tables/59_method_comparison.csv, 59_support_by_group.csv

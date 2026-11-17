@@ -1,0 +1,7 @@
+criterion,value,threshold,pass
+"(a) Mast > 0, share of samples",0.00768049155145929,>= 0.90,FALSE
+"(a) Myeloid > 0, share of samples",0.764976958525346,>= 0.90,FALSE
+(b) largest other group mean (Vascular EC),0.0644823507045409,<= 0.30,TRUE
+(c) median R-squared,0.177844650917425,> 0.20,FALSE
+(d) Spearman Mast vs TPSAB1+CPA3,-0.0713796093799632,>= 0.50,FALSE
+(d) Spearman Myeloid vs CD68+CD163,0.276603706007813,>= 0.50,FALSE

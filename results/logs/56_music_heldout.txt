@@ -1,0 +1,14 @@
+held-out genes found: 32 of 32 
+markers after hold-out: 31579 
+[  0.3 min] running music_prop ...
+Interfollicular Epidermis                Fibroblast               Vascular EC 
+                   0.6766                    0.1689                    0.0605 
+      Eccrine sweat Gland        Pilosebaceous Unit                    Muscle 
+                   0.0361                    0.0185                    0.0149 
+             Schwann cell                Melanocyte           Langerhans cell 
+                   0.0144                    0.0053                    0.0033 
+             Lymphatic EC                 B lineage           T/NK lymphocyte 
+                   0.0014                    0.0001                    0.0000 
+                  Myeloid                 Mast cell 
+                   0.0000                    0.0000 
+[  9.4 min] done

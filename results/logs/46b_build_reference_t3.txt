@@ -1,0 +1,43 @@
+T3 substitutions applied: core only, B lineage removed
+
+reading metadata ...
+cells passing T3 filters: 261,412 of 818,951
+
+                    group compartment  available  sampled  donors  datasets
+          T/NK lymphocyte      immune      11566     1500      51         9
+                  Myeloid      immune       3773     1500      49         9
+          Langerhans cell      immune       1550     1500      44         9
+                Mast cell      immune       2361     1500      37         8
+Interfollicular Epidermis  structural     121205     1500      50         9
+               Fibroblast  structural      32806     1500      44         8
+              Vascular EC  structural      25660     1500      44         8
+             Lymphatic EC  structural       2822     1500      44         8
+                   Muscle  structural      17067     1500      43         8
+       Pilosebaceous Unit  structural      17844     1500      48         9
+      Eccrine sweat Gland  structural      17432     1500      49         9
+               Melanocyte  structural       5727     1500      48         9
+             Schwann cell  structural        217      217      27         7
+
+gene rows matched to the old reference: 40,300
+reading counts for 18,217 cells ...
+   5,000 / 18,217
+   10,000 / 18,217
+   15,000 / 18,217
+matrix 18217 x 40300   nonzeros 41,439,924   max non-integer part 0
+
+writing genes x cells matrix ...
+
+chemistry in the reference:
+chemistry
+10X 3' v2    16410
+10X 3' v3     1807
+Name: count, dtype: int64
+
+sampling in the reference:
+sampling
+surgical                  8893
+punch biopsies            5442
+biopsies (unspecified)    3882
+Name: count, dtype: int64
+
+done: reference T3 written to data/processed/reference_t3
