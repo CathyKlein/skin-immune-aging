@@ -1019,3 +1019,50 @@ age slopes flagged as unreliable.
 Per-method composition; Amendment 9-11 results; BayesPrism pseudobulk
 (Dirichlet design of R/48) if time allows. Lower leg only if time allows,
 with the same references.
+
+---
+
+# Amendment 13 - 2026-11-17 (exploratory)
+Papillary/reticular fibroblast balance. Made before any papillary or
+reticular score has been computed.
+
+## Candidate genes
+Consensus papillary (22) and reticular (23) genes of Sole-Boldo et al. 2020
+(Commun Biol 3:188), Supplementary Fig. 3: genes reported in at least two
+of Philippeos, Nauroy, Janson and Haydont.
+Papillary: DCN, COL18A1, APCDD1, HSPB3, NPTX2, ROBO2, COL23A1, AXIN2, PTGDS,
+PDPN, NTF3, COL7A1, CSPG4, TGFB2, PLXNC1, COLEC12, LOXL3, COL10A1, S100A8,
+IL15, INHBB, CTSC.
+Reticular: MFAP5, TGM2, MGP, SFRP4, FGF7, ADAMTSL1, ACAN, BMP6, COL14A1,
+A2M, ANGPTL1, COMP, COL11A1, IGF1, PCOLCE2, EFEMP1, GPC4, CRLF1, PCSK5,
+TAGLN, MAP1B, PPP1R14A, CDH2.
+
+## Specificity filter (atlas T2 reference, equal cells per group)
+A gene is kept if the Fibroblast group accounts for >= 50 per cent of the
+summed mean CPM across the 14 groups and it is detected in >= 10 per cent
+of fibroblasts. If either set keeps fewer than 4 genes, the threshold is
+lowered to 33 per cent for both sets (R/66).
+
+## Score and outcome
+Rank-based singscore per sample on GTEx TPM, as in Amendment 8, for each
+set separately. Primary outcome: balance = papillary score - reticular
+score. Test: paired tissue x age interaction as in R/61 (559 donors).
+Expected direction (test two-sided): balance decreases with age, more in
+sun-exposed skin (Sole-Boldo et al.: aged papillary fibroblasts lose
+papillary and gain reticular expression).
+
+## Sensitivity analyses
+- Sole-Boldo green-marked lists (papillary 5, reticular 10), unfiltered.
+- S-HF: the paired test repeated with the exposed - protected difference in
+  the pilosebaceous unit signature score as an additional covariate, since
+  hair-follicle fibroblasts share Wnt-related papillary genes and hair
+  density differs between sites and with age.
+
+## Deferred (after 2026-11-20)
+Gene-level hair-follicle filter: exclude candidates expressed more in atlas
+hair-follicle fibroblasts (dermal papilla/sheath, HSCA groups C and D) than
+in papillary fibroblasts (A2); and a direction check (papillary genes higher
+in A2 than A1, reticular the reverse). Requires the fine labels of the h5ad.
+
+## Status
+Exploratory.
