@@ -1088,3 +1088,64 @@ For BayesPrism, the expression allocated to immune cells (get.exp) is
 reported as a check.
 No pass/fail criteria. MuSiC is not analysed: its immune estimate is close
 to zero and nearly constant.
+
+---
+
+# Amendment 15 - 2026-11-19 (exploratory)
+Deconvolution with an unrelated, immune-only reference (PBMC). Made before
+the PBMC data were downloaded and before any run.
+
+## Question
+Does a reference built from blood immune cells, with no skin cell types,
+detect immune variation in GTEx skin that the skin atlas (HSCA, T2) does
+not? Suggested by the thesis tutor, 2026-11-19.
+
+## Reference
+Hao et al. 2021 (Cell 184:3573), PBMC data GSE164378, 10x 3' v3 only,
+day-0 (pre-vaccination) samples only, 8 donors. Level-1 types grouped as
+T/NK lymphocyte (CD4 T, CD8 T, other T, NK), Myeloid (Mono, DC) and
+B lineage (B); "other" (platelets, erythrocytes, progenitors) removed.
+Up to 1,500 cells per group, allocated equally across donors and topped up
+at random where a donor has too few cells (seed 42). Cells with zero counts
+over the genes used are removed. Group names match the T2 reference so that
+results can be joined.
+
+## Genes
+Genes matched to the 31,745 shared genes by symbol (symbols duplicated in
+either source removed). Held-out check genes of Amendment 12 excluded from
+every method.
+- MuSiC: all matched genes except mitochondrial, ribosomal and
+  dissociation-response genes (as Amendment 9).
+- Bisque and BayesPrism: top 50 markers per group by the Amendment 5 rule
+  (detection >= 25 per cent, log2 fold change of mean CPM against the mean
+  of the other groups), sex-linked, mitochondrial, ribosomal and
+  dissociation genes excluded; union of the three sets.
+Settings otherwise as in Amendments 9, 10 and 12.
+
+## Samples
+651 suprapubic (protected) and 754 lower-leg (exposed) samples.
+
+## Expectations, stated before running
+- The three groups will sum to 1 in every sample, so levels are not tissue
+  proportions; only between-sample ranking is interpreted.
+- Mast cells and Langerhans cells cannot be estimated (absent from blood).
+- PBMC marker genes are chosen against other blood cells, not against
+  skin; genes shared with keratinocytes or fibroblasts (for example
+  S100A8/S100A9 among myeloid markers) may drive the estimates.
+
+## Readouts
+1. Agreement with held-out marker genes (Spearman rho with summed TPM,
+   as R/73): T/NK (CD3E, CD2, NKG7), Myeloid (CD68, CD163), B lineage
+   (MS4A1, CD79A); per method and tissue, next to the same method with the
+   T2 reference. "Detected by PBMC but not by HSCA": rho >= 0.50 with PBMC
+   and < 0.50 with HSCA, same method and tissue.
+2. Paired tissue x age interaction (R/61 model, 559 donors) for the three
+   groups and three methods; Benjamini-Hochberg within these 9 tests;
+   compared descriptively with HSCA BayesPrism.
+No pass/fail criteria.
+
+## Next step (separate amendment)
+Hybrid reference: HSCA non-immune groups plus PBMC immune groups.
+
+## Status
+Exploratory.
