@@ -11,7 +11,7 @@ cat("PBMC runs found:", nrow(FILES), "of 6\n"); print(FILES)
 
 ## ---- 1. marker-gene agreement ---------------------------------------------
 shared <- fread("data/processed/shared_genes.tsv")
-ids <- shared[symbol %in% unlist(HELDOUT[GROUPS]), .(gene_id, symbol)]
+ids <- shared[symbol %in% c(unlist(HELDOUT[GROUPS]), "S100A8", "S100A9"), .(gene_id, symbol)]
 read_markers <- function(path) {
   g <- fread(cmd = paste("gunzip -c", shQuote(path)), skip = 2, showProgress = FALSE)
   g[, stem := sub("\\..*$", "", Name)]; g <- g[stem %in% ids$gene_id]
@@ -36,6 +36,25 @@ cmp[, call := fcase(rho_PBMC >= 0.5 & rho_HSCA < 0.5, "PBMC only",
 cat("\n--- agreement with held-out marker genes (Spearman rho) ---\n")
 print(cmp[, .(method, site, group, rho_PBMC = round(rho_PBMC, 2), rho_HSCA = round(rho_HSCA, 2), call)][order(group, method, site)])
 fwrite(cmp, "results/tables/79_pbmc_vs_hsca_rho.csv")
+
+## ---- addendum: are the PBMC estimates following skin compartments? -------
+HS <- c(protected = "results/tables/58_bayesprism_props.csv", exposed = "results/tables/58b_bayesprism_lowerleg_props.csv")
+chk <- rbindlist(lapply(seq_len(nrow(FILES)), function(k) {
+  P <- fread(FILES$path[k]); t <- FILES$t[k]; E <- TPM[[t]]
+  H <- fread(HS[[t]])[, .(SAMPID, epi = `Interfollicular Epidermis`, fib = Fibroblast)]
+  d <- merge(P, H, by = "SAMPID"); d <- d[SAMPID %in% colnames(E)]
+  s100 <- colSums(E[c("S100A8", "S100A9"), d$SAMPID, drop = FALSE])
+  rbindlist(lapply(GROUPS, function(g) {
+    own <- colSums(E[HELDOUT[[g]], d$SAMPID, drop = FALSE])
+    sp <- function(y) suppressWarnings(cor(d[[g]], y, method = "spearman"))
+    data.table(method = METH[[FILES$m[k]]], site = t, group = g, rho_own_markers = sp(own),
+               rho_HSCA_epidermis = sp(d$epi), rho_HSCA_fibroblast = sp(d$fib), rho_S100A8_A9 = sp(s100))
+  }))
+}))
+chk[, epidermis_driven := pmax(abs(rho_HSCA_epidermis), abs(rho_S100A8_A9)) > rho_own_markers]
+cat("\n--- addendum: PBMC estimates vs skin compartments (Spearman rho) ---\n")
+print(chk[, lapply(.SD, function(v) if (is.numeric(v)) round(v, 2) else v)][order(group, method, site)])
+fwrite(chk, "results/tables/79_pbmc_skin_compartment_check.csv")
 
 ## ---- 2. paired tissue x age interaction ----------------------------------
 meta <- fread("data/processed/skin_both_metadata.csv")[PAIRED == TRUE]

@@ -1145,7 +1145,18 @@ Settings otherwise as in Amendments 9, 10 and 12.
 No pass/fail criteria.
 
 ## Next step (separate amendment)
-Hybrid reference: HSCA non-immune groups plus PBMC immune groups.
+Hybrid reference: HSCA non-immune groups plus PBMC immune groups. 
+## Addendum - 2026-11-19, after the reference build, before deconvolution
+The PBMC myeloid top 10 includes genes expressed in skin by keratinocytes
+(S100A8, S100A9, S100A12), fibroblasts (VCAN) and endothelium (CD36); the
+T/NK top 10 contains cytotoxic genes only (PRF1, GNLY, GZMA, GZMH, GZMM,
+KLRD1, FGFBP2, CST7, CTSW, IL2RB), so that estimate mainly reflects NK and
+effector CD8 cells. The marker rule is unchanged.
+Added descriptive check (R/79): Spearman correlation of each PBMC estimate
+with (a) the HSCA BayesPrism epidermis and fibroblast estimates and (b) the
+summed TPM of S100A8 + S100A9, in both tissues. An estimate whose absolute
+correlation with (a) or (b) exceeds its correlation with its own held-out
+markers is reported as following the epidermis, not immune cells.
 
 ## Status
 Exploratory.
