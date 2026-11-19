@@ -1066,3 +1066,25 @@ in A2 than A1, reticular the reverse). Requires the fine labels of the h5ad.
 
 ## Status
 Exploratory.
+
+---
+
+# Amendment 14 - 2026-11-19 (exploratory, descriptive)
+Genes driving the immune estimates. Made before any of these correlations
+were computed.
+
+For Bisque and BayesPrism, Spearman correlation between the estimated total
+immune fraction (sum of T/NK, myeloid, Langerhans, mast and B lineage) and
+the bulk CPM of each of the 683 genes used by both methods (Bisque markers
+of Amendment 10 minus the held-out genes of Amendment 12), across the 651
+suprapubic samples; the 10 genes with the highest correlation are reported
+per method. Because Bisque transforms each gene linearly, the Spearman
+correlation with raw CPM equals that with its transformed input.
+Repeated in the 754 lower-leg samples (robustness: overlap of the top 10
+between tissues) and for each immune subtype (supplementary).
+Each gene is annotated with its mean CPM across the 14 groups of the T2
+reference and the group where it is highest.
+For BayesPrism, the expression allocated to immune cells (get.exp) is
+reported as a check.
+No pass/fail criteria. MuSiC is not analysed: its immune estimate is close
+to zero and nearly constant.
