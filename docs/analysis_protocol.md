@@ -1160,3 +1160,31 @@ markers is reported as following the epidermis, not immune cells.
 
 ## Status
 Exploratory.
+
+---
+
+# Amendment 16 - 2026-11-20 (exploratory)
+BayesPrism on the per-donor pseudobulk design. Made before the run.
+
+## Rationale
+BayesPrism carries the primary immune results but was validated only on
+the random-cell (Dirichlet) pseudobulk of R/48 (R/63). Bisque failed the
+harder per-donor design (Amendment 11). This applies that design to
+BayesPrism.
+
+## Design
+- Donor split identical to R/54 (78 full-thickness donors, seed 42);
+  one pseudobulk per half-B donor (39), summing all its cells; truth is
+  that donor's composition.
+- Reference: the capped T2 reference used for GTEx (R/58) with all cells
+  from half-B donors removed. Genes and settings as R/58.
+
+## Reported (descriptive, labels as Amendment 10, no gate)
+Per group: true and estimated mean, Pearson r, Spearman rho, RMSE; label
+r >= 0.70 for groups with true mean >= 1 per cent; overall RMSE (label
+<= 0.05). Bisque (R/54) and BayesPrism Dirichlet (R/63) r alongside.
+Immune groups of interest: T/NK, myeloid and mast cell (judged);
+Langerhans and B lineage reported, not judged (true mean < 1 per cent).
+
+## Status
+Exploratory.
