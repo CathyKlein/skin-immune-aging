@@ -1188,3 +1188,21 @@ Langerhans and B lineage reported, not judged (true mean < 1 per cent).
 
 ## Status
 Exploratory.
+
+## Results (2026-11-21; R/80, log results/logs/80_bayesprism_perdonor_pseudobulk.txt)
+Reference 13,356 cells after removing the 39 half-B donors; 683 genes,
+45 removed by BayesPrism as outliers.
+- r >= 0.70 in 9 of 11 judged groups (Bisque, R/54: 8 of 11): epidermis
+  0.92, fibroblast 0.80, vascular EC 0.83, muscle 0.95, T/NK 0.94,
+  eccrine 0.93, myeloid 0.91, lymphatic EC 0.91, melanocyte 0.94.
+- Below the label: pilosebaceous unit 0.36, mast cell 0.63 (Spearman 0.90).
+- Not judged (true mean < 1 per cent): Langerhans 0.46 (Spearman 0.32;
+  true mean 0.2 per cent), Schwann 0.64, B lineage 0.64.
+- Overall RMSE 0.0587, above the 0.05 label (Bisque 0.0551).
+- Level bias: T/NK underestimated (0.051 vs 0.082), myeloid overestimated
+  (0.047 vs 0.033), mast cell underestimated (0.006 vs 0.017).
+Reading: by the Amendment 10 labels BayesPrism does not pass this design
+either. T/NK and myeloid are supported by both pseudobulk designs and by
+held-out markers in both tissues; mast cell ranks donors well but has
+lower linear agreement; Langerhans cells are too rare in the per-donor
+truth to be evaluated, and rest on the held-out-marker check only.

@@ -1,0 +1,91 @@
+Avisos:
+1: replacing previous import ‘gplots::lowess’ by ‘stats::lowess’ when loading ‘BayesPrism’ 
+2: replacing previous import ‘BiocParallel::register’ by ‘NMF::register’ when loading ‘BayesPrism’ 
+full-thickness donors: 78  half A: 39  half B: 39 
+half-B donors present in the T2 reference: 39 of 39 
+reference cells: 19275 -> 13356 after removing half-B donors
+group
+                B lineage       Eccrine sweat Gland                Fibroblast 
+                      724                       953                       982 
+Interfollicular Epidermis           Langerhans cell              Lymphatic EC 
+                     1058                      1234                      1007 
+                Mast cell                Melanocyte                    Muscle 
+                     1009                      1058                       980 
+                  Myeloid        Pilosebaceous Unit              Schwann cell 
+                     1057                      1046                       261 
+          T/NK lymphocyte               Vascular EC 
+                     1011                       976 
+[  0.6 min] genes used: 683 | reference 13356 cells | pseudobulk 39 donors
+number of cells in each cell state 
+cell.state.labels
+             Schwann cell                 B lineage       Eccrine sweat Gland 
+                      261                       724                       953 
+              Vascular EC                    Muscle                Fibroblast 
+                      976                       980                       982 
+             Lymphatic EC                 Mast cell           T/NK lymphocyte 
+                     1007                      1009                      1011 
+       Pilosebaceous Unit                   Myeloid Interfollicular Epidermis 
+                     1046                      1057                      1058 
+               Melanocyte           Langerhans cell 
+                     1058                      1234 
+No tumor reference is speficied. Reference cell types are treated equally. 
+Number of outlier genes filtered from mixture = 45 
+Aligning reference and mixture... 
+Normalizing reference... 
+[  0.6 min] running BayesPrism ...
+Run Gibbs sampling... 
+Current time:  2026-11-20 11:05:35.786368 
+Estimated time to complete:  14mins 
+Estimated finishing time:  2026-11-20 11:18:55.786368 
+Start run... 
+R Version:  R version 4.6.1 (2026-06-24) 
+
+snowfall 1.84-6.3 initialized (using snow 0.4-4): parallel execution on 2 CPUs.
+
+
+Stopping cluster
+
+Update the reference matrix ... 
+snowfall 1.84-6.3 initialized (using snow 0.4-4): parallel execution on 2 CPUs.
+
+
+Stopping cluster
+
+Run Gibbs sampling using updated reference ... 
+Current time:  2026-11-20 11:11:31.195667 
+Estimated time to complete:  13mins 
+Estimated finishing time:  2026-11-20 11:23:43.195667 
+Start run... 
+snowfall 1.84-6.3 initialized (using snow 0.4-4): parallel execution on 2 CPUs.
+
+
+Stopping cluster
+
+Avisos:
+1: In searchCommandline(parallel, cpus = cpus, type = type, socketHosts = socketHosts,  :
+  Unknown option on commandline: --file
+2: In searchCommandline(parallel, cpus = cpus, type = type, socketHosts = socketHosts,  :
+  Unknown option on commandline: --file
+3: In searchCommandline(parallel, cpus = cpus, type = type, socketHosts = socketHosts,  :
+  Unknown option on commandline: --file
+
+--- BayesPrism, per-donor pseudobulk (39 half-B donors) ---
+                        group true_mean est_mean pearson_r spearman  rmse judged meets_r bisque_r bayesprism_dirichlet_r
+                       <char>     <num>    <num>     <num>    <num> <num> <lgcl>  <lgcl>    <num>                  <num>
+ 1: Interfollicular Epidermis     0.252    0.240     0.918    0.943 0.107   TRUE    TRUE    0.853                  0.923
+ 2:                Fibroblast     0.235    0.208     0.802    0.870 0.087   TRUE    TRUE    0.735                  0.958
+ 3:               Vascular EC     0.140    0.170     0.830    0.871 0.072   TRUE    TRUE    0.846                  0.959
+ 4:                    Muscle     0.122    0.085     0.952    0.956 0.047   TRUE    TRUE    0.887                  0.973
+ 5:           T/NK lymphocyte     0.082    0.051     0.939    0.938 0.043   TRUE    TRUE    0.815                  0.965
+ 6:       Eccrine sweat Gland     0.049    0.072     0.926    0.871 0.077   TRUE    TRUE    0.771                  0.701
+ 7:                   Myeloid     0.033    0.047     0.912    0.767 0.035   TRUE    TRUE    0.774                  0.953
+ 8:        Pilosebaceous Unit     0.027    0.049     0.362    0.480 0.106   TRUE   FALSE    0.359                  0.899
+ 9:              Lymphatic EC     0.019    0.025     0.905    0.891 0.015   TRUE    TRUE    0.390                  0.932
+10:                Melanocyte     0.018    0.021     0.943    0.852 0.012   TRUE    TRUE    0.840                  0.982
+11:                 Mast cell     0.017    0.006     0.632    0.903 0.019   TRUE   FALSE    0.451                  0.955
+12:           Langerhans cell     0.002    0.010     0.457    0.323 0.012  FALSE    TRUE    0.085                  0.975
+13:              Schwann cell     0.002    0.005     0.639    0.495 0.005  FALSE    TRUE    0.565                  0.979
+14:                 B lineage     0.000    0.011     0.637    0.743 0.025  FALSE    TRUE    0.233                  0.905
+
+overall RMSE: 0.0587  (Amendment 10 label: <= 0.05)
+[ 12.1 min] done
