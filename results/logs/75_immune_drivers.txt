@@ -1,0 +1,56 @@
+genes used by both methods: 683 
+
+--- top 10 genes driving TOTAL IMMUNE, protected (651) ---
+
+Bisque
+     symbol   rho       atlas_top immune_share
+     <char> <num>          <char>        <num>
+ 1:    FTH1  0.55       Mast cell         0.64
+ 2: RASGRP1  0.41 T/NK lymphocyte         0.86
+ 3:   CXCL8  0.37         Myeloid         0.94
+ 4:    CD69  0.37       Mast cell         0.99
+ 5:     ITK  0.36 T/NK lymphocyte         0.98
+ 6:    PDK1  0.36       B lineage         0.49
+ 7:   PARP8  0.36 T/NK lymphocyte         0.74
+ 8:   PTPRC  0.35 T/NK lymphocyte         0.99
+ 9:   MPZL3  0.34 T/NK lymphocyte         0.68
+10:   ACAP1  0.34 T/NK lymphocyte         0.85
+
+BayesPrism
+     symbol   rho       atlas_top immune_share
+     <char> <num>          <char>        <num>
+ 1:   PTPRC  0.76 T/NK lymphocyte         0.99
+ 2:     HCK  0.74 Langerhans cell         0.98
+ 3:    CD37  0.74 T/NK lymphocyte         0.99
+ 4: CLEC10A  0.73         Myeloid         0.98
+ 5:   IKZF1  0.72 T/NK lymphocyte         0.99
+ 6:  CSF2RA  0.72         Myeloid         0.98
+ 7:  FCGR2B  0.71         Myeloid         0.99
+ 8:   CSF1R  0.71 Langerhans cell         0.95
+ 9:    FPR3  0.69         Myeloid         0.99
+10:   ACAP1  0.69 T/NK lymphocyte         0.85
+
+genes in both top-10 lists: PTPRC, ACAP1 
+top-10 genes whose atlas maximum is an immune group: Bisque 10 / 10 | BayesPrism 10 / 10
+Bisque top-10 shared between protected and exposed: 3 / 10
+BayesPrism top-10 shared between protected and exposed: 7 / 10
+Avisos:
+1: replacing previous import ‘gplots::lowess’ by ‘stats::lowess’ when loading ‘BayesPrism’ 
+2: replacing previous import ‘BiocParallel::register’ by ‘NMF::register’ when loading ‘BayesPrism’ 
+
+--- BayesPrism: top 10 genes by expression allocated to immune cells ---
+      symbol immune_frac       atlas_top
+      <char>       <num>          <char>
+ 1:    FCGBP        0.98 Langerhans cell
+ 2: HLA-DQB2        0.98 Langerhans cell
+ 3:    IGHA1        0.88       B lineage
+ 4:    TPSB2        0.93       Mast cell
+ 5:     IGKC        0.93       B lineage
+ 6:     CST3        0.08         Myeloid
+ 7:    CSF1R        0.78 Langerhans cell
+ 8:    CIITA        0.63 Langerhans cell
+ 9:   TBC1D4        0.16 Langerhans cell
+10:     SGK1        0.08       Mast cell
+overlap with BayesPrism correlation top 10: CSF1R 
+
+written: results/tables/75_*.csv
