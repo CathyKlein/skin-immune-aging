@@ -1,0 +1,56 @@
+[  0.2 min] bayesprism | protected | bulk 651 samples | reference 4500 cells, 3 groups
+[  0.3 min] genes used: 150 | cells with zero counts removed: 0
+number of cells in each cell state 
+cell.state.labels
+      B lineage         Myeloid T/NK lymphocyte 
+           1500            1500            1500 
+No tumor reference is speficied. Reference cell types are treated equally. 
+Number of outlier genes filtered from mixture = 27 
+Aligning reference and mixture... 
+Normalizing reference... 
+[  0.3 min] running BayesPrism ...
+Run Gibbs sampling... 
+Current time:  2026-11-19 17:27:19.483225 
+Estimated time to complete:  2hrs 58mins 
+Estimated finishing time:  2026-11-19 20:25:06.203225 
+Start run... 
+R Version:  R version 4.6.1 (2026-06-24) 
+
+snowfall 1.84-6.3 initialized (using snow 0.4-4): parallel execution on 2 CPUs.
+
+
+Stopping cluster
+
+Update the reference matrix ... 
+snowfall 1.84-6.3 initialized (using snow 0.4-4): parallel execution on 2 CPUs.
+
+
+Stopping cluster
+
+Run Gibbs sampling using updated reference ... 
+Current time:  2026-11-19 18:38:45.148078 
+Estimated time to complete:  2hrs 27mins 
+Estimated finishing time:  2026-11-19 21:05:27.148078 
+Start run... 
+snowfall 1.84-6.3 initialized (using snow 0.4-4): parallel execution on 2 CPUs.
+
+
+Stopping cluster
+
+Avisos:
+1: replacing previous import ‘gplots::lowess’ by ‘stats::lowess’ when loading ‘BayesPrism’ 
+2: replacing previous import ‘BiocParallel::register’ by ‘NMF::register’ when loading ‘BayesPrism’ 
+3: In searchCommandline(parallel, cpus = cpus, type = type, socketHosts = socketHosts,  :
+  Unknown option on commandline: --file
+4: In searchCommandline(parallel, cpus = cpus, type = type, socketHosts = socketHosts,  :
+  Unknown option on commandline: --file
+5: In searchCommandline(parallel, cpus = cpus, type = type, socketHosts = socketHosts,  :
+  Unknown option on commandline: --file
+
+mean composition:
+      B lineage         Myeloid T/NK lymphocyte 
+         0.2948          0.4484          0.2568 
+samples with each group at zero:
+      B lineage         Myeloid T/NK lymphocyte 
+              0               0               0 
+[141.8 min] done -> results/tables/78_pbmc_bayesprism_protected_props.csv

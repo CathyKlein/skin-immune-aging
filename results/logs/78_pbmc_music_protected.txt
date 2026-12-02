@@ -1,0 +1,10 @@
+[  0.2 min] music | protected | bulk 651 samples | reference 4500 cells, 3 groups
+[  0.3 min] genes used: 27357
+
+mean composition:
+      B lineage         Myeloid T/NK lymphocyte 
+         0.1861          0.2047          0.6092 
+samples with each group at zero:
+      B lineage         Myeloid T/NK lymphocyte 
+              1               0               0 
+[  1.4 min] done -> results/tables/78_pbmc_music_protected_props.csv

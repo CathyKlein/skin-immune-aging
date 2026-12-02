@@ -1,0 +1,52 @@
+candidates found: 45 of 45 
+          set   symbol  green fib_share fib_detect                 top_other   keep
+       <char>   <char> <lgcl>     <num>      <num>                    <char> <lgcl>
+ 1: papillary      DCN  FALSE      0.90       0.97                    Muscle   TRUE
+ 2: papillary    PTGDS   TRUE      0.78       0.48              Schwann cell   TRUE
+ 3: papillary    ROBO2  FALSE      0.75       0.46                Melanocyte   TRUE
+ 4: papillary    HSPB3  FALSE      0.60       0.08                    Muscle  FALSE
+ 5: papillary  COL23A1  FALSE      0.43       0.18                    Muscle   TRUE
+ 6: papillary   APCDD1   TRUE      0.38       0.39                Melanocyte   TRUE
+ 7: papillary    AXIN2   TRUE      0.33       0.21                    Muscle  FALSE
+ 8: papillary    NPTX2  FALSE      0.31       0.07           Langerhans cell  FALSE
+ 9: papillary  COLEC12   TRUE      0.23       0.38              Lymphatic EC  FALSE
+10: papillary    INHBB  FALSE      0.22       0.16       Eccrine sweat Gland  FALSE
+11: papillary  COL10A1  FALSE      0.20       0.01               Vascular EC  FALSE
+12: papillary     PDPN  FALSE      0.17       0.20              Lymphatic EC  FALSE
+13: papillary    LOXL3  FALSE      0.16       0.04                   Myeloid  FALSE
+14: papillary     IL15  FALSE      0.14       0.10                   Myeloid  FALSE
+15: papillary    TGFB2  FALSE      0.13       0.10              Lymphatic EC  FALSE
+16: papillary   COL7A1  FALSE      0.12       0.09 Interfollicular Epidermis  FALSE
+17: papillary     NTF3  FALSE      0.12       0.05                    Muscle  FALSE
+18: papillary  COL18A1   TRUE      0.12       0.37              Schwann cell  FALSE
+19: papillary    CSPG4  FALSE      0.11       0.07                    Muscle  FALSE
+20: papillary     CTSC  FALSE      0.04       0.19                   Myeloid  FALSE
+21: papillary   PLXNC1  FALSE      0.02       0.05                Melanocyte  FALSE
+22: papillary   S100A8  FALSE      0.00       0.02        Pilosebaceous Unit  FALSE
+23: reticular    MFAP5   TRUE      0.89       0.43       Eccrine sweat Gland   TRUE
+24: reticular     COMP   TRUE      0.87       0.17        Pilosebaceous Unit   TRUE
+25: reticular    SFRP4  FALSE      0.77       0.07                    Muscle  FALSE
+26: reticular  PCOLCE2  FALSE      0.72       0.24              Schwann cell   TRUE
+27: reticular  COL11A1   TRUE      0.69       0.11                Melanocyte   TRUE
+28: reticular ADAMTSL1  FALSE      0.57       0.13               Vascular EC   TRUE
+29: reticular  ANGPTL1   TRUE      0.49       0.36                    Muscle   TRUE
+30: reticular      MGP   TRUE      0.49       0.81                    Muscle   TRUE
+31: reticular    CRLF1  FALSE      0.46       0.14              Schwann cell   TRUE
+32: reticular  COL14A1   TRUE      0.44       0.47                    Muscle   TRUE
+33: reticular     FGF7   TRUE      0.36       0.43              Schwann cell   TRUE
+34: reticular     ACAN  FALSE      0.31       0.02                    Muscle  FALSE
+35: reticular     IGF1   TRUE      0.28       0.22              Lymphatic EC  FALSE
+36: reticular   EFEMP1   TRUE      0.26       0.45              Lymphatic EC  FALSE
+37: reticular    PCSK5  FALSE      0.24       0.19               Vascular EC  FALSE
+38: reticular    MAP1B   TRUE      0.20       0.58                    Muscle  FALSE
+39: reticular     GPC4  FALSE      0.17       0.07       Eccrine sweat Gland  FALSE
+40: reticular     CDH2  FALSE      0.10       0.01                Melanocyte  FALSE
+41: reticular PPP1R14A  FALSE      0.05       0.06                    Muscle  FALSE
+42: reticular      A2M  FALSE      0.02       0.09               Vascular EC  FALSE
+43: reticular    TAGLN  FALSE      0.02       0.14                    Muscle  FALSE
+44: reticular     BMP6  FALSE      0.01       0.01               Vascular EC  FALSE
+45: reticular     TGM2  FALSE      0.00       0.00               Vascular EC  FALSE
+          set   symbol  green fib_share fib_detect                 top_other   keep
+       <char>   <char> <lgcl>     <num>      <num>                    <char> <lgcl>
+
+threshold used: 0.33   kept: papillary 5, reticular 10 

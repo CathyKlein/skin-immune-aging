@@ -1,0 +1,60 @@
+metadata columns: barcode, nCount_ADT, nFeature_ADT, nCount_RNA, nFeature_RNA, orig.ident, lane, donor, time, celltype.l1, celltype.l2, celltype.l3, Phase, Batch 
+cells in 3' metadata: 161764 
+time values:
+
+    0     2     7 
+53364 54345 54055 
+level-1 types:
+
+      B   CD4 T   CD8 T      DC    Mono      NK   other other T 
+  13800   41001   25469    3589   49010   18664    3442    6789 
+
+day-0 cells by group and donor:
+Clave <group>
+             group    P1    P2    P3    P4    P5    P6    P7    P8
+            <char> <int> <int> <int> <int> <int> <int> <int> <int>
+1:       B lineage   240   470   373   410   544   732   987   394
+2:         Myeloid  2042  1423  1260  1863  2993  2868  4176  3316
+3: T/NK lymphocyte  3942  3993  2998  2976  3262  2331  3654  5105
+
+cells kept by group and donor:
+Clave <group>
+             group    P1    P2    P3    P4    P5    P6    P7    P8
+            <char> <int> <int> <int> <int> <int> <int> <int> <int>
+1:       B lineage   188   188   187   187   187   189   187   187
+2:         Myeloid   187   187   187   188   187   188   188   188
+3: T/NK lymphocyte   187   187   189   187   188   187   187   188
+
+barcodes: 161764  features: 33538  first feature row: MIR1302-2HG | MIR1302-2HG | Gene Expression 
+reading matrix (streaming, several minutes) ...
+genes matched to the shared set: 27519 of 31745   (non-integer counts: FALSE )
+cells with zero counts removed: 0 
+median counts per cell by group:
+             group cells median_counts
+            <char> <int>         <num>
+1: T/NK lymphocyte  1500        5810.0
+2:       B lineage  1500        6438.5
+3:         Myeloid  1500        9974.0
+
+markers per group:
+             group     N
+            <char> <int>
+1:       B lineage    50
+2:         Myeloid    50
+3: T/NK lymphocyte    50
+union of marker genes: 150 
+top 10 per group:
+             group
+            <char>
+1:       B lineage
+2:         Myeloid
+3: T/NK lymphocyte
+                                                           genes
+                                                          <char>
+1:       IGHD IGHM VPREB3 BANK1 IGLC3 IGKC IGLC2 PAX5 CD22 FCRL1
+2: S100A8 SERPINA1 S100A9 VCAN CD14 S100A12 FCN1 LYZ MS4A6A CD36
+3:         PRF1 FGFBP2 CTSW GZMA GNLY GZMH KLRD1 GZMM IL2RB CST7
+MuSiC genes: 27357 
+written: data/processed/music/bulk_counts_lowerleg.rds 754 samples
+
+written: data/processed/pbmc (reference_sce.rds, music_genes.rds, markers.tsv)

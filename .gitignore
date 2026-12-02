@@ -10,3 +10,6 @@ data/processed/
 .positron/
 .vscode/
 results/music/
+
+# Deconvolution fit objects (1.4 GB) - regenerable from R/ scripts
+results/**/*.rds

@@ -1,0 +1,20 @@
+[  0.2 min] bisque | protected | bulk 651 samples | reference 4500 cells, 3 groups
+[  0.2 min] genes used: 150 | cells with zero marker counts removed: 0
+Decomposing into 3 cell types.
+Using 150 genes in both bulk and single-cell expression.
+Converting single-cell counts to CPM and filtering zero variance genes.
+Filtered 0 zero variance genes.
+Converting bulk counts to CPM and filtering unexpressed genes.
+Filtered 0 unexpressed genes.
+Generating single-cell based reference from 4500 cells.
+
+Inferring bulk transformation from single-cell alone.
+Applying transformation to bulk samples and decomposing.
+
+mean composition:
+      B lineage         Myeloid T/NK lymphocyte 
+         0.3333          0.3333          0.3333 
+samples with each group at zero:
+      B lineage         Myeloid T/NK lymphocyte 
+              0               0               0 
+[  0.2 min] done -> results/tables/78_pbmc_bisque_protected_props.csv

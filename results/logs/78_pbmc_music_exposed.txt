@@ -1,0 +1,10 @@
+[  0.2 min] music | exposed | bulk 754 samples | reference 4500 cells, 3 groups
+[  0.3 min] genes used: 27357
+
+mean composition:
+      B lineage         Myeloid T/NK lymphocyte 
+         0.2056          0.2177          0.5767 
+samples with each group at zero:
+      B lineage         Myeloid T/NK lymphocyte 
+              2               0               0 
+[  1.6 min] done -> results/tables/78_pbmc_music_exposed_props.csv
