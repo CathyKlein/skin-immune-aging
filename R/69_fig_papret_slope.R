@@ -50,3 +50,8 @@ g <- ggplot(s, aes(AGEB, mean, colour = Site, group = Site)) +
 print(g)
 ggsave("results/figures/D3_papret_balance.pdf", g, width = 7.5, height = 5)
 ggsave("results/figures/D3_papret_balance.png", g, width = 7.5, height = 5, dpi = 300)
+
+## poster version: no title, subtitle or caption (the poster figure caption carries them)
+gp <- g + labs(title = NULL, subtitle = NULL, caption = NULL)
+ggsave("results/figures/D3_papret_balance_poster.png", gp, width = 7.5, height = 4.4, dpi = 300)
+cat("written: results/figures/D3_papret_balance_poster.png\n")
